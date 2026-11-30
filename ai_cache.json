@@ -1,11 +1,4 @@
 {
-    "https://expresso.pt/saude-publica/2026-11-24-detetada-em-portugal-nova-variante-da-covid-19-sem-maior-gravidade-7b84f7cc": {
-        "category": null,
-        "timestamp": "2026-11-25T12:01:20.765554+00:00",
-        "title": "Detetada em Portugal nova variante da covid-19, sem maior gravidade",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/empresas-negocios/2026-11-25-savannah-espera-consulta-publica-participada-para-o-litio-de-boticas-mas-mantem-previsao-de-iniciar-producao-em-2028-6a75b132": {
         "category": null,
         "timestamp": "2026-11-25T16:31:36.791998+00:00",
@@ -715,14 +708,14 @@
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/o-preco-do-vinho-tambem-e-noticia_1782473": {
         "category": null,
-        "timestamp": "2026-11-30T11:45:58.588944+00:00",
+        "timestamp": "2026-11-30T12:01:25.747699+00:00",
         "title": "O preço do vinho também é notícia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-11-30-proprietarios-de-imoveis-tem-ate-esta-segunda-feira-para-pagar-o-imi-98df3eea": {
         "category": null,
-        "timestamp": "2026-11-30T11:45:57.709655+00:00",
+        "timestamp": "2026-11-30T12:01:25.517594+00:00",
         "title": "Último dia para pagar o IMI: proprietários de imóveis têm até esta segunda-feira para liquidar o imp...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -736,8 +729,15 @@
     },
     "https://expresso.pt/empresas-negocios/2026-11-30-norte-americana-kkr-compra-a-portuguesa-logoplaste-b5164538": {
         "category": null,
-        "timestamp": "2026-11-30T11:45:57.649060+00:00",
+        "timestamp": "2026-11-30T12:01:25.490181+00:00",
         "title": "Norte-americana KKR compra a portuguesa Logoplaste",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/menor-violado-por-vizinho-que-o-aliciou-com-videojogo-em-vila-franca-de-xira": {
+        "category": null,
+        "timestamp": "2026-11-30T12:01:26.597024+00:00",
+        "title": "Menor violado por vizinho que o aliciou com videojogo em Vila Franca de Xira",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
