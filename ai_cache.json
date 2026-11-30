@@ -41,13 +41,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.publico.pt/2026/11/25/edicoes-publico/noticia/casa-familia-vinhas-historias-amor-2196239": {
-        "category": null,
-        "timestamp": "2026-11-25T15:01:27.747362+00:00",
-        "title": "Lavandeira, uma casa de família entre vinhas e histórias de amor",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.rtp.pt/noticias/liga-europa-conferencia/franclim-carvalho-pede-um-sp-braga-com-jogo-vertical-e-intenso_d1781586": {
         "category": null,
         "timestamp": "2026-11-25T23:45:50.912139+00:00",
@@ -715,7 +708,7 @@
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-11-30-proprietarios-de-imoveis-tem-ate-esta-segunda-feira-para-pagar-o-imi-98df3eea": {
         "category": null,
-        "timestamp": "2026-11-30T15:01:19.252261+00:00",
+        "timestamp": "2026-11-30T15:15:56.119524+00:00",
         "title": "Último dia para pagar o IMI: proprietários de imóveis têm até esta segunda-feira para liquidar o imp...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -743,7 +736,7 @@
     },
     "https://expresso.pt/custo-vida/2026-11-30-inflacao-recua-para-34-em-novembro-com-alivio-dos-combustiveis-e-hoteis-7851b10a": {
         "category": null,
-        "timestamp": "2026-11-30T15:01:18.725979+00:00",
+        "timestamp": "2026-11-30T15:15:56.068514+00:00",
         "title": "Inflação recua para 3,4% em novembro com alívio dos combustíveis e hotéis",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -752,6 +745,13 @@
         "category": null,
         "timestamp": "2026-11-30T14:01:17.651064+00:00",
         "title": "Bloco de Esquerda recupera lei de 2023 para propor IVA Zero no cabaz alimentar",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/arquivo/economia/worldgmc/2026-11-30-classificacao-da-4.-decisao---2.-fase-da-1.-volta-do-global-management-challenge-2026-658db981": {
+        "category": null,
+        "timestamp": "2026-11-30T15:15:56.247036+00:00",
+        "title": "Classificação da 4.ª Decisão - 2.ª Fase da 1.ª Volta do Global Management Challenge 2026",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
