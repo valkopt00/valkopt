@@ -561,7 +561,7 @@
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-11-30-um-filosofo-passou-um-ano-em-aplicacoes-de-encontros-amorosos-eis-o-que-aprendeu-sobre-a-natureza-humana-c78cc10d": {
         "category": null,
-        "timestamp": "2026-12-01T20:31:06.734468+00:00",
+        "timestamp": "2026-12-01T20:45:49.838589+00:00",
         "title": "Um filósofo passou um ano em aplicações de encontros amorosos: eis o que aprendeu sobre a natureza h...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -589,7 +589,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-01-seguro-avisa-que-esta-acima-de-jogos-partidarios-e-lanca-apelo-a-classe-politica-pensem-no-pais-antes-de-qualquer-coisa-5f6ab8ba": {
         "category": null,
-        "timestamp": "2026-12-01T20:31:06.174895+00:00",
+        "timestamp": "2026-12-01T20:45:49.285558+00:00",
         "title": "Seguro avisa que está acima de jogos partidários e lança apelo à classe política: \"Pensem no país\" a...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -612,6 +612,13 @@
         "category": null,
         "timestamp": "2026-12-01T20:31:06.128899+00:00",
         "title": "Portugal condena ataques russos a Kiev que atingiram residência do embaixador britânico",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/guerra-ucrania/2026-12-01-portugal-condena-ataques-russos-a-kiev-que-atingiram-residencia-do-embaixador-britanico.-mostra-um-padrao-de-provocacao-e-agressividade-b6f243f4": {
+        "category": null,
+        "timestamp": "2026-12-01T20:45:49.240392+00:00",
+        "title": "Portugal condena ataques russos a Kiev que atingiram residência do embaixador britânico. \"Mostra um ...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
