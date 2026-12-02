@@ -463,21 +463,21 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-02-aliados-mas-nao-incondicionais-quanto-mais-a-russia-se-afunda-no-isolamento-menos-os-parceiros-se-comportam-como-satelites-obedientes-225d0668": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:01.006576+00:00",
+        "timestamp": "2026-12-02T19:31:10.572582+00:00",
         "title": "Aliados, mas não incondicionais: “Quanto mais a Rússia se afunda no isolamento, menos os parceiros s...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/restaurantes/2026-12-02-restaurantes-no-centro-de-lisboa-o-chefe-antonio-lobo-xavier-abriu-um-espaco-polemico-96d8b653": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:01.066994+00:00",
+        "timestamp": "2026-12-02T19:31:10.630598+00:00",
         "title": "Restaurantes: No centro de Lisboa o chefe António Lobo Xavier abriu um espaço “Polémico”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://observador.pt/especiais/entrevista-a-xavier-barreto-pertencer-a-um-partido-nao-e-cadastro-nao-pode-e-ser-o-criterio-para-uma-nomeacao/": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:01.450249+00:00",
+        "timestamp": "2026-12-02T19:31:10.980284+00:00",
         "title": "“Pertencer a um partido não pode ser critério para nomeação\"",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -491,14 +491,14 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-02-cazador-resources-desiste-de-prospecao-de-ouro-em-ferreira-do-zezere-apos-oposicao-popular-f3640325": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:00.947753+00:00",
+        "timestamp": "2026-12-02T19:31:10.511904+00:00",
         "title": "Cazador Resources desiste de prospeção de ouro em Ferreira do Zêzere após oposição popular",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/nato/2026-12-02-polonia-pede-a-nato-que-avalie-a-possibilidade-de-destruir-misseis-e-drones-russos-603f3ddd": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:00.890723+00:00",
+        "timestamp": "2026-12-02T19:31:10.453176+00:00",
         "title": "Polónia pede à NATO que avalie a possibilidade de destruir mísseis e drones russos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -512,7 +512,7 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-02-byd-entrega-500-mil-carros-em-novembro-e-bate-recorde-a-boleia-das-exportacoes-4958d18f": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:00.255060+00:00",
+        "timestamp": "2026-12-02T19:31:09.729497+00:00",
         "title": "BYD entrega 500 mil carros em novembro e bate recorde à boleia das exportações",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -526,8 +526,15 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-02-totalenergies-compra-portefolio-de-ativos-solares-da-enerparc-na-alemanha-b885bf0a": {
         "category": null,
-        "timestamp": "2026-12-02T19:16:00.311751+00:00",
+        "timestamp": "2026-12-02T19:31:09.789724+00:00",
         "title": "TotalEnergies compra portefólio de ativos solares da Enerparc na Alemanha",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/seguranca-privada-dois-em-cada-tres-contratos-com-estado-adjudicados-abaixo-do-custo-legal": {
+        "category": null,
+        "timestamp": "2026-12-02T19:31:11.052793+00:00",
+        "title": "Segurança Privada: dois em cada três contratos com Estado adjudicados abaixo do custo legal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
