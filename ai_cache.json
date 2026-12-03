@@ -27,13 +27,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.rtp.pt/noticias/hoquei/treinador-de-hoquei-em-patins-do-sporting-suspenso-por-tres-meses_d1782145": {
-        "category": null,
-        "timestamp": "2026-11-28T11:01:15.089453+00:00",
-        "title": "Treinador de hóquei em patins do Sporting suspenso por três meses",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/media-comunicacao/2026-11-27-mais-um-rombo-no-jornalismo-de-proximidade-porto-canal-suspende-conteudos-informativos-e-despede-15-trabalhadores-bf0f496c": {
         "category": null,
         "timestamp": "2026-11-28T21:45:54.300442+00:00",
@@ -449,7 +442,7 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-02-guerra-na-ucrania-rubio-avisa-para-risco-de-alastrar-do-conflito-e-kiev-pede-misseis-para-defender-espaco-aereo-europeu-e8230cbc": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:14.457444+00:00",
+        "timestamp": "2026-12-03T11:16:07.718683+00:00",
         "title": "Guerra na Ucrânia: Rubio avisa para risco de \"alastrar\" do conflito e Kiev pede mísseis para defende...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -463,14 +456,14 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-02-quando-chegar-a-belem-decido-seguro-recusa-desvendar-futuro-do-orcamento-do-estado-e-insiste-nos-entendimentos-d5dd64a2": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:14.233403+00:00",
+        "timestamp": "2026-12-03T11:16:07.464976+00:00",
         "title": "“Quando chegar a Belém, decido”: Seguro recusa desvendar futuro do Orçamento do Estado e insiste nos...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-02-ataques-russos-atingem-embaixada-alema-na-ucrania-e-fazem-24-mortos-03459b85": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:14.433955+00:00",
+        "timestamp": "2026-12-03T11:16:07.690177+00:00",
         "title": "Ataques russos atingem embaixada alemã na Ucrânia e fazem 24 mortos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -484,22 +477,29 @@
     },
     "https://expresso.pt/media-comunicacao/2026-12-02-ps-pede-escalerecimentos-ao-governo-sobre-despedimento-coletivo-no-porto-canal-ba270804": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:14.209745+00:00",
+        "timestamp": "2026-12-03T11:16:07.435174+00:00",
         "title": "PS pede escalerecimentos ao Governo sobre despedimento coletivo no Porto Canal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:12.354453+00:00",
+        "timestamp": "2026-12-03T11:16:06.386040+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-03-paulo-rangel-expressa-grande-preocupacao-com-o-aumento-da-agressividade-dos-ataques-russos-40f8c5f7": {
         "category": null,
-        "timestamp": "2026-12-03T11:01:12.131366+00:00",
+        "timestamp": "2026-12-03T11:16:05.730408+00:00",
         "title": "Paulo Rangel expressa \"grande preocupação\" com o aumento da agressividade dos ataques russos",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/natacao/henrique-silva-24o-nos-200-mariposa-dos-mundiais-de-piscina-curta_d1783112": {
+        "category": null,
+        "timestamp": "2026-12-03T11:16:05.575882+00:00",
+        "title": "Henrique Silva 24.º nos 200 mariposa dos Mundiais de piscina curta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
