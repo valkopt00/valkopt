@@ -34,13 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/europa-viva/detalhe/entraves-a-ajuda-da-ue-ao-esforco-de-guerra-de-kiev": {
-        "category": null,
-        "timestamp": "2026-11-29T09:15:48.632086+00:00",
-        "title": "Entraves à ajuda da UE ao esforço de guerra de Kiev",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-11-29-ataques-russos-matam-10-civis-na-ucrania-67b8787a": {
         "category": null,
         "timestamp": "2026-11-30T09:15:53.247941+00:00",
@@ -421,7 +414,7 @@
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.064487+00:00",
+        "timestamp": "2026-12-04T09:15:52.774401+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -589,70 +582,70 @@
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-viseu.-mulher-assassinada-fez-duas-queixas-06913d8d": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.396072+00:00",
+        "timestamp": "2026-12-04T09:15:51.303136+00:00",
         "title": "Viseu. Mulher assassinada fez duas queixas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-03-fe-pijamas-e-familia-o-natal-de-ana-barbara-pedrosa-henrique-monteiro-e-henrique-raposo-2e41d240": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.429053+00:00",
+        "timestamp": "2026-12-04T09:15:51.368886+00:00",
         "title": "Fé, pijamas e família: o Natal de Ana Bárbara Pedrosa, Henrique Monteiro e Henrique Raposo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/economia": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.453741+00:00",
+        "timestamp": "2026-12-04T09:15:51.430380+00:00",
         "title": "A 1ª página do Expresso Economia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.479637+00:00",
+        "timestamp": "2026-12-04T09:15:52.569698+00:00",
         "title": "É NATAL: Contos e convicções do reencontro familiar, na revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/ideias": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.503724+00:00",
+        "timestamp": "2026-12-04T09:15:52.632315+00:00",
         "title": "IDEIAS: Quando o \"facto político\" morou em Belém",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.526662+00:00",
+        "timestamp": "2026-12-04T09:15:52.699169+00:00",
         "title": "A primeira página do Expresso",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-banca.-juros-dos-depositos-sobem-para-2-em-outubro-3db3fd17": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.745929+00:00",
+        "timestamp": "2026-12-04T09:15:52.922259+00:00",
         "title": "Banca. Juros dos depósitos sobem para 2% em outubro",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-automoveis.-vendas-globais-da-byd-aceleram-09273deb": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:18.770694+00:00",
+        "timestamp": "2026-12-04T09:15:52.985631+00:00",
         "title": "Automóveis. Vendas globais da BYD aceleram",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/a-abrir/a-semana/2026-12-03-isaltino-radicalmente-moderado-1e5ad122": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:19.661492+00:00",
+        "timestamp": "2026-12-04T09:15:53.620636+00:00",
         "title": "Isaltino “radicalmente moderado”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-capitolio-passou-a-pente-fino-o-passado-de-huang-em-busca-de-garantias-para-o-futuro-dos-eua-4f148090": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:20.137223+00:00",
+        "timestamp": "2026-12-04T09:15:53.967518+00:00",
         "title": "Capitólio passou a pente fino o passado de Huang, em busca de garantias para o futuro dos EUA",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -673,7 +666,7 @@
     },
     "https://expresso.pt/design/2026-12-03-design-shokuhin-sampuru-a-arte-de-imitar-alimentos-1dae2bfb": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:20.162408+00:00",
+        "timestamp": "2026-12-04T09:15:54.032953+00:00",
         "title": "Design: Shokuhin sampuru, a arte de imitar alimentos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -701,7 +694,7 @@
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/voos-rente-ao-chao-sao-voos_1783310": {
         "category": null,
-        "timestamp": "2026-12-04T09:01:16.582434+00:00",
+        "timestamp": "2026-12-04T09:15:50.827224+00:00",
         "title": "Voos rente ao chão são voos?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
