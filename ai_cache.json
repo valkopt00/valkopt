@@ -393,7 +393,7 @@
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.375705+00:00",
+        "timestamp": "2026-12-04T15:31:09.569026+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -561,35 +561,35 @@
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-viseu.-mulher-assassinada-fez-duas-queixas-06913d8d": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.498598+00:00",
+        "timestamp": "2026-12-04T15:31:10.153780+00:00",
         "title": "Viseu. Mulher assassinada fez duas queixas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-03-fe-pijamas-e-familia-o-natal-de-ana-barbara-pedrosa-henrique-monteiro-e-henrique-raposo-2e41d240": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.558636+00:00",
+        "timestamp": "2026-12-04T15:31:10.196540+00:00",
         "title": "Fé, pijamas e família: o Natal de Ana Bárbara Pedrosa, Henrique Monteiro e Henrique Raposo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/economia": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.639827+00:00",
+        "timestamp": "2026-12-04T15:31:10.244987+00:00",
         "title": "A 1ª página do Expresso Economia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.706329+00:00",
+        "timestamp": "2026-12-04T15:31:10.299029+00:00",
         "title": "É NATAL: Contos e convicções do reencontro familiar, na revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/ideias": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:51.782950+00:00",
+        "timestamp": "2026-12-04T15:31:10.343736+00:00",
         "title": "IDEIAS: Quando o \"facto político\" morou em Belém",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -680,7 +680,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-04-livre-contabiliza-mais-de-40-entrevistas-televisivas-a-ventura-em-dez-meses-e-apresenta-queixa-a-erc-41b8dc06": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:50.443172+00:00",
+        "timestamp": "2026-12-04T15:31:08.555535+00:00",
         "title": "Livre contabiliza mais de 40 entrevistas televisivas a Ventura em dez meses e apresenta queixa à ERC",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -694,7 +694,7 @@
     },
     "https://expresso.pt/russia/2026-12-04-pelo-menos-cinco-mortos-em-incendio-num-centro-de-investigacao-nuclear-russo-4312c7ff": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:49.499697+00:00",
+        "timestamp": "2026-12-04T15:31:08.149465+00:00",
         "title": "Pelo menos cinco mortos em incêndio num centro de investigação nuclear russo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -708,15 +708,22 @@
     },
     "https://expresso.pt/nato/2026-12-04-se-a-russia-iniciar-uma-guerra-aberta-contra-ue-ou-nato-fecharemos-o-mar-baltico-avisa-estonia-19f8e00d": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:49.439981+00:00",
+        "timestamp": "2026-12-04T15:31:08.100929+00:00",
         "title": "“Se a Rússia iniciar uma guerra aberta contra UE ou NATO, fecharemos o Mar Báltico”, avisa Estónia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/natacao/leon-marchand-consegue-mais-um-recorde-nos-mundiais-de-piscina-curta_d1783391": {
         "category": null,
-        "timestamp": "2026-12-04T15:15:49.845841+00:00",
+        "timestamp": "2026-12-04T15:31:08.499557+00:00",
         "title": "Léon Marchand consegue mais um recorde nos Mundiais de piscina curta",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/presidencia-republica/2026-12-04-mais-discreto-ou-mais-visivel-seguro-garante-que-vai-ultrapassar-obstaculos-b15bab8a": {
+        "category": null,
+        "timestamp": "2026-12-04T15:31:09.512439+00:00",
+        "title": "Mais \"discreto\" ou mais \"visível\", Seguro garante que vai ultrapassar \"obstáculos\"",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
