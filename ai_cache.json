@@ -274,7 +274,7 @@
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:03.900027+00:00",
+        "timestamp": "2026-12-06T01:45:58.192414+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -659,14 +659,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-04-ucrania-ue-reino-unido-e-nato-pedem-a-russia-que-inicie-negociacoes-sem-mais-demoras-4eb995fb": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:03.005995+00:00",
+        "timestamp": "2026-12-06T01:45:57.304737+00:00",
         "title": "Ucrânia: UE, Reino Unido e NATO pedem à Rússia que inicie negociações \"sem mais demoras\"",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-12-05-contabilistas-entendem-que-irs-de-10-sobre-rendas-acaba-e-pedem-esclarecimento-ao-fisco-7cfbc48f": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:02.957584+00:00",
+        "timestamp": "2026-12-06T01:45:57.278265+00:00",
         "title": "Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento ao Fisco",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -680,21 +680,21 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-05-sombra-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=sombra-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:03.728157+00:00",
+        "timestamp": "2026-12-06T01:45:58.148211+00:00",
         "title": "Sombra. Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2026-12-05-video-casas-inundadas-e-carros-arrastados-pela-forca-da-agua-as-imagens-da-chuva-forte-em-sao-miguel-67a9b1d1": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:02.905233+00:00",
+        "timestamp": "2026-12-06T01:45:57.252554+00:00",
         "title": "Casas inundadas e carros arrastados pela força da água: as imagens da chuva forte em São Miguel",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-05-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano-521df09f": {
         "category": null,
-        "timestamp": "2026-12-06T01:31:02.857747+00:00",
+        "timestamp": "2026-12-06T01:45:57.223292+00:00",
         "title": "Pelo menos oito mortos em ataques russos ao território ucraniano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -731,6 +731,41 @@
         "category": null,
         "timestamp": "2026-12-06T00:30:59.103601+00:00",
         "title": "Cinco petroleiros atingidos no Estreito de Ormuz",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/domingo/detalhe/vicente-urbino-de-freitas-o-medico-envenenador": {
+        "category": null,
+        "timestamp": "2026-12-06T01:45:57.730699+00:00",
+        "title": "Vicente Urbino de Freitas, o médico envenenador",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/mais-cm/especiais/europa-viva/detalhe/europa-acode-a-ucrania-em-semana-de-ofensiva-russa": {
+        "category": null,
+        "timestamp": "2026-12-06T01:45:57.759304+00:00",
+        "title": "Europa acode à Ucrânia em semana de ofensiva russa",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/domingo/detalhe/henrique-cymerman-o-papa-francisco-estava-tres-passos-a-frente": {
+        "category": null,
+        "timestamp": "2026-12-06T01:45:57.786379+00:00",
+        "title": "Henrique Cymerman: “O Papa Francisco estava trÃªs passos Ã  frente”",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/domingo/detalhe/o-retrato-de-meio-seculo-de-poder-em-democracia": {
+        "category": null,
+        "timestamp": "2026-12-06T01:45:57.835058+00:00",
+        "title": "O retrato de meio século de poder em democracia",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/domingo/detalhe/atacados-duas-e-tres-vezes-por-dia-durante-15-dias": {
+        "category": null,
+        "timestamp": "2026-12-06T01:45:57.860120+00:00",
+        "title": "A minha guerra: \"Atacados duas e trÃªs vezes por dia durante 15 dias”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
