@@ -34,13 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/eisenkot-chega-a-acordo-de-coligacao-com-partido-politico-de-centro-direita": {
-        "category": null,
-        "timestamp": "2026-12-01T15:01:14.434242+00:00",
-        "title": "Eisenkot chega a acordo de coligação com partido político de centro-direita",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-01-portugal-condena-ataques-russos-a-kiev-que-atingiram-residencia-do-embaixador-britanico-b6f243f4": {
         "category": null,
         "timestamp": "2026-12-01T20:31:06.128899+00:00",
@@ -232,7 +225,7 @@
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-06T15:01:14.533844+00:00",
+        "timestamp": "2026-12-06T15:15:51.611556+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -645,14 +638,14 @@
     },
     "https://expresso.pt/curtas/2026-12-05-video-casas-inundadas-e-carros-arrastados-pela-forca-da-agua-as-imagens-da-chuva-forte-em-sao-miguel-67a9b1d1": {
         "category": null,
-        "timestamp": "2026-12-06T15:01:13.996546+00:00",
+        "timestamp": "2026-12-06T15:15:50.938218+00:00",
         "title": "Casas inundadas e carros arrastados pela força da água: as imagens da chuva forte em São Miguel",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-05-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano-521df09f": {
         "category": null,
-        "timestamp": "2026-12-06T15:01:13.958481+00:00",
+        "timestamp": "2026-12-06T15:15:50.875361+00:00",
         "title": "Pelo menos oito mortos em ataques russos ao território ucraniano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -743,14 +736,14 @@
     },
     "https://expresso.pt/lusa/2026-12-06-adolescente-de-15-anos-morto-a-tiro-no-concelho-do-seixal-d04ea114": {
         "category": null,
-        "timestamp": "2026-12-06T15:01:13.897400+00:00",
+        "timestamp": "2026-12-06T15:15:50.836425+00:00",
         "title": "Adolescente de 15 anos morto a tiro no concelho do Seixal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-06-chuva-em-sao-miguel-ultrapassou-previsoes-iniciais-diz-o-ipma-b359fb68": {
         "category": null,
-        "timestamp": "2026-12-06T15:01:13.857858+00:00",
+        "timestamp": "2026-12-06T15:15:50.796930+00:00",
         "title": "Chuva em São Miguel ultrapassou previsões iniciais diz o IPMA",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
