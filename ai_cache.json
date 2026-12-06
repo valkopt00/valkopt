@@ -20,13 +20,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.rtp.pt/noticias/o-essencial/o-essencial-a-nova-realidade-politica-em-espanha-e-as-paralisacoes-na-funcao-publica_n1782609": {
-        "category": null,
-        "timestamp": "2026-12-01T10:15:53.997254+00:00",
-        "title": "O Essencial. A nova realidade política em Espanha e as paralisações na função pública",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/semanario/revista-e/-e/2026-11-30-um-filosofo-passou-um-ano-em-aplicacoes-de-encontros-amorosos-eis-o-que-aprendeu-sobre-a-natureza-humana-c78cc10d": {
         "category": null,
         "timestamp": "2026-12-01T22:31:09.159485+00:00",
@@ -267,7 +260,7 @@
     },
     "https://observador.pt/interativo/zoom-out-2026/": {
         "category": null,
-        "timestamp": "2026-12-06T10:01:13.505343+00:00",
+        "timestamp": "2026-12-06T10:15:57.348189+00:00",
         "title": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -659,7 +652,7 @@
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-12-05-contabilistas-entendem-que-irs-de-10-sobre-rendas-acaba-e-pedem-esclarecimento-ao-fisco-7cfbc48f": {
         "category": null,
-        "timestamp": "2026-12-06T10:01:12.843188+00:00",
+        "timestamp": "2026-12-06T10:15:56.438877+00:00",
         "title": "Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento ao Fisco",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -673,21 +666,21 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-05-sombra-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=sombra-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-06T10:01:13.459264+00:00",
+        "timestamp": "2026-12-06T10:15:59.367027+00:00",
         "title": "Sombra. Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2026-12-05-video-casas-inundadas-e-carros-arrastados-pela-forca-da-agua-as-imagens-da-chuva-forte-em-sao-miguel-67a9b1d1": {
         "category": null,
-        "timestamp": "2026-12-06T10:01:12.812398+00:00",
+        "timestamp": "2026-12-06T10:15:56.394051+00:00",
         "title": "Casas inundadas e carros arrastados pela força da água: as imagens da chuva forte em São Miguel",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-05-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano-521df09f": {
         "category": null,
-        "timestamp": "2026-12-06T10:01:12.779709+00:00",
+        "timestamp": "2026-12-06T10:15:56.348491+00:00",
         "title": "Pelo menos oito mortos em ataques russos ao território ucraniano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -771,7 +764,7 @@
     },
     "https://www.rtp.pt/noticias/lusa/gil-vicente-e-academico-de-viseu-procuram-manter-se-no-topo_d1783679": {
         "category": null,
-        "timestamp": "2026-12-06T09:45:53.737336+00:00",
+        "timestamp": "2026-12-06T10:15:57.018231+00:00",
         "title": "Gil Vicente e Académico de Viseu procuram manter-se no topo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
