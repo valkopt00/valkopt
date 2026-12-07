@@ -1,6 +1,66 @@
 {
     "Últimas": [
         {
+            "link": "https://jornaleconomico.sapo.pt/noticias/apavt-quer-setor-valorizado-na-estrategia-turistica-do-pais/",
+            "normalized_title": "apavt quer setor valorizado na estrategia turistica do pais",
+            "normalized_description": "marco sequeira encerrou o 51 º congresso da apavt em marraquexe reafirmando as prioridades do setor alertando para os constrangimentos"
+        },
+        {
+            "link": "https://www.zerozero.pt/noticias/fc-porto-prepara-liverpool-com-tres-ausencias/1281447",
+            "normalized_title": "fc porto prepara liverpool com tres ausencias",
+            "normalized_description": "o fc porto arrancou esta segunda feira a preparacao para a deslocacao a anfield onde vai defrontar o liverpool na quarta feira em partida"
+        },
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/portugal-cai-para-20-o-lugar-no-indice-de-competitividade-sustentavel-mas-lidera-o-sul-da-europa/",
+            "normalized_title": "portugal cai para 20 º lugar no indice de competitividade sustentavel mas lidera o sul da europa",
+            "normalized_description": "apesar da descida o pais continua a ser o mais bem classificado do sul da europa a frente de espanha 30 º mais uma posicao e de italia 32 º"
+        },
+        {
+            "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/pais-com-60-anos-vao-poder-doar-casas-aos-filhos-sem-pagar-imposto-o-que-muda-a-partir-de-2027",
+            "normalized_title": "pais com 60 anos vao poder doar casas aos filhos sem pagar imposto o que muda a partir de 2027",
+            "normalized_description": "quem quer passar uma casa aos filhos em vida vai poder faze lo sem pagar imposto do selo a medida foi aprovada no orcamento do estado para 2027 e"
+        },
+        {
+            "link": "https://expresso.pt/cultura/2026-12-07-biblioteca-lobo-antunes-abre-em-lisboa-com-11-mil-obras-doadas-a-camara-de-lisboa-4010f78c",
+            "normalized_title": "biblioteca lobo antunes abre em lisboa com 11 mil obras doadas a camara de lisboa",
+            "normalized_description": "a biblioteca de benfica antonio lobo antunes abriu hoje portas na antiga fabrica simoes em benfica com cerca de 11 mil obras do espolio"
+        },
+        {
+            "link": "https://caras.pt/realeza/2026-12-07-amalia-dos-paises-baixos-faz-23-anos-os-gestos-que-dizem-muito-sobre-a-futura-rainha/",
+            "normalized_title": "amalia dos paises baixos faz 23 anos os gestos que dizem muito sobre a futura rainha",
+            "normalized_description": "da decisao de abdicar de uma dotacao milionaria ao gesto de gratidao para com madrid a filha mais velha dos reis willem alexander e maxima"
+        },
+        {
+            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/jovem-de-19-anos-encontrado-morto-em-coimbra-tera-sido-maltratado-e-executado-em-ajuste-de-contas",
+            "normalized_title": "jovem de 19 anos encontrado morto em coimbra tera sido maltratado e executado em ajuste de contas",
+            "normalized_description": "rogerio foi raptado na sexta feira e foi encontrado morto esta segunda feira com varios tiros de cacadeira e sinais de violencia numa zona de mato"
+        },
+        {
+            "link": "https://expresso.pt/podcasts/economia-dia-a-dia/2026-12-07-tesla-e-spacex-porque-falhou-um-dos-negocios-mais-ambiciosos-de-elon-musk--b33d7bcd",
+            "normalized_title": "tesla e spacex porque falhou um dos negocios mais ambiciosos de elon musk",
+            "normalized_description": "dos automoveis eletricos a exploracao espacial passando pela inteligencia artificial elon musk tem vindo a apostar em diferentes areas de negocio"
+        },
+        {
+            "link": "https://caras.pt/realeza/2026-12-07-meghan-markle-protagoniza-visita-surpresa-a-restaurante-tradicional-em-roma/",
+            "normalized_title": "meghan markle protagoniza visita surpresa a restaurante tradicional em roma",
+            "normalized_description": "durante uma escapadinha a capital italiana com amigas duquesa de sussex jantou de forma discreta e entrou na cozinha para cumprimentar os"
+        },
+        {
+            "link": "https://expresso.pt/governo/2026-12-07-por-mim-estava-decidido-montenegro-quer-5-de-lufthansa-que-em-troca-fica-com-a-tap-toda-f80f7c26",
+            "normalized_title": "por mim estava decidido montenegro quer 5 de lufthansa que em troca fica com a tap toda",
+            "normalized_description": "o primeiro ministro confirmou a intencao manifestada pelo secretario de estado dos transportes de que o estado portugues quer privatizar a"
+        },
+        {
+            "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/em-direto-siga-a-conferencia-de-paulo-fonseca-de-antevisao-ao-jogo-com-a-roma",
+            "normalized_title": "em direto siga a conferencia de paulo fonseca de antevisao ao jogo com a roma",
+            "normalized_description": "encontro da 6 ª jornada da liga dos campeoes agendado para amanha 20 horas"
+        },
+        {
+            "link": "https://www.cmjornal.pt/portugal/detalhe/autoridade-maritima-realiza-buscas-por-tripulante-desaparecido-na-ilha-da-madeira",
+            "normalized_title": "autoridade maritima realiza buscas por tripulante desaparecido na ilha da madeira",
+            "normalized_description": "embarcacao encontrava se a navegar ao largo da ribeira brava antes de colidir contra a zona rochosa desconhecendo se as causas que estao na origem"
+        },
+        {
             "link": "https://www.zerozero.pt/noticias/pochettino-e-a-lesao-de-leny-yoro-quem-se-preocupa-com-a-saude-dos-jogadores/1281445",
             "normalized_title": "pochettino e a lesao de leny yoro quem se preocupa com a saude dos jogadores",
             "normalized_description": "a recusa da premier league em conceder mais tempo de aquecimento antes do encontro com o coventry tera contribuido para a lesao muscular de leny"
@@ -9,6 +69,11 @@
             "link": "https://observador.pt/2026/12/07/privatizacao-da-tap-governo-quis-atirar-a-bola-para-oposicao-mas-acabou-a-defesa-e-a-negar-aceleracao-de-venda-a-100/",
             "normalized_title": "governo atira venda de 100 da tap para acordo com oposicao",
             "normalized_description": "pinto luz nega aceleracao no calendario de privatizacao total da tap mas quer discutir ja esta opcao com os partidos ps ainda nao emite opiniao e"
+        },
+        {
+            "link": "https://caras.pt/famosos/2026-12-07-elma-aveiro-ostenta-mala-de-luxo-da-louis-vuitton-avaliada-em-3-600-euros/",
+            "normalized_title": "elma aveiro ostenta mala de luxo da louis vuitton avaliada em 3 600 euros",
+            "normalized_description": "a empresaria surgiu nas redes sociais com um visual elegante mas foi o acessorio exclusivo da casa francesa que roubou todas as atencoes o post elma"
         },
         {
             "link": "https://www.zerozero.pt/noticias/dylan-collard-volta-a-arrecadar-premio-de-defesa-do-mes-da-ii-liga/1281401",
@@ -26,6 +91,11 @@
             "normalized_description": "a via verde vai atualizar os precos de varios servicos a partir de 18 de janeiro de 2027 esta e a segunda subida em menos de um ano e em algumas"
         },
         {
+            "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/joao-fonseca-na-retina-de-marco-silva-capitao-do-benfica-b-a-procura-de-uma-oportunidade",
+            "normalized_title": "joao fonseca na retina de marco silva capitao do benfica b a procura de uma oportunidade",
+            "normalized_description": "central tem sido uma das figuras da campanha da formacao secundaria"
+        },
+        {
             "link": "https://www.zerozero.pt/noticias/ud-leiria-0-0-gd-chaves-rola-a-bola-em-leiria/1281413",
             "normalized_title": "ud leiria 0 0 gd chaves rola a bola em leiria",
             "normalized_description": "comecou a partida acompanhe aqui o ud leiria x gd chaves em direto e ao minuto com todas as estatisticas e as curiosidades mais interessantes"
@@ -39,6 +109,11 @@
             "link": "https://www.cmjornal.pt/portugal/detalhe/operacao-da-psp-no-cais-do-sodre-segurancas-libertados-mas-proibidos-de-ir-a-rua-cor-de-rosa",
             "normalized_title": "operacao da psp no cais do sodre segurancas libertados mas proibidos de ir a rua cor de rosa",
             "normalized_description": "apenas dois dos 12 detidos na sexta feira pela psp de lisboa ficam em prisao domiciliaria"
+        },
+        {
+            "link": "https://www.zerozero.pt/noticias/ud-leiria-0-0-gd-chaves-esajas-atira-ao-lado/1281413",
+            "normalized_title": "ud leiria 0 0 gd chaves esajas atira ao lado",
+            "normalized_description": "comecou a partida acompanhe aqui o ud leiria x gd chaves em direto e ao minuto com todas as estatisticas e as curiosidades mais interessantes"
         },
         {
             "link": "https://jornaleconomico.sapo.pt/noticias/le-pen-e-melenchon-defendem-direito-de-criticar-a-comunicacao-social-em-franca/",
@@ -58,6 +133,11 @@
         {
             "link": "https://www.noticiasaominuto.com/tech/3094711/openai-em-maus-lencois-receita-ficou-20-abaixo-do-esperado#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "openai em maus lencois receita ficou 20 abaixo do esperado",
+            "normalized_description": ""
+        },
+        {
+            "link": "https://www.noticiasaominuto.com/lifestyle/3095822/covid-19-os-sintomas-mais-comuns-a-que-deve-estar-atento-em-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+            "normalized_title": "covid 19 os sintomas mais comuns a que deve estar atento em dezembro",
             "normalized_description": ""
         },
         {
@@ -289,6 +369,11 @@
             "link": "https://www.record.pt/opiniao/detalhe/movimento-associativo-posto-de-lado-no-oe",
             "normalized_title": "movimento associativo posto de lado no oe",
             "normalized_description": "voz do desporto"
+        },
+        {
+            "link": "https://www.rtp.pt/noticias/economia/oportunidade-de-ouro-montenegro-sublinha-que-secretario-de-estado-nao-disse-nada-de-novo-ao-sugerir-venda-total-da-tap_n1783950",
+            "normalized_title": "oportunidade de ouro montenegro sublinha que secretario de estado nao disse nada de novo ao sugerir venda total da tap",
+            "normalized_description": "o primeiro ministro sublinhou que o secretario de estado das infraestruturas nao disse nada de novo ao sugerir que se avance ja para a venda total da"
         },
         {
             "link": "https://www.record.pt/futebol/futsal/detalhe/afonso-jesus-cauteloso-a-dinamarca-em-casa-cresce-e-tem-excelentes-finalizadores",
@@ -4719,69 +4804,14 @@
             "link": "https://www.noticiasaominuto.com/desporto/3095483/o-sporting-e-muito-maior-do-que-as-pessoas-pensam#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "o sporting e muito maior do que as pessoas pensam",
             "normalized_description": ""
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/07/culturaipsilon/noticia/homicidios-domicilio-mudou-cidade-misterios-tv-2197199",
-            "normalized_title": "porque e que homicidios ao domicilio mudou de cidade e outros misterios da tv",
-            "normalized_description": "terca feira estreiam se dois dos dez novos episodios da 6 ª temporada da serie de steve martin martin short e selena gomez num novo local quantos"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/mundo/uniao-europeia-marine-le-pen-quer-alianca-entre-franca-italia-e-espanha_v1783840",
-            "normalized_title": "uniao europeia marine le pen quer alianca entre franca italia e espanha",
-            "normalized_description": "marine le pen quer uma alianca entre franca italia e espanha para reformar a uniao europeia"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/mundo/lider-democrata-anuncia-reforma-com-duras-criticas-a-trump_v1783839",
-            "normalized_title": "lider democrata anuncia reforma com duras criticas a trump",
-            "normalized_description": "chuck schumer vai deixar a politica no final do atual mandato o anuncio foi feito pelo proprio lider dos democratas no senado norte americano num"
-        },
-        {
-            "link": "https://pt.euronews.com/2026/12/07/estados-unidos-caca-abatido-perto-de-ormuz-foi-alvo-incorreto-de-aeronave-aliada",
-            "normalized_title": "estados unidos caca abatido perto de ormuz foi alvo incorreto de aeronave aliada",
-            "normalized_description": "um piloto ejetou se de emergencia e foi resgatado depois de um caca f 16 norte americano se despenhar sobre o estreito de ormuz na sexta feira"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/noticiario-antena1/07h-varios-ciberataques-na-asia-condicionam-empresas_a1_1783838",
-            "normalized_title": "07h varios ciberataques na asia condicionam empresas",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.record.pt/modalidades/tenis/detalhe/adeus-ao-jamor-nuno-borges-jaime-faria-e-henrique-rocha-deixam-de-estar-exclusivamente-ligados-ao-car",
-            "normalized_title": "adeus ao jamor nuno borges jaime faria e henrique rocha deixam de estar exclusivamente ligados ao car",
-            "normalized_description": "onde ate agora viviam e treinavam ao abrigo de um protocolo com a fp tenis"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/fama/3095482/ana-expulsa-do-big-brother-em-clima-de-tenso-humilhacao-desnecessaria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "ana expulsa do big brother em clima de tenso humilhacao desnecessaria",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/desporto/3095481/liverpool-coloca-fc-porto-em-sentido-vai-ter-de-aguentar-se-bem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "liverpool coloca fc porto em sentido vai ter de aguentar se bem",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/pais/3095478/ubi-aposta-em-investigacao-conjunta-com-macau-sobre-longevidade-saudavel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "ubi aposta em investigacao conjunta com macau sobre longevidade",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/fama/3095482/ana-expulsa-do-big-brother-em-clima-tenso-humilhacao-desnecessaria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "ana expulsa do big brother em clima tenso humilhacao desnecessaria",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/mundo/casa-branca-defende-postura-de-trump-face-a-russia-para-alcancar-a-paz_v1783837",
-            "normalized_title": "casa branca defende postura de trump face a russia para alcancar a paz",
-            "normalized_description": "o secretario de imprensa da casa branca mike waltz afirma que donald trump tem de assumir o papel de mediador para acabar com a guerra na ucrania"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/cultura/3095461/documentario-naza-disponivel-gratuitamente-online-a-partir-de-hoje#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "documentario naza disponivel gratuitamente online a partir de hoje",
-            "normalized_description": ""
         }
     ],
     "Nacional": [
+        {
+            "link": "https://www.cmjornal.pt/portugal/detalhe/autoridade-maritima-realiza-buscas-por-tripulante-desaparecido-na-ilha-da-madeira",
+            "normalized_title": "autoridade maritima realiza buscas por tripulante desaparecido na ilha da madeira",
+            "normalized_description": "embarcacao encontrava se a navegar ao largo da ribeira brava antes de colidir contra a zona rochosa desconhecendo se as causas que estao na origem"
+        },
         {
             "link": "https://www.cmjornal.pt/portugal/detalhe/operacao-da-psp-no-cais-do-sodre-segurancas-libertados-mas-proibidos-de-ir-a-rua-cor-de-rosa",
             "normalized_title": "operacao da psp no cais do sodre segurancas libertados mas proibidos de ir a rua cor de rosa",
@@ -8296,31 +8326,6 @@
             "link": "https://www.cmjornal.pt/portugal/detalhe/pastor-denuncia-ataque-de-lobo-a-18-ovelhas-em-viana-do-castelo",
             "normalized_title": "pastor denuncia ataque de lobo a 18 ovelhas em viana do castelo",
             "normalized_description": "criador de gado disse que o seu rebanho sofreu um primeiro ataque em janeiro deste ano"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/pais/infraestruturas-de-portugal-ignora-recomendacoes-de-seguranca_v1782987",
-            "normalized_title": "infraestruturas de portugal ignora recomendacoes de seguranca",
-            "normalized_description": "a infraestruturas de portugal nao esta a cumprir as recomendacoes da autoridade nacional de seguranca ferroviaria em seis anos mais de 20 medidas"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/pais/3093557/pastor-denuncia-ataque-de-lobo-a-18-ovelhas-em-viana-do-castelo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "pastor denuncia ataque de lobo a 18 ovelhas em viana do castelo",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/pais/3093539/pr-considera-inaceitavel-haver-trabalhadores-pobres-e-defende-aumento-da-produtividade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "em portugal temos pessoas que trabalham e continuam pobres inaceitavel",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/pais/3093548/processo-para-pesquisa-de-ouro-tinha-fim-anunciado-camara-de-ansiao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "camara de ansiao processo para pesquisa de ouro tinha fim anunciado",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/cultura/3093550/carta-de-1439-sobre-descoberta-dos-acores-vai-ser-exposta-na-regiao-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "carta de 1439 sobre descoberta dos acores vai ser exposta na regiao em 2027",
-            "normalized_description": ""
         }
     ],
     "Mundo": [
@@ -12788,19 +12793,19 @@
             "link": "https://www.noticiasaominuto.com/mundo/3093560/guterres-considera-absolutamente-essencial-rapida-selecao-de-sucessor#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "guterres considera absolutamente essencial rapida selecao de sucessor",
             "normalized_description": ""
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/02/mundo/noticia/policia-ve-indicios-envolvimento-sanchez-caso-interferencia-justica-2197025",
-            "normalized_title": "policia ve indicios de envolvimento de sanchez em caso de interferencia na justica",
-            "normalized_description": "unidade de investigacao da guardia civil associa presidente do governo em funcoes a operacao para influenciar e desprestigiar casos judiciais"
-        },
-        {
-            "link": "https://expresso.pt/internacional/2026-12-02-senado-dos-eua-aprova-projeto-de-lei-para-divulgar-mais-ficheiros-do-caso-epstein-46dcb3d3",
-            "normalized_title": "senado dos eua aprova projeto de lei para divulgar mais ficheiros do caso epstein",
-            "normalized_description": "a proposta permite as vitimas recorrer aos tribunais para obter ficheiros da investigacao a casa branca nao esclareceu se donald trump vai promulgar"
         }
     ],
     "Desporto": [
+        {
+            "link": "https://www.zerozero.pt/noticias/fc-porto-prepara-liverpool-com-tres-ausencias/1281447",
+            "normalized_title": "fc porto prepara liverpool com tres ausencias",
+            "normalized_description": "o fc porto arrancou esta segunda feira a preparacao para a deslocacao a anfield onde vai defrontar o liverpool na quarta feira em partida"
+        },
+        {
+            "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/em-direto-siga-a-conferencia-de-paulo-fonseca-de-antevisao-ao-jogo-com-a-roma",
+            "normalized_title": "em direto siga a conferencia de paulo fonseca de antevisao ao jogo com a roma",
+            "normalized_description": "encontro da 6 ª jornada da liga dos campeoes agendado para amanha 20 horas"
+        },
         {
             "link": "https://www.zerozero.pt/noticias/pochettino-e-a-lesao-de-leny-yoro-quem-se-preocupa-com-a-saude-dos-jogadores/1281445",
             "normalized_title": "pochettino e a lesao de leny yoro quem se preocupa com a saude dos jogadores",
@@ -12812,6 +12817,11 @@
             "normalized_description": "o premio de defesa do mes da liga portugal 2 meu super esta novamente nas maos de dylan collard o defesa central do lusitania de lourosa foi o"
         },
         {
+            "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/joao-fonseca-na-retina-de-marco-silva-capitao-do-benfica-b-a-procura-de-uma-oportunidade",
+            "normalized_title": "joao fonseca na retina de marco silva capitao do benfica b a procura de uma oportunidade",
+            "normalized_description": "central tem sido uma das figuras da campanha da formacao secundaria"
+        },
+        {
             "link": "https://www.zerozero.pt/noticias/ud-leiria-0-0-gd-chaves-rola-a-bola-em-leiria/1281413",
             "normalized_title": "ud leiria 0 0 gd chaves rola a bola em leiria",
             "normalized_description": "comecou a partida acompanhe aqui o ud leiria x gd chaves em direto e ao minuto com todas as estatisticas e as curiosidades mais interessantes"
@@ -12820,6 +12830,11 @@
             "link": "https://www.zerozero.pt/noticias/marcos-bastidas-deixa-comando-tecnico-do-fc-vizela-ao-fim-de-cinco-jogos/1281422",
             "normalized_title": "marcos bastidas deixa comando tecnico do fc vizela ao fim de cinco jogos",
             "normalized_description": ""
+        },
+        {
+            "link": "https://www.zerozero.pt/noticias/ud-leiria-0-0-gd-chaves-esajas-atira-ao-lado/1281413",
+            "normalized_title": "ud leiria 0 0 gd chaves esajas atira ao lado",
+            "normalized_description": "comecou a partida acompanhe aqui o ud leiria x gd chaves em direto e ao minuto com todas as estatisticas e as curiosidades mais interessantes"
         },
         {
             "link": "https://www.noticiasaominuto.com/desporto/3095762/em-direto-siga-a-antevisao-de-paulo-fonseca-e-doumbia-ao-roma-sporting#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
@@ -22755,24 +22770,24 @@
             "link": "https://www.record.pt/internacional/paises/inglaterra/detalhe/man-city-leeds-em-direto",
             "normalized_title": "man city leeds em direto",
             "normalized_description": "siga a partida da 13 ª jornada da premier league"
-        },
-        {
-            "link": "https://www.record.pt/multimedia/fotogalerias/benfica/detalhe/adepto-de-12-anos-conhece-toda-a-equipa-do-benfica-e-termina-com-o-jogador-preferido",
-            "normalized_title": "adepto de 12 anos conhece toda a equipa do benfica e termina com o jogador preferido",
-            "normalized_description": "santiago de portalegre acompanha regularmente os jogos das aguias no estadio da luz"
-        },
-        {
-            "link": "https://www.cmjornal.pt/desporto/detalhe/mudancas-na-hierarquia-dos-capitaes-do-sporting-luis-suarez-e-altimira-sao-promovidos-e-maxi-araujo-sai-do-lote",
-            "normalized_title": "mudancas na hierarquia dos capitaes do sporting luis suarez e altimira sao promovidos e maxi araujo sai do lote",
-            "normalized_description": "paulo fonseca opera mudancas na lideranca do balneario leonino"
-        },
-        {
-            "link": "https://www.zerozero.pt/noticias/ozil-recorda-bronca-de-mourinho-disse-me-que-parecia-um-molengao/1276114",
-            "normalized_title": "ozil recorda bronca de mourinho disse me que parecia um molengao",
-            "normalized_description": "numa entrevista ao jornal marca mesut ozil relembrou a sua passagem pelo real madrid centrando se tambem numa situacao especifica com jose"
         }
     ],
     "Economia": [
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/apavt-quer-setor-valorizado-na-estrategia-turistica-do-pais/",
+            "normalized_title": "apavt quer setor valorizado na estrategia turistica do pais",
+            "normalized_description": "marco sequeira encerrou o 51 º congresso da apavt em marraquexe reafirmando as prioridades do setor alertando para os constrangimentos"
+        },
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/portugal-cai-para-20-o-lugar-no-indice-de-competitividade-sustentavel-mas-lidera-o-sul-da-europa/",
+            "normalized_title": "portugal cai para 20 º lugar no indice de competitividade sustentavel mas lidera o sul da europa",
+            "normalized_description": "apesar da descida o pais continua a ser o mais bem classificado do sul da europa a frente de espanha 30 º mais uma posicao e de italia 32 º"
+        },
+        {
+            "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/pais-com-60-anos-vao-poder-doar-casas-aos-filhos-sem-pagar-imposto-o-que-muda-a-partir-de-2027",
+            "normalized_title": "pais com 60 anos vao poder doar casas aos filhos sem pagar imposto o que muda a partir de 2027",
+            "normalized_description": "quem quer passar uma casa aos filhos em vida vai poder faze lo sem pagar imposto do selo a medida foi aprovada no orcamento do estado para 2027 e"
+        },
         {
             "link": "https://observador.pt/2026/12/07/privatizacao-da-tap-governo-quis-atirar-a-bola-para-oposicao-mas-acabou-a-defesa-e-a-negar-aceleracao-de-venda-a-100/",
             "normalized_title": "governo atira venda de 100 da tap para acordo com oposicao",
@@ -22832,6 +22847,11 @@
             "link": "https://www.publico.pt/2026/12/07/economia/noticia/futuro-lider-bce-promete-controlar-inflacao-ve-riscos-duas-direccoes-2197522",
             "normalized_title": "futuro lider do bce promete controlar inflacao mas ve riscos nas duas direccoes",
             "normalized_description": "futuro presidente do banco central europeu promete fazer da estabilidade de precos uma prioridade mas alerta para forcas contraditorias que podem"
+        },
+        {
+            "link": "https://www.rtp.pt/noticias/economia/oportunidade-de-ouro-montenegro-sublinha-que-secretario-de-estado-nao-disse-nada-de-novo-ao-sugerir-venda-total-da-tap_n1783950",
+            "normalized_title": "oportunidade de ouro montenegro sublinha que secretario de estado nao disse nada de novo ao sugerir venda total da tap",
+            "normalized_description": "o primeiro ministro sublinhou que o secretario de estado das infraestruturas nao disse nada de novo ao sugerir que se avance ja para a venda total da"
         },
         {
             "link": "https://www.publico.pt/2026/12/07/economia/noticia/wall-street-comecou-abrir-23-horas-nvidia-estreouse-nova-descida-2197511",
@@ -27732,29 +27752,14 @@
             "link": "https://www.cmjornal.pt/economia/detalhe/vendas-automoveis-aceleram-8-7-em-novembro",
             "normalized_title": "vendas automoveis aceleram 8 7 em novembro",
             "normalized_description": "as vendas de veiculos novos no mercado automovel portugues cresceram 8 7 no mes passado em termos homologos"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/economia/3093544/tvde-risco-da-profissao-deveria-ser-compensado-com-remuneracao-justa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "tvde risco da profissao deveria ser compensado com remuneracao justa",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.jornaldenegocios.pt/mercados/detalhe/trump-demite-se-e-agentes-de-ia-acabam-com-a-inflacao-os-oito-cisnes-negros-do-saxo-bank-para-2027",
-            "normalized_title": "trump demite se e agentes de ia acabam com a inflacao os oito cisnes negros do saxo bank para 2027",
-            "normalized_description": "a presidencia dos eua o futuro dos carros autonomos e uma nova corrida a lua sao temas das previsoes improvaveis para o proximo ano"
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021",
-            "normalized_title": "empresas podem resgatar verbas do fundo de compensacao do trabalho ate setembro de 2027",
-            "normalized_description": "governo aceitou adiar por nove meses o prazo para recuperar verbas do fundo de compensacao do trabalho empresas afectadas por calamidades podem usar"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/economia/3093549/sistema-volta-ja-canalizou-mais-de-200-mil-euros-para-instituicoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "sistema volta ja canalizou mais de 200 mil euros para instituicoes",
-            "normalized_description": ""
         }
     ],
     "Cultura": [
+        {
+            "link": "https://expresso.pt/cultura/2026-12-07-biblioteca-lobo-antunes-abre-em-lisboa-com-11-mil-obras-doadas-a-camara-de-lisboa-4010f78c",
+            "normalized_title": "biblioteca lobo antunes abre em lisboa com 11 mil obras doadas a camara de lisboa",
+            "normalized_description": "a biblioteca de benfica antonio lobo antunes abriu hoje portas na antiga fabrica simoes em benfica com cerca de 11 mil obras do espolio"
+        },
         {
             "link": "https://www.noticiasaominuto.com/cultura/3095829/lisboa-55-editoras-independentes-e-concertos-na-feira-do-livro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "lisboa 55 editoras independentes e concertos na feira do livro",
@@ -30146,17 +30151,32 @@
             "link": "https://www.publico.pt/2026/12/02/ciencia/noticia/nanoparticulas-ouro-activadas-luz-verde-melhoram-terapia-cancro-pancreas-2197004",
             "normalized_title": "nanoparticulas de ouro activadas por luz verde melhoram terapia do cancro do pancreas",
             "normalized_description": "investigacao portuguesa mostrou que tecnica com nanoparticulas deouro pode aumentar em 32 a eliminacao de celulas cancerosas"
-        },
-        {
-            "link": "https://pplware.sapo.pt/gadgets/este-natal-ofereca-tempo-sem-pausas-huawei-com-autonomia-para-todos-os-momentos/",
-            "normalized_title": "este natal ofereca tempo sem pausas huawei com autonomia para todos os momentos",
-            "normalized_description": "entre encontros a volta da mesa viagens em familia e tempo para si a huawei reuniu sugestoes com design inovacao e autonomia para acompanhar todas"
         }
     ],
     "Lifestyle": [
         {
+            "link": "https://caras.pt/realeza/2026-12-07-amalia-dos-paises-baixos-faz-23-anos-os-gestos-que-dizem-muito-sobre-a-futura-rainha/",
+            "normalized_title": "amalia dos paises baixos faz 23 anos os gestos que dizem muito sobre a futura rainha",
+            "normalized_description": "da decisao de abdicar de uma dotacao milionaria ao gesto de gratidao para com madrid a filha mais velha dos reis willem alexander e maxima"
+        },
+        {
+            "link": "https://caras.pt/realeza/2026-12-07-meghan-markle-protagoniza-visita-surpresa-a-restaurante-tradicional-em-roma/",
+            "normalized_title": "meghan markle protagoniza visita surpresa a restaurante tradicional em roma",
+            "normalized_description": "durante uma escapadinha a capital italiana com amigas duquesa de sussex jantou de forma discreta e entrou na cozinha para cumprimentar os"
+        },
+        {
+            "link": "https://caras.pt/famosos/2026-12-07-elma-aveiro-ostenta-mala-de-luxo-da-louis-vuitton-avaliada-em-3-600-euros/",
+            "normalized_title": "elma aveiro ostenta mala de luxo da louis vuitton avaliada em 3 600 euros",
+            "normalized_description": "a empresaria surgiu nas redes sociais com um visual elegante mas foi o acessorio exclusivo da casa francesa que roubou todas as atencoes o post elma"
+        },
+        {
             "link": "https://www.noticiasaominuto.com/fama/3095563/piloto-antonio-felix-da-costa-vai-ser-pai-pela-primeira-vez#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "piloto antonio felix da costa vai ser pai pela primeira vez",
+            "normalized_description": ""
+        },
+        {
+            "link": "https://www.noticiasaominuto.com/lifestyle/3095822/covid-19-os-sintomas-mais-comuns-a-que-deve-estar-atento-em-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+            "normalized_title": "covid 19 os sintomas mais comuns a que deve estar atento em dezembro",
             "normalized_description": ""
         },
         {
@@ -33505,14 +33525,14 @@
             "link": "https://www.cmjornal.pt/sociedade/detalhe/sistema-volta-ja-canalizou-mais-de-200-mil-euros-para-instituicoes",
             "normalized_title": "sistema volta ja canalizou mais de 200 mil euros para instituicoes",
             "normalized_description": "sistema volta comecou em abril passado"
-        },
-        {
-            "link": "https://www.cmjornal.pt/sociedade/detalhe/eurovisao-aministia-internacional-apela-a-suspensao-de-israel",
-            "normalized_title": "eurovisao aministia internacional apela a suspensao de israel",
-            "normalized_description": "carta foi enviada ao presidente do conselho de administracao da rtp nicolau santos"
         }
     ],
     "Política": [
+        {
+            "link": "https://expresso.pt/governo/2026-12-07-por-mim-estava-decidido-montenegro-quer-5-de-lufthansa-que-em-troca-fica-com-a-tap-toda-f80f7c26",
+            "normalized_title": "por mim estava decidido montenegro quer 5 de lufthansa que em troca fica com a tap toda",
+            "normalized_description": "o primeiro ministro confirmou a intencao manifestada pelo secretario de estado dos transportes de que o estado portugues quer privatizar a"
+        },
         {
             "link": "https://www.publico.pt/2026/12/07/politica/noticia/mau-tempo-acores-chega-quer-ouvir-bolieiro-proteccao-civil-ipma-falhas-alertas-2197510",
             "normalized_title": "mau tempo nos acores chega quer ouvir bolieiro proteccao civil e ipma por falhas nos alertas",
@@ -34722,14 +34742,19 @@
             "link": "https://www.noticiasaominuto.com/politica/3093561/parlamento-aprova-novas-regras-para-escolha-de-administracoes-hospitalares#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "parlamento aprova novas regras para escolha de administracoes hospitalares",
             "normalized_description": ""
-        },
-        {
-            "link": "https://www.cmjornal.pt/politica/detalhe/seguro-considera-inaceitavel-haver-trabalhadores-pobres-e-defende-aumento-da-produtividade",
-            "normalized_title": "seguro considera inaceitavel haver trabalhadores pobres e defende aumento da produtividade",
-            "normalized_description": "no segundo dia da presidencia aberta dedicada a coesao social o chefe de estado foi interpelado por um cidadao sobre a pobreza as desigualdades de"
         }
     ],
     "Multimédia": [
+        {
+            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/jovem-de-19-anos-encontrado-morto-em-coimbra-tera-sido-maltratado-e-executado-em-ajuste-de-contas",
+            "normalized_title": "jovem de 19 anos encontrado morto em coimbra tera sido maltratado e executado em ajuste de contas",
+            "normalized_description": "rogerio foi raptado na sexta feira e foi encontrado morto esta segunda feira com varios tiros de cacadeira e sinais de violencia numa zona de mato"
+        },
+        {
+            "link": "https://expresso.pt/podcasts/economia-dia-a-dia/2026-12-07-tesla-e-spacex-porque-falhou-um-dos-negocios-mais-ambiciosos-de-elon-musk--b33d7bcd",
+            "normalized_title": "tesla e spacex porque falhou um dos negocios mais ambiciosos de elon musk",
+            "normalized_description": "dos automoveis eletricos a exploracao espacial passando pela inteligencia artificial elon musk tem vindo a apostar em diferentes areas de negocio"
+        },
         {
             "link": "https://www.cmjornal.pt/tv-media/detalhe/correio-da-manha-radio-alarga-cobertura-nacional-com-nova-frequencia-98-9-em-aveiro-coimbra-e-viseu",
             "normalized_title": "correio da manha radio alarga cobertura nacional com nova frequencia 98 9 em aveiro coimbra e viseu",
@@ -36709,21 +36734,6 @@
             "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/ha-muita-bufaria-naquele-balneario-pedro-sousa-sobre-mudancas-na-hierarquia-dos-capitaes-do-sporting",
             "normalized_title": "ha muita bufaria naquele balneario pedro sousa sobre mudancas na hierarquia dos capitaes do sporting",
             "normalized_description": "comentador da cmtv considera que as informacoes que estao a sair sobre o clube nao sao do treinador nem dos dirigentes reforcando que varandas tem"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/noticiario-desporto/18h30-novos-capitaes-no-sporting-e-a-procura-de-novo-guarda-redes_a1_1782986",
-            "normalized_title": "18h30 novos capitaes no sporting e a procura de novo guarda redes",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://expresso.pt/podcasts/economia-dia-a-dia/2026-12-02-warren-buffett-como-passou-de-distribuidor-de-jornais-a-multimilionario--a0b45fe8",
-            "normalized_title": "warren buffett como passou de distribuidor de jornais a multimilionario",
-            "normalized_description": "num mundo financeiro marcado pela incerteza warren buffett fez da sua filosofia de investimento uma referencia ao longo de decadas tornou se uma"
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/noticiario-antena1/19h-metade-dos-pensionistas-ja-devolveu-pensao-que-recebeu-a-mais_a1_1782985",
-            "normalized_title": "19h metade dos pensionistas ja devolveu pensao que recebeu a mais",
-            "normalized_description": ""
         }
     ],
     "Opinião": [
@@ -38293,21 +38303,6 @@
             "link": "https://www.eurogamer.pt/pokemon-pokopia-v30-recebe-trailer",
             "normalized_title": "pokemon pokopia v3 0 recebe trailer",
             "normalized_description": "pokemon pokopia recebera a atualizacao 3 0 e a expansao expansion pass part 2 dazzling decorations a 9 de dezembro o que motivou a game freak e a"
-        },
-        {
-            "link": "https://www.eurogamer.pt/diogo-jota-em-fc-27",
-            "normalized_title": "diogo jota em fc 27",
-            "normalized_description": "a ea sports anunciou que o falecido diogo jota chegara a fc 27 como um heroi que todos os jogadores vao receber sem custos adicionais ler mais"
-        },
-        {
-            "link": "https://www.eurogamer.pt/gta-6-ja-e-o-jogo-fisico-mais-vendido-de-2026",
-            "normalized_title": "gta 6 ja e o jogo fisico mais vendido de 2026",
-            "normalized_description": "a circana revelara a 17 de dezembro todas as informacoes sobre a venda de jogos e consolas nos estados unidos durante novembro mas mat piscatella ja"
-        },
-        {
-            "link": "https://www.eurogamer.pt/primeiro-trailer-de-voltron-com-henry-cavill",
-            "normalized_title": "primeiro trailer de voltron com henry cavill",
-            "normalized_description": "o primeiro trailer do filme voltron chegou e revelou a data da estreia o filme chega ao prime video no dia 5 de maio de 2027 ler mais"
         }
     ],
     "Outras Notícias": [
