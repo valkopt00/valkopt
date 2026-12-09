@@ -20,27 +20,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/semanario/economia": {
-        "category": null,
-        "timestamp": "2026-12-04T16:01:19.587674+00:00",
-        "title": "A 1ª página do Expresso Economia",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/revista-e": {
-        "category": null,
-        "timestamp": "2026-12-04T16:01:19.655554+00:00",
-        "title": "É NATAL: Contos e convicções do reencontro familiar, na revista E",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/ideias": {
-        "category": null,
-        "timestamp": "2026-12-04T16:01:19.704865+00:00",
-        "title": "IDEIAS: Quando o \"facto político\" morou em Belém",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/partidos-politicos/2026-12-04-livre-contabiliza-mais-de-40-entrevistas-televisivas-a-ventura-em-dez-meses-e-apresenta-queixa-a-erc-41b8dc06": {
         "category": null,
         "timestamp": "2026-12-05T08:31:03.486752+00:00",
@@ -512,21 +491,21 @@
     },
     "https://expresso.pt/custo-vida/2026-12-09-portugueses-lideram-preocupacao-com-inflacao-na-ue-fd76a581": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:18.720070+00:00",
+        "timestamp": "2026-12-09T16:15:59.874686+00:00",
         "title": "Portugueses lideram preocupação com inflação na UE",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/defesa-nacional/2026-12-09-guerra-no-espaco-alemaes-com-projeto-para-colocar-misseis-em-satelites-apostam-nos-acores-2b045fe9": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:18.643579+00:00",
+        "timestamp": "2026-12-09T16:15:59.791302+00:00",
         "title": "Guerra no espaço: alemães com projeto para colocar mísseis em satélites apostam nos Açores",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-09-zelensky-diz-que-os-eua-nao-querem-uma-vitoria-ucraniana-sobre-a-russia-6dc5a3f1": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:18.552532+00:00",
+        "timestamp": "2026-12-09T16:15:59.696883+00:00",
         "title": "Zelensky diz que os EUA não querem uma vitória ucraniana sobre a Rússia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -540,14 +519,14 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-09-ceo-da-renault-alerta-para-declinio-organizado-da-industria-automovel-europeia-ec6771f8": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:18.397327+00:00",
+        "timestamp": "2026-12-09T16:15:59.541112+00:00",
         "title": "CEO da Renault alerta para “declínio organizado” da indústria automóvel europeia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/poder-local/2026-12-09-camara-de-lisboa-cede-imovel-devoluto-para-criacao-do-museu-do-25-de-abril-8a627efe-1": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:18.477057+00:00",
+        "timestamp": "2026-12-09T16:15:59.622949+00:00",
         "title": "Câmara de Lisboa cede imóvel devoluto para criação do museu do 25 de Abril",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -568,21 +547,21 @@
     },
     "https://expresso.pt/parlamento-europeu/2026-12-09-metsola-tem-reeleicao-praticamente-garantida-no-parlamento-europeu-e-antonio-costa-pode-seguir-lhe-os-passos-35897040-1": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:16.839597+00:00",
+        "timestamp": "2026-12-09T16:16:00.301673+00:00",
         "title": "Metsola tem reeleição praticamente garantida no Parlamento Europeu e António Costa pode seguir-lhe o...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/liga-europa-conferencia/lagerbielke-falha-deslocacao-do-sporting-de-braga-a-noruega-por-lesao_d1784309": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:17.039255+00:00",
+        "timestamp": "2026-12-09T16:15:59.357728+00:00",
         "title": "Lagerbielke falha deslocação do Sporting de Braga à Noruega por lesão",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-09-putin-e-a-guerra-na-ucrania-a-vitoria-sera-nos-nossos-termos.-nao-tenho-duvidas-d7c1316a": {
         "category": null,
-        "timestamp": "2026-12-09T16:01:16.750503+00:00",
+        "timestamp": "2026-12-09T16:16:00.208273+00:00",
         "title": "Putin e a guerra na Ucrânia: “A vitória será nos nossos termos. Não tenho dúvidas”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
