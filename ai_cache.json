@@ -6,13 +6,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.rtp.pt/noticias/judo/judoca-olimpico-joao-fernando-anuncia-final-da-carreira-aos-27-anos_d1783239": {
-        "category": null,
-        "timestamp": "2026-12-04T09:01:16.615123+00:00",
-        "title": "Judoca olímpico João Fernando anuncia final da carreira aos 27 anos",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-viseu.-mulher-assassinada-fez-duas-queixas-06913d8d": {
         "category": null,
         "timestamp": "2026-12-04T17:01:16.321998+00:00",
@@ -83,31 +76,10 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-03-siameses-novo-podcast-narrativo-3219fa9b": {
-        "category": null,
-        "timestamp": "2026-12-04T08:45:59.981042+00:00",
-        "title": "“Siameses”, novo podcast narrativo",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/teatro-danca/2026-12-03-teatro-as-ilhas-desconhecidas-da-beleza-a-dureza-138ab80c": {
-        "category": null,
-        "timestamp": "2026-12-04T08:46:00.221514+00:00",
-        "title": "Teatro: “As Ilhas Desconhecidas”, da beleza à dureza",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/design/2026-12-03-design-shokuhin-sampuru-a-arte-de-imitar-alimentos-1dae2bfb": {
         "category": null,
         "timestamp": "2026-12-04T10:31:05.690632+00:00",
         "title": "Design: Shokuhin sampuru, a arte de imitar alimentos",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/presidencia-republica/2026-12-03-a-biografia-de-marcelo-quando-o-facto-politico-morou-em-belem-98f741c7-1": {
-        "category": null,
-        "timestamp": "2026-12-04T08:46:00.247267+00:00",
-        "title": "A biografia de Marcelo: quando o “facto político” morou em Belém",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -512,7 +484,7 @@
     },
     "https://expresso.pt/defesa-nacional/2026-12-08-portugal-esta-a-monitorizar-o-mundo-todo-diz-ceo-da-iceye-que-vai-fabricar-satelites-em-alverca-4d78de71": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:54.280346+00:00",
+        "timestamp": "2026-12-09T09:01:21.652281+00:00",
         "title": "“Portugal está a monitorizar o mundo todo”, diz CEO da ICEYE, que vai fabricar satélites em Alverca",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -526,7 +498,7 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-08-zelensky-diz-que-ja-nao-ha-linhas-vermelhas-e-questiona-passividade-da-nato-perante-escalada-do-conflito-2dd13a29": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:54.217642+00:00",
+        "timestamp": "2026-12-09T09:01:21.541630+00:00",
         "title": "Zelensky diz que “já não há linhas vermelhas” e questiona passividade da NATO perante escalada do co...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -540,21 +512,21 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-08-o-respeito-por-uma-nacao-comeca-pela-lingua-chefe-da-diplomacia-ucraniana-repreende-professora-portuguesa-que-corrigiu-nome-da-capital-c505f26c": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:54.159830+00:00",
+        "timestamp": "2026-12-09T09:01:21.455247+00:00",
         "title": "“O respeito por uma nação começa pela língua”: Chefe da diplomacia ucraniana repreende professora po...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/dados/2026-12-08-portugal-distante-serie-de-trabalhos-do-expresso-vence-premio-de-jornalismo-de-dados-1fb5e3ff": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:54.104841+00:00",
+        "timestamp": "2026-12-09T09:01:21.340698+00:00",
         "title": "Portugal Distante: série de trabalhos do Expresso vence Prémio de Jornalismo de Dados",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/dados/2026-12-08-quanto-tempo-demora-a-chegar-ao-hospital-a-escola-ao-banco-ou-ao-cinema-mais-proximo--veja-aqui-a-serie-portugal-distante-a0410210": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:54.050864+00:00",
+        "timestamp": "2026-12-09T09:01:21.265169+00:00",
         "title": "Quanto tempo demora a chegar ao hospital, à escola, ao banco ou ao cinema mais próximo? Veja aqui a ...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -568,7 +540,7 @@
     },
     "https://expresso.pt/oceania/2026-12-08-os-guardioes-das-terras-ja-nao-tem-a-ultima-palavra-bougainville-depois-do-nao-da-papua-nova-guine-32e506c1": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:53.994322+00:00",
+        "timestamp": "2026-12-09T09:01:21.193803+00:00",
         "title": "“Os guardiões das terras já não têm a última palavra”: Bougainville depois do “não” da Papua-Nova Gu...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -582,7 +554,7 @@
     },
     "https://expresso.pt/poder-local/2026-12-08-menos-de-10-dos-presidentes-de-camara-tem-empresas-0b4601d6": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:53.447016+00:00",
+        "timestamp": "2026-12-09T09:01:20.657016+00:00",
         "title": "Menos de 10% dos presidentes de câmara têm empresas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -596,14 +568,14 @@
     },
     "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/democratas-travam-dinheiro-para-a-guerra-com-o-irao": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:51.743160+00:00",
+        "timestamp": "2026-12-09T09:01:18.309067+00:00",
         "title": "Democratas travam dinheiro para a guerra com o Irão",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/custo-vida/2026-12-09-portugueses-lideram-preocupacao-com-inflacao-na-ue-fd76a581": {
         "category": null,
-        "timestamp": "2026-12-09T08:45:51.564844+00:00",
+        "timestamp": "2026-12-09T09:01:18.476849+00:00",
         "title": "Portugueses lideram preocupação com inflação na UE",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
