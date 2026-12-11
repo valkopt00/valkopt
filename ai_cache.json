@@ -34,20 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/domingo/detalhe/vicente-urbino-de-freitas-o-medico-envenenador": {
-        "category": null,
-        "timestamp": "2026-12-06T10:01:13.638210+00:00",
-        "title": "Vicente Urbino de Freitas, o médico envenenador",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.cmjornal.pt/mais-cm/especiais/europa-viva/detalhe/europa-acode-a-ucrania-em-semana-de-ofensiva-russa": {
-        "category": null,
-        "timestamp": "2026-12-06T10:01:13.663750+00:00",
-        "title": "Europa acode à Ucrânia em semana de ofensiva russa",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.rtp.pt/noticias/lusa/gil-vicente-e-academico-de-viseu-procuram-manter-se-no-topo_d1783679": {
         "category": null,
         "timestamp": "2026-12-06T12:45:51.845460+00:00",
@@ -736,70 +722,70 @@
     },
     "https://expresso.pt/defesa-nacional/2026-12-10-lancador-de-foguetoes-privado-teme-concorrencia-desleal-do-estado-em-santa-maria-c0dbbbe6": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:13.536760+00:00",
+        "timestamp": "2026-12-11T10:15:53.876723+00:00",
         "title": "Lançador de foguetões privado teme concorrência desleal do Estado em Santa Maria",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:14.920970+00:00",
+        "timestamp": "2026-12-11T10:15:54.846077+00:00",
         "title": "A primeira página do Expresso",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:14.988492+00:00",
+        "timestamp": "2026-12-11T10:15:54.886952+00:00",
         "title": "Quem é Luana Lopes Lara, a mais jovem milionária do mundo? Na revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/economia": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:15.055943+00:00",
+        "timestamp": "2026-12-11T10:15:54.930015+00:00",
         "title": "A 1ª página do Expresso Economia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/poder-local/2026-12-10-a-politica-foi-um-bichinho-que-me-entrou-jose-maria-fonte-e-autarca-ha-50-anos-e5685e9c": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:16.351798+00:00",
+        "timestamp": "2026-12-11T10:15:56.458600+00:00",
         "title": "“A política foi um bichinho que me entrou”: José Maria Fonte é autarca há 50 anos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/altos--baixos/2026-12-10-quem-se-destacou-na-semana-economica--679dd5f4": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:16.856733+00:00",
+        "timestamp": "2026-12-11T10:15:56.965222+00:00",
         "title": "Quem se destacou na semana económica?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/a-abrir/a-semana/2026-12-10-gabinete-da-congressista-alexandria-ocasio-cortez-depois-de-anunciar-que-vai-concorrer-ao-senado-e474dd7f": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:17.005351+00:00",
+        "timestamp": "2026-12-11T10:15:57.050842+00:00",
         "title": "Gabinete da congressista Alexandria Ocasio-Cortez depois de anunciar que vai concorrer ao Senado",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/2026-12-10-cuidar-da-cidade-b0e83753": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:16.937907+00:00",
+        "timestamp": "2026-12-11T10:15:57.006506+00:00",
         "title": "Cuidar da cidade",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-10-israel.-governo-de-eisenkot-em-duvida-ate-ao-fim-63d7b1a9": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:17.238863+00:00",
+        "timestamp": "2026-12-11T10:15:57.399243+00:00",
         "title": "Israel. Governo de Eisenkot em dúvida até ao fim",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-10-sanchez-sai-de-cena-e-aperta-costa-e-macron-d597ffc9": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:17.309707+00:00",
+        "timestamp": "2026-12-11T10:15:57.448723+00:00",
         "title": "Sánchez sai de cena e aperta Costa e Macron",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -841,22 +827,29 @@
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-guerra-tambem-se-interessa-por-ti_1784752": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:13.641563+00:00",
+        "timestamp": "2026-12-11T10:15:55.021550+00:00",
         "title": "A guerra também se interessa por ti",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-11-ataque-russo-com-misseis-e-drones-provoca-dois-mortos-em-kiev-939d4020": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:13.258710+00:00",
+        "timestamp": "2026-12-11T10:15:53.505327+00:00",
         "title": "Ataque russo com mísseis e drones provoca dois mortos em Kiev",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/revista-de-imprensa/2026-12-11-sondagem-intercampus-ps-mantem-lideranca-nas-intencoes-de-voto-chega-a-frente-da-ad-fe4a408d": {
         "category": null,
-        "timestamp": "2026-12-11T10:01:13.469525+00:00",
+        "timestamp": "2026-12-11T10:15:53.461953+00:00",
         "title": "Sondagem Intercampus: PS mantém liderança nas intenções de voto, Chega à frente da AD",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/presidencia-republica/2026-12-11-30-prioridades-300-compromissos--uns-polemicos--seguro-divulga-pacto-para-a-saude-marca-conferencia-e-quer-fechar-com-partidos-em-marco-6773cbc9": {
+        "category": null,
+        "timestamp": "2026-12-11T10:15:53.408797+00:00",
+        "title": "30 prioridades, 300 compromissos (uns polémicos): Seguro divulga pacto para a Saúde, marca conferênc...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
