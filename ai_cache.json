@@ -76,13 +76,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/teerao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas-no-estreito-de-ormuz": {
-        "category": null,
-        "timestamp": "2026-12-08T00:31:09.599800+00:00",
-        "title": "Teerão reporta quatro petroleiros em chamas após atingirem minas no Estreito de Ormuz",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-07-chefe-da-diplomacia-europeia-acusa-enviado-de-trump-de-reproduzir-narrativas-russas-sobre-a-guerra-na-ucrania-20a72e8e": {
         "category": null,
         "timestamp": "2026-12-08T18:31:08.924547+00:00",
@@ -911,7 +904,7 @@
     },
     "https://visao.pt/simbalinos-a-sexta/2026-12-11-cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-35/?utm_source=rss&utm_medium=rss&utm_campaign=cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-35": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:05.979296+00:00",
+        "timestamp": "2026-12-13T00:45:59.165518+00:00",
         "title": "Cartoon: Um Simbalino à Sexta, por José António Fundo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -925,7 +918,7 @@
     },
     "https://expresso.pt/defesa-nacional/2026-12-12-governo-propoe-revisao-do-conceito-estrategico-de-defesa-nacional-e-pretende-integrar-ia-nas-forcas-armadas-c3930ec1": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:04.857706+00:00",
+        "timestamp": "2026-12-13T00:45:58.310572+00:00",
         "title": "Governo propõe revisão do Conceito Estratégico de Defesa Nacional e pretende integrar IA nas Forças ...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -953,14 +946,14 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-12-olhos-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=olhos-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:05.906272+00:00",
+        "timestamp": "2026-12-13T00:45:59.134179+00:00",
         "title": "Olhos. Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-12-antonio-costa-considera-que-tregua-de-natal-na-ucrania-e-oportunidade-para-dar-uma-hipotese-a-diplomacia-6c49f016": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:04.793526+00:00",
+        "timestamp": "2026-12-13T00:45:58.280132+00:00",
         "title": "António Costa considera que trégua de Natal na Ucrânia é \"oportunidade para dar uma hipótese à diplo...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -981,7 +974,7 @@
     },
     "https://expresso.pt/poder-local/2026-12-12-impasse-a-vista-na-revisao-da-lei-eleitoral-autarquica-nos-50-anos-das-primeiras-eleicoes-livres-7902bb92": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:04.701962+00:00",
+        "timestamp": "2026-12-13T00:45:58.251880+00:00",
         "title": "Impasse à vista na revisão da lei eleitoral autárquica, nos 50 anos das primeiras eleições livres",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -995,7 +988,7 @@
     },
     "https://www.rtp.pt/noticias/natacao/cinco-recordes-caem-no-terceiro-dia-dos-nacionais-de-piscina-curta_d1785134": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:05.411544+00:00",
+        "timestamp": "2026-12-13T00:45:58.582252+00:00",
         "title": "Cinco recordes caem no terceiro dia dos Nacionais de piscina curta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1016,7 +1009,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-12-ventura-diz-que-todos-os-deputados-assinaram-livremente-carta-de-renuncia-4a8641fa": {
         "category": null,
-        "timestamp": "2026-12-13T00:31:04.599654+00:00",
+        "timestamp": "2026-12-13T00:45:58.215935+00:00",
         "title": "Ventura diz que todos os deputados assinaram \"livremente\" carta de renúncia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
