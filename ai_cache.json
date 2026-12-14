@@ -841,7 +841,7 @@
     },
     "https://expresso.pt/poder-local/2026-12-12-impasse-a-vista-na-revisao-da-lei-eleitoral-autarquica-nos-50-anos-das-primeiras-eleicoes-livres-7902bb92": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.799630+00:00",
+        "timestamp": "2026-12-14T07:31:07.322610+00:00",
         "title": "Impasse à vista na revisão da lei eleitoral autárquica, nos 50 anos das primeiras eleições livres",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -876,7 +876,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-12-ventura-diz-que-todos-os-deputados-assinaram-livremente-carta-de-renuncia-4a8641fa": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.768694+00:00",
+        "timestamp": "2026-12-14T07:31:07.293704+00:00",
         "title": "Ventura diz que todos os deputados assinaram \"livremente\" carta de renúncia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -946,7 +946,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-13-bruno-nunes-quebra-o-silencio-diz-que-ninguem-lhe-apontou-uma-arma-para-assinar-carta-de-renuncia-mas-nao-saira-do-parlamento-ec2e729b": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.730788+00:00",
+        "timestamp": "2026-12-14T07:31:07.263112+00:00",
         "title": "Bruno Nunes quebra o silêncio: diz que \"ninguém lhe apontou uma arma\" para assinar carta de renúncia...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -960,28 +960,28 @@
     },
     "https://visao.pt/entrevista-sem-agenda/2026-12-13-a-maneira-mais-facil-de-perder-o-emprego-e-pronunciar-se-contra-israel-em-todos-os-paises-e-acho-que-por-isso-temos-a-obrigacao-de-nos-manifestarmos/?utm_source=rss&utm_medium=rss&utm_campaign=a-maneira-mais-facil-de-perder-o-emprego-e-pronunciar-se-contra-israel-em-todos-os-paises-e-acho-que-por-isso-temos-a-obrigacao-de-nos-manifestarmos": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:50.443692+00:00",
+        "timestamp": "2026-12-14T07:31:08.022989+00:00",
         "title": "“A maneira mais fácil de perder o emprego é pronunciar-se contra Israel. Em todos os países. E acho ...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/natacao/tres-recordes-no-ultimo-dia-dos-nacionais-de-piscina-curta_d1785244": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.880129+00:00",
+        "timestamp": "2026-12-14T07:31:07.411421+00:00",
         "title": "Três recordes no último dia dos Nacionais de piscina curta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-13-cartas-de-renuncia-de-mandato-sao-legais-vinculativas-ou-simbolicas--e-que-direitos-tem-os-deputados-nao-inscritos--64938af0": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.701251+00:00",
+        "timestamp": "2026-12-14T07:31:07.230298+00:00",
         "title": "Cartas de renúncia de mandato são legais, vinculativas ou simbólicas? E que direitos têm os deputado...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/hoquei/treinador-edo-bosch-confirma-saida-do-hoquei-sporting-no-final-da-epoca_d1785268": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:49.853121+00:00",
+        "timestamp": "2026-12-14T07:31:07.379819+00:00",
         "title": "Treinador Edo Bosch confirma saída do hóquei Sporting no final da época",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -995,8 +995,15 @@
     },
     "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/violencia-em-protesto-pro-netanyahu-em-telavive": {
         "category": null,
-        "timestamp": "2026-12-14T07:15:50.619985+00:00",
+        "timestamp": "2026-12-14T07:31:08.342321+00:00",
         "title": "Violência em protesto pró-Netanyahu em Telavive",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/poder-local/2026-12-14-artur-torres-pereira-nao-gostaria-que-os-governos-locais-passassem-a-ter-a-instabilidade-que-existe-a-nivel-nacional-b5356cc0": {
+        "category": null,
+        "timestamp": "2026-12-14T07:31:08.413896+00:00",
+        "title": "Artur Torres Pereira: \"Não gostaria que os governos locais passassem a ter a instabilidade que exist...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
