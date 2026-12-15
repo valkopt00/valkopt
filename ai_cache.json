@@ -55,13 +55,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/fraudes-em-provas-de-medicos-enviadas-para-a-justica": {
-        "category": null,
-        "timestamp": "2026-12-10T16:31:07.619194+00:00",
-        "title": "Fraudes em provas de médicos enviadas para a Justiça",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.publico.pt/2026/12/10/edicoes-publico/noticia/ano-resumo-publico-wrapped-2026-2197125": {
         "category": null,
         "timestamp": "2026-12-10T17:01:22.375945+00:00",
@@ -897,7 +890,7 @@
     },
     "https://visao.pt/conteudopatrocinado/2026-12-14-a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao/?utm_source=rss&utm_medium=rss&utm_campaign=a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:53.018823+00:00",
+        "timestamp": "2026-12-15T16:31:12.502008+00:00",
         "title": "A proximidade também se constrói fora dos ecrãs: Business Connection da E-goi chega à 6.ª edição",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -960,7 +953,7 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-15-russia-e-ucrania-preparam-troca-de-mais-de-3400-prisioneiros-2db81942": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:53.492806+00:00",
+        "timestamp": "2026-12-15T16:31:12.234725+00:00",
         "title": "Rússia e Ucrânia preparam a maior troca de prisioneiros da guerra",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -995,14 +988,14 @@
     },
     "https://expresso.pt/design/2026-12-15-design-dos-carrinhos-de-castanhas-as-lojas-falsas-de-luz-de-frigorifico-perde-se-a-cidade-e-a-cultura-aab8ae36": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:53.422853+00:00",
+        "timestamp": "2026-12-15T16:31:12.185577+00:00",
         "title": "Design: Dos carrinhos de castanhas às lojas falsas de luz de frigorífico, perde-se a cidade e a cult...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-15-educacao-carneiro-critica-falta-de-auscultacao-a-autarcas-e-escolas-pede-dialogo-ao-governo-e112800d": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:53.083620+00:00",
+        "timestamp": "2026-12-15T16:31:12.152443+00:00",
         "title": "Educação: Carneiro critica falta de auscultação a autarcas e escolas pede diálogo ao Governo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1016,15 +1009,22 @@
     },
     "https://www.cmjornal.pt/cm-interativo/reportagens-interativas/o-seu-cabaz-de-natal": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:52.609232+00:00",
+        "timestamp": "2026-12-15T16:31:12.639325+00:00",
         "title": "Faça aqui a simulação de quanto vai custar o seu cabaz este Natal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/procura-de-apoio-a-vitimas-de-violencia-domestica-duplica-em-tomar": {
         "category": null,
-        "timestamp": "2026-12-15T16:15:52.553202+00:00",
+        "timestamp": "2026-12-15T16:31:12.606398+00:00",
         "title": "Procura de apoio a vítimas de violência doméstica duplica em Tomar",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/taca-da-liga/final-four-da-taca-da-liga-vai-ter-fora-de-jogo-semiautomatico_d1785663": {
+        "category": null,
+        "timestamp": "2026-12-15T16:31:11.659719+00:00",
+        "title": "`Final four` da Taça da Liga vai ter fora de jogo semiautomático",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
