@@ -48,13 +48,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/dgav-determina-confinamento-obrigatorio-das-aves-de-capoeira-face-a-gripe-aviaria": {
-        "category": null,
-        "timestamp": "2026-12-10T15:01:18.601293+00:00",
-        "title": "DGAV determina confinamento obrigatório das aves de capoeira face à gripe aviária",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/portugal-espera-acordo-em-janeiro-sobre-orcamento-da-ue-ate-2034-apesar-de-adiamento": {
         "category": null,
         "timestamp": "2026-12-10T15:15:55.908300+00:00",
@@ -918,7 +911,7 @@
     },
     "https://visao.pt/conteudopatrocinado/2026-12-14-a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao/?utm_source=rss&utm_medium=rss&utm_campaign=a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao": {
         "category": null,
-        "timestamp": "2026-12-15T15:01:13.947840+00:00",
+        "timestamp": "2026-12-15T15:15:55.746846+00:00",
         "title": "A proximidade também se constrói fora dos ecrãs: Business Connection da E-goi chega à 6.ª edição",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -981,7 +974,7 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-15-russia-e-ucrania-preparam-troca-de-mais-de-3400-prisioneiros-2db81942": {
         "category": null,
-        "timestamp": "2026-12-15T15:01:13.539189+00:00",
+        "timestamp": "2026-12-15T15:15:55.188965+00:00",
         "title": "Rússia e Ucrânia preparam a maior troca de prisioneiros da guerra",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1016,22 +1009,29 @@
     },
     "https://expresso.pt/design/2026-12-15-design-dos-carrinhos-de-castanhas-as-lojas-falsas-de-luz-de-frigorifico-perde-se-a-cidade-e-a-cultura-aab8ae36": {
         "category": null,
-        "timestamp": "2026-12-15T15:01:13.424539+00:00",
+        "timestamp": "2026-12-15T15:15:55.152413+00:00",
         "title": "Design: Dos carrinhos de castanhas às lojas falsas de luz de frigorífico, perde-se a cidade e a cult...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-15-educacao-carneiro-critica-falta-de-auscultacao-a-autarcas-e-escolas-pede-dialogo-ao-governo-e112800d": {
         "category": null,
-        "timestamp": "2026-12-15T15:01:13.361750+00:00",
+        "timestamp": "2026-12-15T15:15:55.125700+00:00",
         "title": "Educação: Carneiro critica falta de auscultação a autarcas e escolas pede diálogo ao Governo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/resistem-a-fiscalizacao-da-gnr-em-sesimbra-e-mandam-dois-militares-para-o-hospital": {
         "category": null,
-        "timestamp": "2026-12-15T15:01:13.300341+00:00",
+        "timestamp": "2026-12-15T15:15:55.827230+00:00",
         "title": "Resistem a fiscalização da GNR em Sesimbra e mandam dois militares para o hospital",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/cm-interativo/reportagens-interativas/o-seu-cabaz-de-natal": {
+        "category": null,
+        "timestamp": "2026-12-15T15:15:55.795320+00:00",
+        "title": "Faça aqui a simulação de quanto vai custar o seu cabaz este Natal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
