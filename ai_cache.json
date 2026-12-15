@@ -27,13 +27,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.publico.pt/2026/12/10/edicoes-publico/noticia/cem-palavrascruzadas-especiais-paulo-freixinho-partir-hoje-rumo-dez-mil-2197687": {
-        "category": null,
-        "timestamp": "2026-12-10T07:45:56.599062+00:00",
-        "title": "Cem palavras-cruzadas especiais de Paulo Freixinho, a partir de hoje, rumo às 10.000",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/health-parliament-portugal/2026-12-10-vozes-da-oncologia-incentiva-partilha-de-experiencias-para-melhorar-cuidados-d66ef5c3": {
         "category": null,
         "timestamp": "2026-12-10T17:31:02.077714+00:00",
@@ -939,7 +932,7 @@
     },
     "https://expresso.pt/poder-local/2026-12-14-video-nao-foi-uma-manifestacao-pela-habitacao-moedas-acusa-manifestantes-de-criarem-caos-na-praca-do-municipio-56a96f83": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:52.118186+00:00",
+        "timestamp": "2026-12-15T08:01:16.203914+00:00",
         "title": "Moedas diz que protesto pela habitação foi um \"ataque às instituições\"",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -967,35 +960,35 @@
     },
     "https://expresso.pt/custo-vida/2026-12-14-gasolina-subidas-dos-precos-chegam-mais-depressa-as-bombas-do-que-as-descidas-94b25ac9": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:51.408564+00:00",
+        "timestamp": "2026-12-15T08:01:15.957203+00:00",
         "title": "Gasolina: subidas dos preços chegam mais depressa às bombas do que as descidas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://visao.pt/conteudopatrocinado/2026-12-14-a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao/?utm_source=rss&utm_medium=rss&utm_campaign=a-proximidade-tambem-se-constroi-fora-dos-ecras-business-connection-da-e-goi-chega-a-6-a-edicao": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:52.432085+00:00",
+        "timestamp": "2026-12-15T08:01:15.243700+00:00",
         "title": "A proximidade também se constrói fora dos ecrãs: Business Connection da E-goi chega à 6.ª edição",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/italia/2026-12-14-romano-mussolini-o-futebolista-da-lazio-carrega-o-peso-do-nome-a-fama-do-clube-e-as-sensibilidades-das-bancadas-mas-so-quer-jogar-a-bola-832c4b15": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:51.293310+00:00",
+        "timestamp": "2026-12-15T08:01:15.846836+00:00",
         "title": "Romano Mussolini: o futebolista da Lazio carrega o peso do nome, a fama do clube e as sensibilidades...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/italia/2026-12-14-quem-tirar-selfies-nas-campas-de-mafiosos-de-corleone-passa-a-arriscar-multas-ate-500-euros-05767fe5": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:51.350345+00:00",
+        "timestamp": "2026-12-15T08:01:15.901505+00:00",
         "title": "Quem tirar selfies nas campas de mafiosos de Corleone passa a arriscar multas até €500 euros",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-14-zelensky-agradece-aos-lideres-que-confrontaram-putin-no-g20-e7d52afa": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:51.227012+00:00",
+        "timestamp": "2026-12-15T08:01:15.809571+00:00",
         "title": "Zelensky agradece aos líderes que confrontaram Putin no G20",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1016,7 +1009,7 @@
     },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/xi-jinping-e-andy-burnham-defendem-reforco-de-lacos-entre-pequim-e-londres-apesar-de-tensoes": {
         "category": null,
-        "timestamp": "2026-12-15T07:45:53.228023+00:00",
+        "timestamp": "2026-12-15T08:01:15.687975+00:00",
         "title": "Xi Jinping e Andy Burnham defendem reforço de laços entre Pequim e Londres apesar de tensões",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
