@@ -1,25 +1,4 @@
 {
-    "https://expresso.pt/defesa-nacional/2026-12-10-lancador-de-foguetoes-privado-teme-concorrencia-desleal-do-estado-em-santa-maria-c0dbbbe6": {
-        "category": null,
-        "timestamp": "2026-12-11T17:31:09.421410+00:00",
-        "title": "Lançador de foguetões privado teme concorrência desleal do Estado em Santa Maria",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/primeiro": {
-        "category": null,
-        "timestamp": "2026-12-11T17:31:11.022799+00:00",
-        "title": "A primeira página do Expresso",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/revista-e": {
-        "category": null,
-        "timestamp": "2026-12-11T17:31:11.049085+00:00",
-        "title": "Quem é Luana Lopes Lara, a mais jovem milionária do mundo? Na revista E",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-11-ataque-russo-com-misseis-e-drones-provoca-dois-mortos-em-kiev-939d4020": {
         "category": null,
         "timestamp": "2026-12-11T20:31:00.723970+00:00",
@@ -59,13 +38,6 @@
         "category": null,
         "timestamp": "2026-12-12T10:15:53.574657+00:00",
         "title": "Morreu antigo governante madeirense Manuel António Correia",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/partidos-politicos/2026-12-11-liderou-luta-interna-recuou-e-agora-bate-com-a-porta-bruno-nunes-sai-do-chega-e-passa-a-nao-inscrito-e84cc8eb": {
-        "category": null,
-        "timestamp": "2026-12-11T17:31:08.729781+00:00",
-        "title": "Liderou luta interna, recuou e agora bate com a porta: Bruno Nunes sai do Chega e passa a não-inscri...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -806,7 +778,7 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-16-sonae-arauco-investe-mais-de-20-milhoes-e-reduz-emissoes-de-co2-em-7.700-toneladas-f17daeb9": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:08.990004+00:00",
+        "timestamp": "2026-12-16T17:45:57.225191+00:00",
         "title": "Sonae Arauco investe mais de €20 milhões e reduz emissões de CO2 em 7.700 toneladas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -834,7 +806,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-16-seguro-faz-viagem-surpresa-de-comboio-ate-beja-e-chega-com-uma-hora-de-atraso-isto-nao-e-vida-b2e87bb5": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:09.081588+00:00",
+        "timestamp": "2026-12-16T17:45:57.288852+00:00",
         "title": "Seguro faz viagem surpresa de comboio até Beja e chega com uma hora de atraso: “Isto não é vida”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -855,7 +827,7 @@
     },
     "https://expresso.pt/restaurantes/2026-12-16-restaurante-num-antigo-convento-de-lisboa-resiste-um-palacio-do-marisco-605dba9f-1": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:08.903745+00:00",
+        "timestamp": "2026-12-16T17:45:57.161174+00:00",
         "title": "Restaurante: num antigo convento de Lisboa resiste um palácio do marisco",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -869,14 +841,14 @@
     },
     "https://expresso.pt/exposicoes/2026-12-16-2026-na-cultura-as-10-melhores-exposicoes-do-ano-em-portugal-167196cb": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:08.692179+00:00",
+        "timestamp": "2026-12-16T17:45:57.034523+00:00",
         "title": "2026 na Cultura: as 10 melhores exposições do ano em Portugal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/empresas-negocios/2026-12-16-concorrencia-acusa-empresas-de-ceramica-de-fixarem-precos-durante-16-anos-803ddfcf": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:08.769867+00:00",
+        "timestamp": "2026-12-16T17:45:57.097156+00:00",
         "title": "Concorrência acusa empresas de cerâmica de fixarem preços durante 16 anos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -897,7 +869,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-16-pcp-diz-que-realidade-se-impos-e-suplemento-extraordinario-sobre-abono-contraria-pais-ficcionado-do-governo-c3b09856": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:08.313614+00:00",
+        "timestamp": "2026-12-16T17:45:56.973590+00:00",
         "title": "PCP diz que \"realidade se impôs\" e suplemento extraordinário sobre abono contraria \"país ficcionado\"...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -939,7 +911,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-16-psd-defende-medida-que-impacta-diretamente-quem-mais-precisa-ao-contrario-do-iva-zero-1d53b773": {
         "category": null,
-        "timestamp": "2026-12-16T17:31:10.552012+00:00",
+        "timestamp": "2026-12-16T17:45:56.911059+00:00",
         "title": "PSD defende medida que \"impacta diretamente quem mais precisa\" ao contrário do IVA zero",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
