@@ -76,13 +76,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-interativo/reportagens-interativas/50-anos-de-autarquicas": {
-        "category": null,
-        "timestamp": "2026-12-12T09:31:02.974169+00:00",
-        "title": "Cinco autarcas históricos traçam retrato dos 50 anos de poder local em Portugal",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://visao.pt/sei-la-entende/2026-12-12-olhos-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=olhos-cronica-de-fabio-porchat": {
         "category": null,
         "timestamp": "2026-12-13T19:45:55.480186+00:00",
@@ -834,21 +827,21 @@
     },
     "https://expresso.pt/poder-local/2026-12-16-comeca-a-ser-duvidoso-que-tenha-condicoes-para-se-manter-a-frente-da-cml-ps-diz-que-carris-desmente-moedas-7034664e": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:03.401700+00:00",
+        "timestamp": "2026-12-17T09:45:52.471197+00:00",
         "title": "\"Começa a ser duvidoso que tenha condições para se manter à frente da CML\": PS diz que Carris desmen...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2026-12-16-video-uma-danca-no-ar-aves-atravessam-o-ceu-de-roma-em-voo-sincronizado-f6686746": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:03.363147+00:00",
+        "timestamp": "2026-12-17T09:45:52.416907+00:00",
         "title": "Uma dança no ar: aves atravessam o céu de Roma em 'voo sincronizado'",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/automoveis/2026-12-16-a-meio-caminho-entre-o-todo-o-terreno-e-o-conforto-de-um-suv-familar-eis-o-novo-jeep-compass-hibrido-1f9462c8": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:03.326725+00:00",
+        "timestamp": "2026-12-17T09:45:52.363099+00:00",
         "title": "A meio caminho entre o todo-o-terreno e o conforto de um SUV familar: eis o novo Jeep Compass híbrid...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -862,7 +855,7 @@
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-16-a-fanfarra-e-a-revolucao-d30e5e1c": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:03.269185+00:00",
+        "timestamp": "2026-12-17T09:45:52.306055+00:00",
         "title": "A fanfarra e a revolução",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -883,22 +876,29 @@
     },
     "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-de-braga-procura-garantir-continuidade-na-rececao-ao-egnatia_d1786056": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:02.210315+00:00",
+        "timestamp": "2026-12-17T09:45:51.607666+00:00",
         "title": "Sporting de Braga procura garantir continuidade na receção ao Egnatia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/taca-de-portugal/taca-de-portugal-fc-porto-em-leiria-benfica-recebe-tondela_d1786054": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:02.243385+00:00",
+        "timestamp": "2026-12-17T09:45:51.662406+00:00",
         "title": "Taça de Portugal. FC Porto em Leiria, Benfica recebe Tondela",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-17-video-bruno-nunes-diz-que-foi-vitima-de-um-prec-e-que-chega-sofre-de-vies-de-extrema-esquerda-radical-e-animalista-acced976": {
         "category": null,
-        "timestamp": "2026-12-17T09:31:02.092346+00:00",
+        "timestamp": "2026-12-17T09:45:50.930010+00:00",
         "title": "Bruno Nunes diz que foi vítima de um “PREC” e que Chega sofre de “viés de extrema-esquerda radical e...",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/conflito-no-medio-oriente-levou-consumo-mundial-de-carvao-a-novo-recorde-em-2026": {
+        "category": null,
+        "timestamp": "2026-12-17T09:45:51.505955+00:00",
+        "title": "Conflito no Médio Oriente levou consumo mundial de carvão a novo recorde em 2026",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
