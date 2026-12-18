@@ -41,27 +41,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/tochas-nas-ruas-e-bandeiras-da-palestina-em-luta-pela-habitacao": {
-        "category": null,
-        "timestamp": "2026-12-13T09:15:56.326860+00:00",
-        "title": "Tochas nas ruas e bandeiras da Palestina em luta pela habitação",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.cmjornal.pt/domingo/detalhe/diana-fialho-a-adotada-diabolica": {
-        "category": null,
-        "timestamp": "2026-12-13T09:15:56.390108+00:00",
-        "title": "Diana Fialho, a adotada diabólica",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/equipa-de-intervencao-rapida-da-psp-interveio-sobre-a-acampada-de-lisboa": {
-        "category": null,
-        "timestamp": "2026-12-13T09:15:56.230286+00:00",
-        "title": "PSP interveio sobre a Acampada de Lisboa na Praça do Município",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/gravida-morre-em-ataque-israelita-medicos-conseguem-salvar-bebe-com-cesariana-de-emergencia": {
         "category": null,
         "timestamp": "2026-12-13T13:45:52.641913+00:00",
@@ -904,56 +883,56 @@
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:21.150409+00:00",
+        "timestamp": "2026-12-18T09:16:09.961228+00:00",
         "title": "Os melhores 2026, na Revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:21.062824+00:00",
+        "timestamp": "2026-12-18T09:16:09.933112+00:00",
         "title": "A primeira página do Expresso",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/economia": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:21.342995+00:00",
+        "timestamp": "2026-12-18T09:16:09.987998+00:00",
         "title": "A 1ª página do Expresso Economia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-17-como-o-haiti-se-transformou-no-laboratorio-do-presidente-salvadorenho-nayib-bukele-bbde7f5b": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:21.414533+00:00",
+        "timestamp": "2026-12-18T09:16:10.014896+00:00",
         "title": "Como o Haiti se transformou no laboratório do Presidente salvadorenho Nayib Bukele",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-banca.-bai-europa-alvo-de-ciberataque-mas-sem-prejuizos-para-clientes-a34c08e9": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:22.700842+00:00",
+        "timestamp": "2026-12-18T09:16:11.314889+00:00",
         "title": "Banca. BAI Europa alvo de ciberataque, mas sem prejuízos para clientes",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-17-carneiro-ouviu-pedro-nuno-e-medina-sobre-a-tap-o-que-dizem-e-o-que-o-ps-espera-8385ed45": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:22.806722+00:00",
+        "timestamp": "2026-12-18T09:16:11.341795+00:00",
         "title": "Carneiro ouviu Pedro Nuno e Medina sobre a TAP: o que dizem e o que o PS espera",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-eanes-marcelo-e-costa-aclamam-guterres-bf957f76": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:22.531328+00:00",
+        "timestamp": "2026-12-18T09:16:11.257552+00:00",
         "title": "Eanes, Marcelo e Costa aclamam Guterres",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/a-abrir/a-semana/2026-12-17-meio-seculo-de-democracia-numa-sentida-homenagem-d90ce0c5": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:22.600599+00:00",
+        "timestamp": "2026-12-18T09:16:11.289372+00:00",
         "title": "Meio século de democracia numa sentida homenagem",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -967,28 +946,28 @@
     },
     "https://expresso.pt/semanario/primeiro/a-abrir/a-semana/2026-12-17-os-lideres-os-avisos-e-o-comboio-que-chega-tarde-d4c63f19": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:24.450093+00:00",
+        "timestamp": "2026-12-18T09:16:11.598000+00:00",
         "title": "Os líderes, os avisos e o comboio que chega tarde",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-pensoes-governo-quer-um-pacto-de-regime-mas-ainda-esta-a-procura-da-reforma-60527a7a": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:24.360006+00:00",
+        "timestamp": "2026-12-18T09:16:11.570042+00:00",
         "title": "Pensões: Governo quer um pacto de regime, mas ainda está à procura da reforma",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-pao-carne-e-leite-mais-caros-azeite-desce-44e835d7": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:24.908516+00:00",
+        "timestamp": "2026-12-18T09:16:12.064238+00:00",
         "title": "Pão, carne e leite mais caros, azeite desce",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-17-saida-de-bruno-nunes-expoe-fraturas-no-chega-02c1e21f": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:24.835660+00:00",
+        "timestamp": "2026-12-18T09:16:12.036874+00:00",
         "title": "Saída de Bruno Nunes expõe fraturas no Chega",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1030,7 +1009,7 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-18-zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro-3044f43c": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:20.990766+00:00",
+        "timestamp": "2026-12-18T09:16:09.904912+00:00",
         "title": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -1044,8 +1023,22 @@
     },
     "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-de-braga-defronta-midjtylland-ou-jablonec-no-play-off-para-os-oitavos_d1786353": {
         "category": null,
-        "timestamp": "2026-12-18T09:01:21.760312+00:00",
+        "timestamp": "2026-12-18T09:16:10.283344+00:00",
         "title": "Sporting de Braga defronta Midjtylland ou Jablonec no play-off para os 'oitavos'",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-politica-precisa-de-proximidade_1786360": {
+        "category": null,
+        "timestamp": "2026-12-18T09:16:10.254545+00:00",
+        "title": "A política precisa de proximidade",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/poder-local/2026-12-18-maria-das-dores-meira-constituida-arguida-por-suspeita-de-irregularidades-em-ajudas-de-custo-e-viagens-ao-estrangeiro-766b6f98": {
+        "category": null,
+        "timestamp": "2026-12-18T09:16:10.615792+00:00",
+        "title": "Maria das Dores Meira constituída arguida por suspeita de irregularidades em ajudas de custo e viage...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
