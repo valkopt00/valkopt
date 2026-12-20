@@ -41,13 +41,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/xi-jinping-e-andy-burnham-defendem-reforco-de-lacos-entre-pequim-e-londres-apesar-de-tensoes": {
-        "category": null,
-        "timestamp": "2026-12-15T08:31:08.748856+00:00",
-        "title": "Xi Jinping e Andy Burnham defendem reforço de laços entre Pequim e Londres apesar de tensões",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-15-russia-e-ucrania-preparam-troca-de-mais-de-3400-prisioneiros-2db81942": {
         "category": null,
         "timestamp": "2026-12-15T17:31:09.985526+00:00",
@@ -904,7 +897,7 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-19-memoria-de-elefante-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=memoria-de-elefante-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:06.553007+00:00",
+        "timestamp": "2026-12-20T08:46:01.009307+00:00",
         "title": "Memória de elefante",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -918,21 +911,21 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-19-presidente-frances-condena-escalada-russa-na-guerra-na-ucrania-8a40c0b5": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.725340+00:00",
+        "timestamp": "2026-12-20T08:46:00.123942+00:00",
         "title": "Presidente francês condena “escalada” russa na guerra na Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/media-comunicacao/2026-12-19-sindicato-diz-que-detencao-de-jornalista-pela-pj-e-borrao-negro-na-nossa-democracia-6a19fcc3": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.749228+00:00",
+        "timestamp": "2026-12-20T08:46:00.148048+00:00",
         "title": "Sindicato diz que detenção de jornalista pela PJ é “borrão negro na nossa democracia”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-19-ucrania-afirma-ter-atacado-uma-das-maiores-refinarias-do-sul-da-russia-fe8223c8": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.772203+00:00",
+        "timestamp": "2026-12-20T08:46:00.178341+00:00",
         "title": "Ucrânia afirma ter atacado uma das maiores refinarias do sul da Rússia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -946,35 +939,35 @@
     },
     "https://expresso.pt/media-comunicacao/2026-12-19-erc-averigua-detencao-de-jornalista-da-cmtv-na-cobertura-de-assalto-em-cascais-6aaf66a8": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.701373+00:00",
+        "timestamp": "2026-12-20T08:46:00.097570+00:00",
         "title": "ERC averigua detenção de jornalista da CMTV na cobertura de assalto em Cascais",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-19-ucrania-romenia-abateu-drone-que-violou-o-seu-espaco-aereo-sobre-o-mar-negro-b053f0b9": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.677127+00:00",
+        "timestamp": "2026-12-20T08:46:00.066363+00:00",
         "title": "Ucrânia: Roménia abateu drone que violou o seu espaço aéreo sobre o mar Negro",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/venezuela/2026-12-19-estados-unidos-reconhecem-imunidade-de-delcy-rodriguez-enquanto-ocupar-cargo-na-venezuela-83b99b42": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.602358+00:00",
+        "timestamp": "2026-12-20T08:45:59.985493+00:00",
         "title": "Estados Unidos reconhecem imunidade de Delcy Rodríguez enquanto ocupar cargo na Venezuela",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-19-presidente-de-cuba-promete-inferno-na-terra-a-qualquer-agressor-62afd625": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.628952+00:00",
+        "timestamp": "2026-12-20T08:46:00.012245+00:00",
         "title": "Presidente de Cuba promete “inferno na Terra” a qualquer agressor",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-19-andre-ventura-continua-internado-apos-cirurgia-que-decorreu-dentro-do-previsto-60b7fc7e": {
         "category": null,
-        "timestamp": "2026-12-20T08:31:05.651426+00:00",
+        "timestamp": "2026-12-20T08:46:00.040184+00:00",
         "title": "André Ventura continua internado após cirurgia que decorreu dentro do previsto",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
