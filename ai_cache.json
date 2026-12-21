@@ -27,13 +27,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.rtp.pt/noticias/benfica/marco-silva-assume-rotacao-no-onze-do-benfica-frente-ao-tondela_d1785911": {
-        "category": null,
-        "timestamp": "2026-12-16T20:31:08.049658+00:00",
-        "title": "Marco Silva assume \"rotação\" no `onze` do Benfica frente ao Tondela",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/partidos-politicos/2026-12-16-pcp-diz-que-realidade-se-impos-e-suplemento-extraordinario-sobre-abono-contraria-pais-ficcionado-do-governo-c3b09856": {
         "category": null,
         "timestamp": "2026-12-17T08:02:19.563618+00:00",
@@ -45,13 +38,6 @@
         "category": null,
         "timestamp": "2026-12-16T21:45:55.105114+00:00",
         "title": "Farioli pede exigência redobrada na visita a Leiria",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.rtp.pt/noticias/futebol-nacional/tondela-vai-a-luz-com-estrategia-para-vencer-ao-benfica_d1785923": {
-        "category": null,
-        "timestamp": "2026-12-16T20:31:07.976549+00:00",
-        "title": "Tondela vai à Luz com estratégia para vencer ao Benfica",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -729,7 +715,7 @@
     },
     "https://visao.pt/entrevista-sem-agenda/2026-12-20-a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando/?utm_source=rss&utm_medium=rss&utm_campaign=a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:55.109805+00:00",
+        "timestamp": "2026-12-21T20:31:30.769250+00:00",
         "title": "“A memória nunca volta exatamente da mesma forma. Nós até podemos achar que é igual, mas não, porque...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -792,14 +778,14 @@
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-21-titina-poppe_t-_idp_1.jpg-a6178096": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:55.319789+00:00",
+        "timestamp": "2026-12-21T20:31:30.649519+00:00",
         "title": "Titina Poppe_T _IDP_1.jpg",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/fundos-europeus/2026-12-21-fundos-europeus-que-ficaram-por-gastar-vao-cobrir-um-quarto-da-fatura-com-juros-da-divida-do-prr-094e2bdb": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:54.578950+00:00",
+        "timestamp": "2026-12-21T20:31:30.010383+00:00",
         "title": "Fundos europeus que ficaram por gastar vão cobrir um quarto da fatura com juros da dívida do PRR",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -827,7 +813,7 @@
     },
     "https://www.rtp.pt/noticias/taca-de-portugal/grandes-atuam-em-casa-nos-quartos-da-taca-de-portugal_d1787126": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:54.892417+00:00",
+        "timestamp": "2026-12-21T20:31:30.251329+00:00",
         "title": "Grandes atuam em casa nos quartos da Taça de Portugal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -841,15 +827,22 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-21-um-autocarro-para-belem-elogios-a-estabilidade-institucional-e-nenhuma-palavra-sobre-o-orcamento-36ef567f": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:56.342770+00:00",
+        "timestamp": "2026-12-21T20:31:30.082768+00:00",
         "title": "Um autocarro para Belém, elogios à estabilidade institucional e nenhuma palavra sobre o Orçamento",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/teatro-danca/2026-12-21-danca-a-bela-adormecida-uma-fabula-sobre-o-equilibrio-fragil-das-coisas-7ca7fe90": {
         "category": null,
-        "timestamp": "2026-12-21T20:15:56.390123+00:00",
+        "timestamp": "2026-12-21T20:31:30.130278+00:00",
         "title": "Dança: “A Bela Adormecida”, uma fábula sobre o equilíbrio frágil das coisas",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/o-essencial/o-essencial-caixa-alvo-de-ciberataque-e-a-detencao-de-um-jornalista_n1787162": {
+        "category": null,
+        "timestamp": "2026-12-21T20:31:30.199344+00:00",
+        "title": "O Essencial. Caixa alvo de ciberataque e a detenção de um jornalista",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
