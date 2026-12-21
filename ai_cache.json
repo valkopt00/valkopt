@@ -1,11 +1,4 @@
 {
-    "https://expresso.pt/semanario/revista-e/-e/2026-12-15-entrevista-a-joana-leitao-de-barros-ainda-hoje-me-espanto-como-e-que-o-meu-avo-foi-tolerado-pelo-regime-ate-ao-final-da-sua-vida-201ea22f": {
-        "category": null,
-        "timestamp": "2026-12-16T14:31:10.983364+00:00",
-        "title": "Entrevista a Joana Leitão de Barros: “Ainda hoje me espanto como é que o meu avô foi tolerado pelo r...",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/partidos-politicos/2026-12-15-nao-ha-orgaos-de-soberania-que-tutelam-outros-montenegro-oferece-constituicao-ao-psd-e-recebe-taco-de-golfe-para-golear-previsoes-3f84ad92": {
         "category": null,
         "timestamp": "2026-12-16T16:15:53.644672+00:00",
@@ -820,7 +813,7 @@
     },
     "https://visao.pt/entrevista-sem-agenda/2026-12-20-a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando/?utm_source=rss&utm_medium=rss&utm_campaign=a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:55.721284+00:00",
+        "timestamp": "2026-12-21T14:31:21.467000+00:00",
         "title": "“A memória nunca volta exatamente da mesma forma. Nós até podemos achar que é igual, mas não, porque...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -848,7 +841,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-20-bloco-de-esquerda-quer-ouvir-ministros-da-administracao-interna-e-da-justica-e-pj-sobre-jornalista-detido-19027f48": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:57.658719+00:00",
+        "timestamp": "2026-12-21T14:31:21.682790+00:00",
         "title": "Bloco de Esquerda quer ouvir ministros da Administração Interna e da Justiça e PJ sobre jornalista d...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -876,28 +869,28 @@
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/o-valor-das-noticias-breves_1787061": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:55.088112+00:00",
+        "timestamp": "2026-12-21T14:31:19.484333+00:00",
         "title": "O valor das notícias breves",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-21-titina-poppe_t-_idp_1.jpg-a6178096": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:55.578680+00:00",
+        "timestamp": "2026-12-21T14:31:19.784068+00:00",
         "title": "Titina Poppe_T _IDP_1.jpg",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/fundos-europeus/2026-12-21-fundos-europeus-que-ficaram-por-gastar-vao-cobrir-um-quarto-da-fatura-com-juros-da-divida-do-prr-094e2bdb": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:55.171607+00:00",
+        "timestamp": "2026-12-21T14:31:19.379177+00:00",
         "title": "Fundos europeus que ficaram por gastar vão cobrir um quarto da fatura com juros da dívida do PRR",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.publico.pt/2026/12/21/edicoes-publico/noticia/liberdade-tambem-desenha-2199032": {
         "category": null,
-        "timestamp": "2026-12-21T14:15:55.527915+00:00",
+        "timestamp": "2026-12-21T14:31:19.907499+00:00",
         "title": "A liberdade também se desenha",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -906,6 +899,13 @@
         "category": null,
         "timestamp": "2026-12-21T14:15:57.380130+00:00",
         "title": "\"Eu mato-te! Ficas sem pescoço\": o áudio completo da influenciadora que agrediu jovem em armazém aba...",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/acampada-do-porto-exige-reuniao-a-camara-municipal-para-ajudar-sem-abrigo": {
+        "category": null,
+        "timestamp": "2026-12-21T14:31:19.848575+00:00",
+        "title": "Acampada do Porto exige reunião à Câmara Municipal para ajudar sem-abrigo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
