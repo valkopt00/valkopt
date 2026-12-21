@@ -41,13 +41,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/presidencia-republica/2026-12-16-seguro-cumpre-promessa-e-viaja-de-comboio-de-lisboa-para-beja-sem-avisar-b2e87bb5": {
-        "category": null,
-        "timestamp": "2026-12-16T11:45:53.723190+00:00",
-        "title": "Seguro cumpre promessa e viaja de comboio de Lisboa para Beja, “sem avisar”",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/empresas-negocios/2026-12-16-sonae-arauco-investe-mais-de-20-milhoes-e-reduz-emissoes-de-co2-em-7.700-toneladas-f17daeb9": {
         "category": null,
         "timestamp": "2026-12-16T21:45:55.282717+00:00",
@@ -841,28 +834,28 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-20-ucrania-volta-a-atacar-ponte-da-crimeia-com-mais-de-200-drones-e-misseis-4b78bf79": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.589464+00:00",
+        "timestamp": "2026-12-21T11:45:57.027452+00:00",
         "title": "Ucrânia volta a atacar ponte da Crimeia com mais de 200 drones e mísseis",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/media-comunicacao/2026-12-20-jose-luis-carneiro-diz-que-detencao-de-jornalista-da-cmtv-em-servico-e-inaceitavel-391de4a9": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.621394+00:00",
+        "timestamp": "2026-12-21T11:45:57.089290+00:00",
         "title": "José Luís Carneiro diz que detenção de jornalista da CMTV em serviço é “inaceitável”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-20-andre-ventura-tem-alta-hospitalar-dois-dias-depois-de-cirurgia-urgente-f6bd3f4d": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.555275+00:00",
+        "timestamp": "2026-12-21T11:45:56.982147+00:00",
         "title": "André Ventura tem alta hospitalar dois dias depois de cirurgia urgente",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://visao.pt/entrevista-sem-agenda/2026-12-20-a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando/?utm_source=rss&utm_medium=rss&utm_campaign=a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando": {
         "category": null,
-        "timestamp": "2026-12-21T11:15:56.466970+00:00",
+        "timestamp": "2026-12-21T11:45:55.452238+00:00",
         "title": "“A memória nunca volta exatamente da mesma forma. Nós até podemos achar que é igual, mas não, porque...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -876,7 +869,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-20-presidente-da-camara-de-braga-manifesta-profundo-desagrado-por-nao-ter-sido-convidado-para-visita-de-seguro-e5d04774": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.496215+00:00",
+        "timestamp": "2026-12-21T11:45:56.935377+00:00",
         "title": "Presidente da Câmara de Braga manifesta “profundo desagrado” por não ter sido convidado para visita ...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -890,7 +883,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-20-bloco-de-esquerda-quer-ouvir-ministros-da-administracao-interna-e-da-justica-e-pj-sobre-jornalista-detido-19027f48": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.467531+00:00",
+        "timestamp": "2026-12-21T11:45:56.888784+00:00",
         "title": "Bloco de Esquerda quer ouvir ministros da Administração Interna e da Justiça e PJ sobre jornalista d...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -904,7 +897,7 @@
     },
     "https://www.rtp.pt/noticias/benfica/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.075857+00:00",
+        "timestamp": "2026-12-21T11:45:55.092073+00:00",
         "title": "Benfica faz 'dobradinha' nos nacionais de piscina curta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -918,7 +911,7 @@
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/o-valor-das-noticias-breves_1787061": {
         "category": null,
-        "timestamp": "2026-12-21T11:31:23.042421+00:00",
+        "timestamp": "2026-12-21T11:45:55.040912+00:00",
         "title": "O valor das notícias breves",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
