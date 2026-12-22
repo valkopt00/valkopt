@@ -1,25 +1,4 @@
 {
-    "https://expresso.pt/curtas/2026-12-16-video-uma-danca-no-ar-aves-atravessam-o-ceu-de-roma-em-voo-sincronizado-f6686746": {
-        "category": null,
-        "timestamp": "2026-12-17T13:16:01.744675+00:00",
-        "title": "Uma dança no ar: aves atravessam o céu de Roma em 'voo sincronizado'",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/automoveis/2026-12-16-a-meio-caminho-entre-o-todo-o-terreno-e-o-conforto-de-um-suv-familar-eis-o-novo-jeep-compass-hibrido-1f9462c8": {
-        "category": null,
-        "timestamp": "2026-12-17T13:16:01.700142+00:00",
-        "title": "A meio caminho entre o todo-o-terreno e o conforto de um SUV familar: eis o novo Jeep Compass híbrid...",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/revista-e/-e/2026-12-16-a-fanfarra-e-a-revolucao-d30e5e1c": {
-        "category": null,
-        "timestamp": "2026-12-17T13:16:01.647982+00:00",
-        "title": "A fanfarra e a revolução",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-de-braga-procura-garantir-continuidade-na-rececao-ao-egnatia_d1786056": {
         "category": null,
         "timestamp": "2026-12-17T14:16:01.439456+00:00",
@@ -729,14 +708,14 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-21-um-autocarro-para-belem-elogios-a-estabilidade-institucional-e-nenhuma-palavra-sobre-o-orcamento-36ef567f": {
         "category": null,
-        "timestamp": "2026-12-22T13:01:28.495744+00:00",
+        "timestamp": "2026-12-22T13:16:11.859981+00:00",
         "title": "Um autocarro para Belém, elogios à estabilidade institucional e nenhuma palavra sobre o Orçamento",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/teatro-danca/2026-12-21-danca-a-bela-adormecida-uma-fabula-sobre-o-equilibrio-fragil-das-coisas-7ca7fe90": {
         "category": null,
-        "timestamp": "2026-12-22T13:01:28.565769+00:00",
+        "timestamp": "2026-12-22T13:16:11.923285+00:00",
         "title": "Dança: “A Bela Adormecida”, uma fábula sobre o equilíbrio frágil das coisas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -764,7 +743,7 @@
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-21-o-homem-na-sombra-b4267357": {
         "category": null,
-        "timestamp": "2026-12-22T13:01:28.439114+00:00",
+        "timestamp": "2026-12-22T13:16:11.810733+00:00",
         "title": "Stephen Miller: quem é o homem na sombra?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -792,8 +771,15 @@
     },
     "https://expresso.pt/fundos-europeus/2026-12-22-prr-portugal-recebe-o-ultimo-cheque-e-completa-execucao-do-plano-6f39c148": {
         "category": null,
-        "timestamp": "2026-12-22T13:01:28.192164+00:00",
+        "timestamp": "2026-12-22T13:16:09.294109+00:00",
         "title": "PRR: Portugal recebe o último cheque e completa execução do plano",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/america-central-caraibas/cuba/2026-12-22-trump-procura-uma-delcy-cubana--porque-sera-mais-dificil-repetir-em-cuba-o-que-aconteceu-na-venezuela-b8411590": {
+        "category": null,
+        "timestamp": "2026-12-22T13:16:09.224775+00:00",
+        "title": "Trump procura uma “Delcy cubana”? Porque será mais difícil repetir em Cuba o que aconteceu na Venezu...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
