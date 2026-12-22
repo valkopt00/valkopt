@@ -722,7 +722,7 @@
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-21-o-homem-na-sombra-b4267357": {
         "category": null,
-        "timestamp": "2026-12-22T14:46:05.611497+00:00",
+        "timestamp": "2026-12-22T15:01:31.536144+00:00",
         "title": "Stephen Miller: quem é o homem na sombra?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -750,29 +750,36 @@
     },
     "https://expresso.pt/fundos-europeus/2026-12-22-prr-portugal-recebe-o-ultimo-cheque-e-completa-execucao-do-plano-6f39c148": {
         "category": null,
-        "timestamp": "2026-12-22T14:46:02.001646+00:00",
+        "timestamp": "2026-12-22T15:01:29.795734+00:00",
         "title": "PRR: Portugal recebe o último cheque e completa execução do plano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-22-trump-procura-uma-delcy-cubana--porque-sera-mais-dificil-repetir-em-cuba-o-que-aconteceu-na-venezuela-b8411590": {
         "category": null,
-        "timestamp": "2026-12-22T14:46:01.940296+00:00",
+        "timestamp": "2026-12-22T15:01:29.750473+00:00",
         "title": "Trump procura uma “Delcy cubana”? Porque será mais difícil repetir em Cuba o que aconteceu na Venezu...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/presidencia-republica/2026-12-22-presidente-da-republica-decide-hoje-ou-amanha-sobre-orcamento-do-estado-d0076a1d": {
         "category": null,
-        "timestamp": "2026-12-22T14:46:05.538354+00:00",
+        "timestamp": "2026-12-22T15:01:29.692380+00:00",
         "title": "Presidente da República decide \"hoje ou amanhã\" sobre Orçamento do Estado",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/arquivo/economia/worldgmc/2026-12-22-classificacao-da-2.-decisao---2.-volta-do-global-management-challenge-2026-b116f34c": {
         "category": null,
-        "timestamp": "2026-12-22T14:46:05.481251+00:00",
+        "timestamp": "2026-12-22T15:01:29.627431+00:00",
         "title": "Classificação da 2.ª Decisão - 2.ª Volta do Global Management Challenge 2026",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/hoquei/edo-bosch-deixa-o-sporting_d1787304": {
+        "category": null,
+        "timestamp": "2026-12-22T15:01:29.009023+00:00",
+        "title": "Edo Bosch deixa o Sporting",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
