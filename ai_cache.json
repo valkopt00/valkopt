@@ -69,20 +69,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-pao-carne-e-leite-mais-caros-azeite-desce-44e835d7": {
-        "category": null,
-        "timestamp": "2026-12-18T11:16:10.733774+00:00",
-        "title": "Pão, carne e leite mais caros, azeite desce",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/partidos-politicos/2026-12-17-saida-de-bruno-nunes-expoe-fraturas-no-chega-02c1e21f": {
-        "category": null,
-        "timestamp": "2026-12-18T11:16:10.807229+00:00",
-        "title": "Saída de Bruno Nunes expõe fraturas no Chega",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-18-zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro-3044f43c": {
         "category": null,
         "timestamp": "2026-12-18T21:31:27.104648+00:00",
@@ -122,13 +108,6 @@
         "category": null,
         "timestamp": "2026-12-18T17:01:19.272456+00:00",
         "title": "Judocas Catarina Costa e Miguel Gago perdem na estreia no Masters de Dushanbe",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/trabalhadores-de-recolha-de-lixo-no-distrito-de-braganca-em-greve-24-e-26-de-dezembro": {
-        "category": null,
-        "timestamp": "2026-12-18T11:16:07.512984+00:00",
-        "title": "Trabalhadores de recolha de lixo no distrito de Bragança em greve 24 e 26 de dezembro",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -624,7 +603,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-22-orcamento-do-estado-seguro-ja-decidiu-mas-mantem-suspense-be8bcd08": {
         "category": null,
-        "timestamp": "2026-12-23T11:16:03.246915+00:00",
+        "timestamp": "2026-12-23T11:31:13.334088+00:00",
         "title": "Orçamento do Estado: Seguro já decidiu, mas mantém suspense",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -652,14 +631,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T11:16:03.196033+00:00",
+        "timestamp": "2026-12-23T11:31:13.278558+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T11:16:03.153088+00:00",
+        "timestamp": "2026-12-23T11:31:13.228594+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -675,6 +654,13 @@
         "category": null,
         "timestamp": "2026-12-23T11:16:02.887823+00:00",
         "title": "O novo avistamento de Maddie, desta vez num vídeo",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
+        "category": null,
+        "timestamp": "2026-12-23T11:31:11.550841+00:00",
+        "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
