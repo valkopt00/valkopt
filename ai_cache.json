@@ -83,13 +83,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/greve-dos-maquinistas-da-cp-suprime-quase-80-dos-comboios-ate-as-12h00": {
-        "category": null,
-        "timestamp": "2026-12-18T14:31:14.448639+00:00",
-        "title": "Greve dos maquinistas da CP suprime quase 80% dos comboios até às 12h00",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/poder-local/2026-12-18-elevador-da-gloria-mais-de-um-ano-depois-carris-foi-formalmente-constituida-arguida-068d3368": {
         "category": null,
         "timestamp": "2026-12-19T16:01:21.307801+00:00",
@@ -575,14 +568,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:06.035711+00:00",
+        "timestamp": "2026-12-23T14:31:17.931049+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:06.011086+00:00",
+        "timestamp": "2026-12-23T14:31:17.862965+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -603,7 +596,7 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:03.613053+00:00",
+        "timestamp": "2026-12-23T14:31:15.583629+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -624,36 +617,43 @@
     },
     "https://expresso.pt/expressinho/2026-12-23-harry-potter-a-magia-regressa-em-serie-este-natal-fd261618": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:03.562416+00:00",
+        "timestamp": "2026-12-23T14:31:15.495020+00:00",
         "title": "Harry Potter: a magia regressa em série este Natal!",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-a-alegria-das-criancas-e-o-maior-presente-38c24b83": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:03.587454+00:00",
+        "timestamp": "2026-12-23T14:31:15.536665+00:00",
         "title": "“A alegria das crianças é o maior presente”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-os-simpsons-fazem-36-anos-espreita-o-trailer-do-novo-filme-e-as-curiosidades-d7a1acbe": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:03.535892+00:00",
+        "timestamp": "2026-12-23T14:31:15.450575+00:00",
         "title": "Os Simpsons fazem 36 anos! Espreita o trailer do novo filme e as curiosidades",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-poemas-de-natal-f1a3dc0b": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:04.200467+00:00",
+        "timestamp": "2026-12-23T14:31:16.474043+00:00",
         "title": "Poemas de Natal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-era-uma-vez.-o-natal-inesquecivel-da-matilde-543de6d1": {
         "category": null,
-        "timestamp": "2026-12-23T14:16:05.771258+00:00",
+        "timestamp": "2026-12-23T14:31:18.251369+00:00",
         "title": "Era uma vez... O Natal inesquecível da Matilde",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/seis-meses-apos-o-duplo-sismo-desalojados-continuam-a-espera-de-habitacao-na-venezuela": {
+        "category": null,
+        "timestamp": "2026-12-23T14:31:16.154556+00:00",
+        "title": "Seis meses após o duplo sismo desalojados continuam à espera de habitação na Venezuela",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
