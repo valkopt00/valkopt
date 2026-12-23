@@ -55,13 +55,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-politica-precisa-de-proximidade_1786360": {
-        "category": null,
-        "timestamp": "2026-12-18T14:15:52.625884+00:00",
-        "title": "A política precisa de proximidade",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/poder-local/2026-12-18-maria-das-dores-meira-constituida-arguida-por-suspeita-de-irregularidades-em-ajudas-de-custo-e-viagens-ao-estrangeiro-766b6f98": {
         "category": null,
         "timestamp": "2026-12-19T00:16:01.690210+00:00",
@@ -87,13 +80,6 @@
         "category": null,
         "timestamp": "2026-12-19T12:46:01.221305+00:00",
         "title": "Rússia acusa Ucrânia de novo ataque contra ponte da Crimeia",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://www.publico.pt/2026/12/18/terroir/noticia/aguardente-duriense-governo-critica-ps-chega-alerta-riscos-reputacionais-2198780": {
-        "category": null,
-        "timestamp": "2026-12-18T14:15:53.272317+00:00",
-        "title": "Aguardente duriense: Governo critica PS e Chega e alerta para “riscos reputacionais”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -589,14 +575,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:19.464074+00:00",
+        "timestamp": "2026-12-23T14:16:06.035711+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:19.405625+00:00",
+        "timestamp": "2026-12-23T14:16:06.011086+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -617,7 +603,7 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:18.405806+00:00",
+        "timestamp": "2026-12-23T14:16:03.613053+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -638,22 +624,36 @@
     },
     "https://expresso.pt/expressinho/2026-12-23-harry-potter-a-magia-regressa-em-serie-este-natal-fd261618": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:18.307049+00:00",
+        "timestamp": "2026-12-23T14:16:03.562416+00:00",
         "title": "Harry Potter: a magia regressa em série este Natal!",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-a-alegria-das-criancas-e-o-maior-presente-38c24b83": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:18.354858+00:00",
+        "timestamp": "2026-12-23T14:16:03.587454+00:00",
         "title": "“A alegria das crianças é o maior presente”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-os-simpsons-fazem-36-anos-espreita-o-trailer-do-novo-filme-e-as-curiosidades-d7a1acbe": {
         "category": null,
-        "timestamp": "2026-12-23T14:01:18.240963+00:00",
+        "timestamp": "2026-12-23T14:16:03.535892+00:00",
         "title": "Os Simpsons fazem 36 anos! Espreita o trailer do novo filme e as curiosidades",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/expressinho/2026-12-23-poemas-de-natal-f1a3dc0b": {
+        "category": null,
+        "timestamp": "2026-12-23T14:16:04.200467+00:00",
+        "title": "Poemas de Natal",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/expressinho/2026-12-23-era-uma-vez.-o-natal-inesquecivel-da-matilde-543de6d1": {
+        "category": null,
+        "timestamp": "2026-12-23T14:16:05.771258+00:00",
+        "title": "Era uma vez... O Natal inesquecível da Matilde",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
