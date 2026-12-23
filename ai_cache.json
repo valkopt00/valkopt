@@ -55,20 +55,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/semanario/primeiro/a-abrir/a-semana/2026-12-17-os-lideres-os-avisos-e-o-comboio-que-chega-tarde-d4c63f19": {
-        "category": null,
-        "timestamp": "2026-12-18T12:16:11.420161+00:00",
-        "title": "Os líderes, os avisos e o comboio que chega tarde",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-pensoes-governo-quer-um-pacto-de-regime-mas-ainda-esta-a-procura-da-reforma-60527a7a": {
-        "category": null,
-        "timestamp": "2026-12-18T12:16:11.393925+00:00",
-        "title": "Pensões: Governo quer um pacto de regime, mas ainda está à procura da reforma",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/guerra-ucrania/2026-12-18-zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro-3044f43c": {
         "category": null,
         "timestamp": "2026-12-18T21:31:27.104648+00:00",
@@ -94,13 +80,6 @@
         "category": null,
         "timestamp": "2026-12-19T00:16:01.690210+00:00",
         "title": "Maria das Dores Meira constituída arguida por suspeita de irregularidades em ajudas de custo e viage...",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/expressinho/2026-12-18-jovem-de-19-anos-cria-academia-gratuita-de-ia-para-ajudar-a-estudar-f895a467": {
-        "category": null,
-        "timestamp": "2026-12-18T12:16:10.122813+00:00",
-        "title": "Jovem de 19 anos cria academia gratuita de IA para ajudar a estudar",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
@@ -596,7 +575,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-22-orcamento-do-estado-seguro-ja-decidiu-mas-mantem-suspense-be8bcd08": {
         "category": null,
-        "timestamp": "2026-12-23T12:16:01.492461+00:00",
+        "timestamp": "2026-12-23T12:31:13.435183+00:00",
         "title": "Orçamento do Estado: Seguro já decidiu, mas mantém suspense",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -624,14 +603,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T12:16:01.440403+00:00",
+        "timestamp": "2026-12-23T12:31:13.366598+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T12:16:01.391720+00:00",
+        "timestamp": "2026-12-23T12:31:13.304276+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -652,21 +631,21 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T12:15:58.962247+00:00",
+        "timestamp": "2026-12-23T12:31:11.321064+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/construcao-alerta-para-aumento-dos-riscos-de-ciberataques-e-defende-apoio-as-pequenas-e-medias-empresas": {
         "category": null,
-        "timestamp": "2026-12-23T12:15:59.640924+00:00",
+        "timestamp": "2026-12-23T12:31:11.885059+00:00",
         "title": "Construção alerta para aumento dos riscos de ciberataques e defende apoio às pequenas e médias empre...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.cmjornal.pt/cm-interativo/graficos-interativos/quanto-custa-iluminar-o-natal": {
         "category": null,
-        "timestamp": "2026-12-23T12:15:59.578433+00:00",
+        "timestamp": "2026-12-23T12:31:11.826595+00:00",
         "title": "Quanto custa iluminar o Natal?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
