@@ -111,13 +111,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/cacas-dos-eua-que-aterraram-esta-semana-nas-lajes-estiveram-na-base-dias-antes-do-inicio-da-guerra": {
-        "category": null,
-        "timestamp": "2026-12-18T12:01:17.497125+00:00",
-        "title": "Caças dos EUA que aterraram esta semana nas Lajes estiveram na base dias antes do início da guerra",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/expressinho/2026-12-18-jovem-de-19-anos-cria-academia-gratuita-de-ia-que-ajuda-a-estudar-f895a467": {
         "category": null,
         "timestamp": "2026-12-19T00:16:01.627217+00:00",
@@ -603,7 +596,7 @@
     },
     "https://expresso.pt/presidencia-republica/2026-12-22-orcamento-do-estado-seguro-ja-decidiu-mas-mantem-suspense-be8bcd08": {
         "category": null,
-        "timestamp": "2026-12-23T11:46:14.458758+00:00",
+        "timestamp": "2026-12-23T12:01:28.954299+00:00",
         "title": "Orçamento do Estado: Seguro já decidiu, mas mantém suspense",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -631,14 +624,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T11:46:14.422516+00:00",
+        "timestamp": "2026-12-23T12:01:28.918955+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T11:46:14.391277+00:00",
+        "timestamp": "2026-12-23T12:01:28.894364+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -659,8 +652,15 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T11:46:14.503337+00:00",
+        "timestamp": "2026-12-23T12:01:26.560638+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/construcao-alerta-para-aumento-dos-riscos-de-ciberataques-e-defende-apoio-as-pequenas-e-medias-empresas": {
+        "category": null,
+        "timestamp": "2026-12-23T12:01:27.128435+00:00",
+        "title": "Construção alerta para aumento dos riscos de ciberataques e defende apoio às pequenas e médias empre...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
