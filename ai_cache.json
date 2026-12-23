@@ -603,14 +603,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T13:01:19.929707+00:00",
+        "timestamp": "2026-12-23T13:15:58.463607+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T13:01:19.863097+00:00",
+        "timestamp": "2026-12-23T13:15:58.408500+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -631,7 +631,7 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T13:01:17.844271+00:00",
+        "timestamp": "2026-12-23T13:15:56.443709+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -645,15 +645,22 @@
     },
     "https://www.cmjornal.pt/cm-interativo/graficos-interativos/quanto-custa-iluminar-o-natal": {
         "category": null,
-        "timestamp": "2026-12-23T13:01:18.333120+00:00",
+        "timestamp": "2026-12-23T13:15:56.830330+00:00",
         "title": "Quanto custa iluminar o Natal?",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-harry-potter-a-magia-regressa-em-serie-este-natal-fd261618": {
         "category": null,
-        "timestamp": "2026-12-23T13:01:19.599536+00:00",
+        "timestamp": "2026-12-23T13:15:56.389413+00:00",
         "title": "Harry Potter: a magia regressa em série este Natal!",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/expressinho/2026-12-23-a-alegria-das-criancas-e-o-maior-presente-38c24b83": {
+        "category": null,
+        "timestamp": "2026-12-23T13:15:58.333767+00:00",
+        "title": "“A alegria das crianças é o maior presente”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
