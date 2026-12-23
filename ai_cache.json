@@ -34,13 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/partidos-politicos/2026-12-17-carneiro-ouviu-pedro-nuno-e-medina-sobre-a-tap-o-que-dizem-e-o-que-o-ps-espera-8385ed45": {
-        "category": null,
-        "timestamp": "2026-12-18T13:45:55.806181+00:00",
-        "title": "Carneiro ouviu Pedro Nuno e Medina sobre a TAP: o que dizem e o que o PS espera",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-17-eanes-marcelo-e-costa-aclamam-guterres-bf957f76": {
         "category": null,
         "timestamp": "2026-12-18T17:16:11.166204+00:00",
@@ -596,14 +589,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-22-zelensky-condecora-paulo-rangel-pelo-apoio-de-portugal-a-ucrania-6b084d02": {
         "category": null,
-        "timestamp": "2026-12-23T13:31:22.514256+00:00",
+        "timestamp": "2026-12-23T13:46:06.686528+00:00",
         "title": "Zelensky condecora Paulo Rangel pelo apoio de Portugal à Ucrânia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/tempestades/2026-12-23-el-nino-deixa-mais-de-130-mortos-no-equador-e-no-peru-9914293d": {
         "category": null,
-        "timestamp": "2026-12-23T13:31:22.137370+00:00",
+        "timestamp": "2026-12-23T13:46:06.629296+00:00",
         "title": "El Niño deixa mais de 130 mortos no Equador e no Peru",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -624,7 +617,7 @@
     },
     "https://expresso.pt/administracao-publica/2026-12-23-excedente-orcamental-cresce-para-21-do-pib-nos-primeiros-nove-meses-do-ano-e78bc029": {
         "category": null,
-        "timestamp": "2026-12-23T13:31:19.367050+00:00",
+        "timestamp": "2026-12-23T13:46:04.834605+00:00",
         "title": "Excedente orçamental cresce para 2,1% do PIB nos primeiros nove meses do ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -645,15 +638,22 @@
     },
     "https://expresso.pt/expressinho/2026-12-23-harry-potter-a-magia-regressa-em-serie-este-natal-fd261618": {
         "category": null,
-        "timestamp": "2026-12-23T13:31:19.279880+00:00",
+        "timestamp": "2026-12-23T13:46:04.730898+00:00",
         "title": "Harry Potter: a magia regressa em série este Natal!",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/expressinho/2026-12-23-a-alegria-das-criancas-e-o-maior-presente-38c24b83": {
         "category": null,
-        "timestamp": "2026-12-23T13:31:20.189795+00:00",
+        "timestamp": "2026-12-23T13:46:04.787765+00:00",
         "title": "“A alegria das crianças é o maior presente”",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/expressinho/2026-12-23-os-simpsons-fazem-36-anos-espreita-o-trailer-do-novo-filme-e-as-curiosidades-d7a1acbe": {
+        "category": null,
+        "timestamp": "2026-12-23T13:46:04.673886+00:00",
+        "title": "Os Simpsons fazem 36 anos! Espreita o trailer do novo filme e as curiosidades",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
