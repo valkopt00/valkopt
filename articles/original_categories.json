@@ -98,17 +98,17 @@
         "count": 838
     },
     {
-        "category": "Simbalinos à Sexta",
-        "source": "Visão",
-        "mapped_category": "Outras Notícias",
-        "url": "https://visao.pt/simbalinos-a-sexta/2026-08-21-cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-20/?utm_source=rss&utm_medium=rss&utm_campaign=cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-20",
-        "count": 809
-    },
-    {
         "category": "Teatro & Dança",
         "source": "Expresso",
         "mapped_category": "Outras Notícias",
         "url": "https://expresso.pt/teatro-danca/2026-08-20-festival-todos-do-circo-a-danca-num-dos-bairros-mais-multiculturais-de-lisboa-5776a06f",
+        "count": 810
+    },
+    {
+        "category": "Simbalinos à Sexta",
+        "source": "Visão",
+        "mapped_category": "Outras Notícias",
+        "url": "https://visao.pt/simbalinos-a-sexta/2026-08-21-cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-20/?utm_source=rss&utm_medium=rss&utm_campaign=cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-20",
         "count": 809
     },
     {
@@ -221,7 +221,7 @@
         "source": "Expresso",
         "mapped_category": "Outras Notícias",
         "url": "https://expresso.pt/receitas/2026-08-20-receitas-fofa-e-refrescante-chegou-a-tarte-de-limao-0024bddb",
-        "count": 374
+        "count": 375
     },
     {
         "category": "Lusa",
@@ -326,7 +326,7 @@
         "source": "Expresso",
         "mapped_category": "Outras Notícias",
         "url": "https://expresso.pt/emprego/2026-04-09-prova-desenvolve-competencias-de-estrategia-e-gestao-6fa73a08",
-        "count": 232
+        "count": 233
     },
     {
         "category": "Parlamento Europeu",
@@ -347,7 +347,7 @@
         "source": "Expresso",
         "mapped_category": "Outras Notícias",
         "url": "https://expresso.pt/semanario/primeiro/gente/2026-08-20-esplendor-laranja-no-relvado-e-paraiso-para-seguro-em-coura-404b7ec9",
-        "count": 203
+        "count": 204
     },
     {
         "category": "Prémio Nacional Turismo",
@@ -623,6 +623,13 @@
         "count": 39
     },
     {
+        "category": "Primeiro",
+        "source": "Expresso",
+        "mapped_category": "Outras Notícias",
+        "url": "https://expresso.pt/semanario/primeiro/2026-12-10-cuidar-da-cidade-b0e83753",
+        "count": 38
+    },
+    {
         "category": "Teoria do Caos",
         "source": "Correio da Manhã",
         "mapped_category": "Outras Notícias",
@@ -630,18 +637,18 @@
         "count": 38
     },
     {
-        "category": "Primeiro",
-        "source": "Expresso",
-        "mapped_category": "Outras Notícias",
-        "url": "https://expresso.pt/semanario/primeiro/2026-12-10-cuidar-da-cidade-b0e83753",
-        "count": 37
-    },
-    {
         "category": "Europa-Comissão Europeia",
         "source": "RTP Notícias",
         "mapped_category": "Outras Notícias",
         "url": "https://www.rtp.pt/noticias/rtpeuropa-comissao-europeia/maria-luis-albuquerque-comissaria-europeia-para-os-servicos-financeiros-a-literacia-financeira-e-uma-competencia-basica-idealmente-introduzida-desde-muito-cedo-no-sistema-de-ensino-como-muitos-paises-fazem_v1764885",
         "count": 33
+    },
+    {
+        "category": "Figuras e Acontecimentos",
+        "source": "Expresso",
+        "mapped_category": "Outras Notícias",
+        "url": "https://expresso.pt/figuras-e-acontecimentos/2026-12-23-eleicoes-eua-um-tsunami-democrata-que-ja-mudou-2027-948c706f",
+        "count": 32
     },
     {
         "category": "Crise na Venezuela",
@@ -656,13 +663,6 @@
         "mapped_category": "Outras Notícias",
         "url": "https://www.publico.pt/2026/11/11/edicoes-publico/noticia/espumantes-vinhos-gastronomicos-desconstrucao-ideia-2194575",
         "count": 29
-    },
-    {
-        "category": "Figuras e Acontecimentos",
-        "source": "Expresso",
-        "mapped_category": "Outras Notícias",
-        "url": "https://expresso.pt/figuras-e-acontecimentos/2026-12-23-eleicoes-eua-um-tsunami-democrata-que-ja-mudou-2027-948c706f",
-        "count": 27
     },
     {
         "category": "Futebol de praia",
