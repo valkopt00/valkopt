@@ -55,13 +55,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/europa-viva/detalhe/uniao-europeia-termina-2026-sem-acordo-sobre-o-proximo-quadro-financeiro-com-negociacoes-adiadas-para-janeiro": {
-        "category": null,
-        "timestamp": "2026-12-19T21:15:54.471103+00:00",
-        "title": "União Europeia termina 2026 sem acordo sobre o próximo quadro financeiro com negociações adiadas par...",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/media-comunicacao/2026-12-19-erc-averigua-detencao-de-jornalista-da-cmtv-na-cobertura-de-assalto-em-cascais-6aaf66a8": {
         "category": null,
         "timestamp": "2026-12-20T21:31:13.867249+00:00",
@@ -708,21 +701,21 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-24-spacex-deteta-uso-generalizado-nao-autorizado-do-starlink-por-drones-ucranianos-ee1aece0-1": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:22.125562+00:00",
+        "timestamp": "2026-12-24T21:16:10.251873+00:00",
         "title": "SpaceX deteta uso generalizado ”não autorizado” do Starlink por drones ucranianos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/presidencia-republica/2026-12-24-video-seguro-em-penamacor-a-terra-natal-o-pais-merece-e-vai-ter-um-orcamento-no-dia-1-de-janeiro-aed7c6e4": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:22.058883+00:00",
+        "timestamp": "2026-12-24T21:16:10.225056+00:00",
         "title": "Seguro em Penamacor, a terra natal: ”O país merece e vai ter um orçamento no dia 1 de janeiro”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-24-carneiro-defende-iva-zero-e-critica-insensibilidade-do-governo-em-mensagem-de-natal-f29b8a50": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:22.002630+00:00",
+        "timestamp": "2026-12-24T21:16:10.195170+00:00",
         "title": "Carneiro defende IVA Zero e critica insensibilidade do Governo em mensagem de Natal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -736,28 +729,28 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-24-treguas-de-natal-entre-moscovo-e-kiev-comecam-com-acusacoes-mutuas-de-ataques-a9a2426e": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:21.889430+00:00",
+        "timestamp": "2026-12-24T21:16:10.166019+00:00",
         "title": "Tréguas de Natal entre Moscovo e Kiev começam com acusações mútuas de ataques",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-24-ventura-usa-mensagem-de-natal-para-apelar-a-defesa-da-matriz-cultural-portuguesa-228065b9": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:21.561743+00:00",
+        "timestamp": "2026-12-24T21:16:10.135115+00:00",
         "title": "Ventura usa mensagem de Natal para apelar à defesa da “matriz cultural” portuguesa",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-24-putin-garante-que-tregua-de-natal-esta-a-ser-respeitada-apesar-das-acusacoes-mutuas-de-violacoes-ef580ce3": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:21.250563+00:00",
+        "timestamp": "2026-12-24T21:16:10.106053+00:00",
         "title": "Putin garante que trégua de Natal está a ser respeitada, apesar das acusações mútuas de violações",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/privacidade-dados/2026-12-24-tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-30ba5a55": {
         "category": null,
-        "timestamp": "2026-12-24T21:01:21.179856+00:00",
+        "timestamp": "2026-12-24T21:16:10.066641+00:00",
         "title": "Tribunal neerlandês proíbe venda de óculos inteligentes da Meta por riscos para a privacidade",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
