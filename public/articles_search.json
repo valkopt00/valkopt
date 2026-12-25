@@ -1,9 +1,24 @@
 {
     "Últimas": [
         {
+            "link": "https://jornaleconomico.sapo.pt/noticias/edicao-especial-vem-ai-uma-nova-geracao-de-trabalhadores-industriais/",
+            "normalized_title": "vem ai uma nova geracao de trabalhadores industriais",
+            "normalized_description": "os robos humanoides estao a deixar os laboratorios para entrar nas fabricas equipados com inteligencia artificial sensores e capacidade de"
+        },
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/perfume-brasileiro-e-o-mais-vendido-do-mundo/",
+            "normalized_title": "perfume brasileiro e o mais vendido do mundo",
+            "normalized_description": "a malbec uma linha de aguas de colonia masculinas inspiradas no vinho e envelhecidas em barricas de carvalho frances e produzida pelo grupo"
+        },
+        {
             "link": "https://www.autosport.pt/automais/ue-e-reino-unido-adiam-tarifas-sobre-eletricos/",
             "normalized_title": "ue e reino unido adiam tarifas sobre eletricos",
             "normalized_description": "a uniao europeia ue e o reino unido chegaram a acordo sobre a flexibilizacao ate ao final de 2028 das regras de origem aplicaveis ao comercio de"
+        },
+        {
+            "link": "https://www.noticiasaominuto.com/desporto/3104958/fiz-um-amigo-para-a-vida-o-emocionante-video-de-natal-do-santa-clara#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+            "normalized_title": "fiz um amigo para a vida o emocionante video de natal do santa clara",
+            "normalized_description": ""
         },
         {
             "link": "https://expresso.pt/internacional/2026-12-25-servia-realiza-eleicoes-presidenciais-com-candidato-da-lista-dos-estudantes-como-favorito-7018efae",
@@ -24,6 +39,11 @@
             "link": "https://www.noticiasaominuto.com/mundo/3104959/servia-realiza-eleicoes-presidenciais-com-candidato-da-ls-como-favorito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "servia realiza eleicoes presidenciais com candidato da ls como favorito",
             "normalized_description": ""
+        },
+        {
+            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/20261225-090850-bebe-nasce-em-ambulancia-dos-bombeiros-de-cacilhas-na-vespera-de-natal",
+            "normalized_title": "bebe nasce em ambulancia dos bombeiros de cacilhas na vespera de natal",
+            "normalized_description": "atraves de uma publicacao nas redes sociais a corporacao partilhou uma foto da bebe noa"
         },
         {
             "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/20261225-090623-noite-de-consoada-as-escuras-incendio-em-posto-de-energia-eletrica-provoca-apagao-em-algueirao-mem-martins",
@@ -529,16 +549,6 @@
             "link": "https://www.rtp.pt/noticias/noticiario-antena1/22h-na-ginjinha-do-barreiro-pr-marcelo-fala-do-oe_a1_1787679",
             "normalized_title": "22h na ginjinha do barreiro pr marcelo fala do oe",
             "normalized_description": ""
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/mundo/3104890/felipe-vi-pede-serenidade-em-espanha-e-alerta-para-confronto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "felipe vi pede serenidade em espanha e alerta para confronto",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
-            "normalized_title": "papa leao xiv deseja que a paz do natal se espalhe por todo o mundo",
-            "normalized_description": "o papa leao xiv manifestou hoje o desejo de que a paz do natal se espalhe por todo o mundo durante a homilia da missa da vespera de natal celebrada"
         }
     ],
     "Nacional": [
@@ -7443,16 +7453,6 @@
             "link": "https://www.noticiasaominuto.com/mundo/3102622/mais-de-120-migrantes-da-birmania-e-do-bangladesh-encontrados-numa-ilha-desabitada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "mais de 120 migrantes da birmania e do bangladesh encontrados em ilha",
             "normalized_description": ""
-        },
-        {
-            "link": "https://www.rtp.pt/noticias/mundo/varios-mortos-em-ataques-russos-contra-zaporizhzhia-e-bombardeamento-ucraniano-em-belgorod_n1786855",
-            "normalized_title": "varios mortos em ataques russos contra zaporizhzhia e bombardeamento ucraniano em belgorod",
-            "normalized_description": "a russia e a ucrania continuam a trocar ataques mortiferos nestes dias que antecedem a ultima tregua acordada pelos dois paises"
-        },
-        {
-            "link": "https://www.cmjornal.pt/mundo/detalhe/primeiro-ministro-israelita-pede-a-oposicao-que-seja-responsavel",
-            "normalized_title": "primeiro ministro israelita pede a oposicao que seja responsavel",
-            "normalized_description": "nao cederemos a violencia afirmou este domingo o primeiro ministro que se dirigiu a oposicao para pedir que ajam de maneira responsavel"
         }
     ],
     "Desporto": [
@@ -7460,6 +7460,11 @@
             "link": "https://www.autosport.pt/automais/ue-e-reino-unido-adiam-tarifas-sobre-eletricos/",
             "normalized_title": "ue e reino unido adiam tarifas sobre eletricos",
             "normalized_description": "a uniao europeia ue e o reino unido chegaram a acordo sobre a flexibilizacao ate ao final de 2028 das regras de origem aplicaveis ao comercio de"
+        },
+        {
+            "link": "https://www.noticiasaominuto.com/desporto/3104958/fiz-um-amigo-para-a-vida-o-emocionante-video-de-natal-do-santa-clara#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+            "normalized_title": "fiz um amigo para a vida o emocionante video de natal do santa clara",
+            "normalized_description": ""
         },
         {
             "link": "https://www.noticiasaominuto.com/desporto/3104951/la2028-futebol-e-andebol-masculinos-sao-melhores-hipoteses-coletivas-de-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
@@ -15255,14 +15260,19 @@
             "link": "https://www.autosport.pt/formula1/f1-o-que-a-ferrari-deve-melhorar-segundo-hamilton/",
             "normalized_title": "f1 o que a ferrari deve melhorar segundo hamilton",
             "normalized_description": "lewis hamilton identificou as principais areas em que considera que a ferrari tem de melhorar em 2027 a velocidade em reta e a consistencia na"
-        },
-        {
-            "link": "https://www.record.pt/modalidades/motores/formula-1/detalhe/arrancou-o-julgamento-de-adrian-sutil-antigo-piloto-acusado-de-burlas-milionarias-a-zverev-e-hulkenbeng",
-            "normalized_title": "arrancou o julgamento de adrian sutil antigo piloto acusado de burlas milionarias a zverev e hulkenbeng",
-            "normalized_description": "antiga figura da formula 1 regressa ao banco dos reus"
         }
     ],
     "Economia": [
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/edicao-especial-vem-ai-uma-nova-geracao-de-trabalhadores-industriais/",
+            "normalized_title": "vem ai uma nova geracao de trabalhadores industriais",
+            "normalized_description": "os robos humanoides estao a deixar os laboratorios para entrar nas fabricas equipados com inteligencia artificial sensores e capacidade de"
+        },
+        {
+            "link": "https://jornaleconomico.sapo.pt/noticias/perfume-brasileiro-e-o-mais-vendido-do-mundo/",
+            "normalized_title": "perfume brasileiro e o mais vendido do mundo",
+            "normalized_description": "a malbec uma linha de aguas de colonia masculinas inspiradas no vinho e envelhecidas em barricas de carvalho frances e produzida pelo grupo"
+        },
         {
             "link": "https://www.noticiasaominuto.com/economia/3104769/recebeu-dinheiro-no-natal-saiba-se-precisa-de-declarar-ao-fisco#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
             "normalized_title": "recebeu dinheiro no natal saiba se precisa de declarar ao fisco",
@@ -22196,11 +22206,6 @@
             "link": "https://pplware.sapo.pt/motores/precos-do-gasoleo-e-da-gasolina-ja-nao-descem-tanto-na-proxima-semana/",
             "normalized_title": "precos do gasoleo e da gasolina ja nao descem tanto na proxima semana",
             "normalized_description": "os precos dos combustiveis em portugal deverao voltar a baixar na proxima semana a partir de segunda feira dia 21 de dezembro tanto o gasoleo como"
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/20/enter/noticia/site-servico-proteccao-civil-acores-alvo-ataque-informatico-2198949",
-            "normalized_title": "site do servico de proteccao civil dos acores alvo de ataque informatico",
-            "normalized_description": "o ataque tera sido reivindicado por gothic panda enterprises os mesmos autores do ciberataque realizado no inicio do mes contra o site da"
         }
     ],
     "Lifestyle": [
@@ -25625,11 +25630,6 @@
             "link": "https://www.cmjornal.pt/sociedade/detalhe/miranda-do-corvo-quer-ser-um-concelho-mais-atrativo-para-familias",
             "normalized_title": "miranda do corvo quer ser um concelho mais atrativo para familias",
             "normalized_description": "objetivo e inverter a tendencia de perda populacional no concelho que atingiu 10 entre 2011 e 2021 mas que ja se comeca a notar no mercado"
-        },
-        {
-            "link": "https://www.maxima.pt/atual/detalhe/horoscopo-semanal-reencontros-marcantes-para-aquario-emocoes-a-flor-da-pele-para-caranguejo-e-novas-conquistas-para-capricornio",
-            "normalized_title": "horoscopo semanal reencontros marcantes para aquario emocoes a flor da pele para caranguejo e novas conquistas para capricornio",
-            "normalized_description": "de 21 a 27 de dezembro conte com reencontros inesperados emocoes intensas e oportunidades de recomecar descubra o que reservam os astros para o"
         }
     ],
     "Política": [
@@ -26685,6 +26685,11 @@
         }
     ],
     "Multimédia": [
+        {
+            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/20261225-090850-bebe-nasce-em-ambulancia-dos-bombeiros-de-cacilhas-na-vespera-de-natal",
+            "normalized_title": "bebe nasce em ambulancia dos bombeiros de cacilhas na vespera de natal",
+            "normalized_description": "atraves de uma publicacao nas redes sociais a corporacao partilhou uma foto da bebe noa"
+        },
         {
             "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/20261225-090623-noite-de-consoada-as-escuras-incendio-em-posto-de-energia-eletrica-provoca-apagao-em-algueirao-mem-martins",
             "normalized_title": "noite de consoada as escuras incendio em posto de energia eletrica provoca apagao em algueirao mem martins",
@@ -28549,11 +28554,6 @@
             "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/maya-revela-a-previsao-para-os-signos-de-carneiro-a-virgem-de-20-a-26-de-dezembro",
             "normalized_title": "maya revela a previsao para os signos de carneiro a virgem de 20 a 26 de dezembro",
             "normalized_description": "tarologa revela a previsao desta semana para os signos de quem nasce entre 21 de marco e 22 de setembro"
-        },
-        {
-            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/20261220-094022-madrugada-de-assaltos-a-bares-na-figueira-da-foz",
-            "normalized_title": "madrugada de assaltos a bares na figueira da foz",
-            "normalized_description": "assaltantes varreram quatro estabelecimentos prejua zos ascendem a milhares de euros"
         }
     ],
     "Opinião": [
