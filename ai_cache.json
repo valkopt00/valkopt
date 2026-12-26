@@ -34,13 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.publico.pt/2026/12/21/edicoes-publico/noticia/liberdade-tambem-desenha-2199032": {
-        "category": null,
-        "timestamp": "2026-12-21T15:15:56.490253+00:00",
-        "title": "A liberdade também se desenha",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/acampada-do-porto-exige-reuniao-a-camara-municipal-para-ajudar-sem-abrigo": {
         "category": null,
         "timestamp": "2026-12-21T15:31:17.937387+00:00",
@@ -470,7 +463,7 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-24-pedroa-me-noel-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=pedroa-me-noel-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:55.110331+00:00",
+        "timestamp": "2026-12-26T15:31:14.372127+00:00",
         "title": "Perdoa-me, Noel. Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -540,14 +533,14 @@
     },
     "https://expresso.pt/guerra-ucrania/2026-12-25-tregua-de-48-horas-entre-moscovo-e-kiev-chegou-ao-fim-630ce024": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.597075+00:00",
+        "timestamp": "2026-12-26T15:31:13.626282+00:00",
         "title": "Trégua de 48 horas entre Moscovo e Kiev chegou ao fim",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://visao.pt/simbalinos-a-sexta/2026-12-25-cartoon-um-simbalino-a-sexta-especial-de-natal-por-jose-antonio-fundo/?utm_source=rss&utm_medium=rss&utm_campaign=cartoon-um-simbalino-a-sexta-especial-de-natal-por-jose-antonio-fundo": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:55.061896+00:00",
+        "timestamp": "2026-12-26T15:31:14.314611+00:00",
         "title": "Cartoon: Um Simbalino à Sexta, especial de Natal, por José António Fundo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -561,28 +554,28 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-25-ps-ve-na-mensagem-de-natal-de-montenegro-um-discurso-de-autoajuda-fala-de-mentalidade-e-de-alma-mas-desconhece-o-essencial-283364f7": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.547083+00:00",
+        "timestamp": "2026-12-26T15:31:13.569817+00:00",
         "title": "PS vê na Mensagem de Natal de Montenegro \"um discurso de autoajuda”: “Fala de mentalidade e de alma,...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-25-pan-acusa-montenegro-de-namorar-discursos-da-extrema-direita-na-mensagem-de-natal-66daa54f": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.502933+00:00",
+        "timestamp": "2026-12-26T15:31:13.493387+00:00",
         "title": "PAN acusa Montenegro de \"namorar discursos da extrema-direita” na Mensagem de Natal",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-25-fim-da-tregua-de-natal-marcada-por-explosoes-e-alerta-de-misseis-em-kiev-c64d2e89": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.456239+00:00",
+        "timestamp": "2026-12-26T15:31:13.434630+00:00",
         "title": "Fim da trégua de Natal marcada por explosões e alerta de mísseis em Kiev",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/partidos-politicos/2026-12-26-palavras-redondas-que-mostram-fracasso-do-governo-ventura-junta-se-as-criticas-a-mensagem-de-montenegro-18231d7f": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.404722+00:00",
+        "timestamp": "2026-12-26T15:31:13.356370+00:00",
         "title": "\"Palavras redondas\" que mostram \"fracasso\" do Governo: Ventura junta-se às críticas à mensagem de Mo...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -610,14 +603,14 @@
     },
     "https://expresso.pt/poder-local/2026-12-26-contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca-07079ee0": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.360949+00:00",
+        "timestamp": "2026-12-26T15:31:13.298311+00:00",
         "title": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-26-ucrania-mais-de-3-mil-edificios-residenciais-sem-aquecimento-em-kiev-apos-ataques-9755b55e": {
         "category": null,
-        "timestamp": "2026-12-26T15:15:53.310289+00:00",
+        "timestamp": "2026-12-26T15:31:13.217614+00:00",
         "title": "Ucrânia: mais de 3 mil edifícios residenciais sem aquecimento em Kiev após ataques",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
