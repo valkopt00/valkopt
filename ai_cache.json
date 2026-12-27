@@ -456,7 +456,7 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-26-palavras-redondas-que-mostram-fracasso-do-governo-ventura-junta-se-as-criticas-a-mensagem-de-montenegro-18231d7f": {
         "category": null,
-        "timestamp": "2026-12-27T16:45:59.199831+00:00",
+        "timestamp": "2026-12-27T17:01:22.176768+00:00",
         "title": "\"Palavras redondas\" que mostram \"fracasso\" do Governo: Ventura junta-se às críticas à mensagem de Mo...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -484,14 +484,14 @@
     },
     "https://expresso.pt/poder-local/2026-12-26-contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca-07079ee0": {
         "category": null,
-        "timestamp": "2026-12-27T16:45:59.151269+00:00",
+        "timestamp": "2026-12-27T17:01:22.108156+00:00",
         "title": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-26-ucrania-mais-de-3-mil-edificios-residenciais-sem-aquecimento-em-kiev-apos-ataques-9755b55e": {
         "category": null,
-        "timestamp": "2026-12-27T16:45:59.105277+00:00",
+        "timestamp": "2026-12-27T17:01:22.030172+00:00",
         "title": "Ucrânia: mais de 3 mil edifícios residenciais sem aquecimento em Kiev após ataques",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -512,14 +512,14 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-26-avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-4ef95a8f": {
         "category": null,
-        "timestamp": "2026-12-27T16:45:59.057752+00:00",
+        "timestamp": "2026-12-27T17:01:21.967253+00:00",
         "title": "Aviões de reabastecimento norte-americanos chegam à Florida, a menos de 150 quilómetros de Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c": {
         "category": null,
-        "timestamp": "2026-12-27T16:45:59.013562+00:00",
+        "timestamp": "2026-12-27T17:01:21.914343+00:00",
         "title": "Polónia denuncia violação do seu espaço aéreo por drone russo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -549,6 +549,13 @@
         "category": null,
         "timestamp": "2026-12-27T16:31:18.051034+00:00",
         "title": "Quatro navios em chamas após chocarem com minas no estreito de Ormuz",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/america-central-caraibas/cuba/2026-12-27-comunidade-das-caraibas-oferece-mediacao-para-aliviar-pressao-dos-estados-unidos-em-cuba-1dbb248b": {
+        "category": null,
+        "timestamp": "2026-12-27T17:01:21.859817+00:00",
+        "title": "Caricom oferece mediação para aliviar pressão dos Estados Unidos sobre Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
