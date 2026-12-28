@@ -442,7 +442,7 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-26-avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-4ef95a8f": {
         "category": null,
-        "timestamp": "2026-12-28T09:46:01.614788+00:00",
+        "timestamp": "2026-12-28T10:01:22.798320+00:00",
         "title": "Aviões de reabastecimento norte-americanos chegam à Florida, a menos de 150 quilómetros de Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -484,7 +484,7 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-27-comunidade-das-caraibas-oferece-mediacao-para-aliviar-pressao-dos-estados-unidos-em-cuba-1dbb248b": {
         "category": null,
-        "timestamp": "2026-12-28T09:46:01.303649+00:00",
+        "timestamp": "2026-12-28T10:01:22.763235+00:00",
         "title": "Caricom oferece mediação para aliviar pressão dos Estados Unidos sobre Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -498,14 +498,14 @@
     },
     "https://expresso.pt/russia/2026-12-27-corridas-de-guarda-costas-de-putin-no-strava-revelam-deslocacoes-privadas-do-presidente-russo-e8a50f29": {
         "category": null,
-        "timestamp": "2026-12-28T09:46:01.219958+00:00",
+        "timestamp": "2026-12-28T10:01:22.735653+00:00",
         "title": "StravaLeaks: corridas de guarda-costas de Putin revelam deslocações privadas do Presidente russo",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/ilarina-nao-pode-ser-maricarmen_1788003": {
         "category": null,
-        "timestamp": "2026-12-28T09:46:00.795518+00:00",
+        "timestamp": "2026-12-28T10:01:21.422622+00:00",
         "title": "Ilarina não pode ser Maricarmen!",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -514,6 +514,13 @@
         "category": null,
         "timestamp": "2026-12-28T09:16:02.711265+00:00",
         "title": "Ataque a Cuba: acção pontual ou início de mudança de regime?",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://www.rtp.pt/noticias/lusa/lider-do-ps-manifesta-muita-preocupacao-e-pede-que-se-evite-escalada_n1788035": {
+        "category": null,
+        "timestamp": "2026-12-28T10:01:21.397476+00:00",
+        "title": "Líder do PS manifesta \"muita preocupação\" e pede que se evite escalada",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
