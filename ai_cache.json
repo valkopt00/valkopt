@@ -111,27 +111,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://expresso.pt/figuras-e-acontecimentos/2026-12-23-dario-amodei-o-mundo-podia-chamar-se-claude.-o-ceo-e-fundador-da-anthropic-e-a-figura-internacional-do-ano-5f99fd17": {
-        "category": null,
-        "timestamp": "2026-12-24T07:01:23.718864+00:00",
-        "title": "Dario Amodei: o mundo podia chamar-se Claude. O CEO e fundador da Anthropic é a figura internacional...",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/primeiro/gente/2026-12-23-fake-news-e-descolagens-no-natal-f42c19fc": {
-        "category": null,
-        "timestamp": "2026-12-24T07:01:23.934551+00:00",
-        "title": "Fake News e descolagens no Natal",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
-    "https://expresso.pt/semanario/primeiro": {
-        "category": null,
-        "timestamp": "2026-12-24T07:01:23.981036+00:00",
-        "title": "A primeira página do Expresso",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/trump-afasta-novo-ataque-ao-irao": {
         "category": null,
         "timestamp": "2026-12-24T08:01:21.725466+00:00",
@@ -400,7 +379,7 @@
     },
     "https://expresso.pt/curtas/2026-12-28-video-liberdade-cubanos-em-miami-saem-a-rua-e-celebram-ataques-dos-eua-a-cuba-0d6412c9": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:22.036587+00:00",
+        "timestamp": "2026-12-29T07:15:58.478251+00:00",
         "title": "\"Liberdade!\": cubanos em Miami saem à rua e celebram ataques dos EUA a Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -414,28 +393,28 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-28-cuba-esquerda-preocupada-pede-posicionamento-claro-do-governo-e-convoca-protestos-chega-espera-fim-da-ditadura-e-tirania-f5c15a53": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:21.989742+00:00",
+        "timestamp": "2026-12-29T07:15:58.389600+00:00",
         "title": "Cuba: Esquerda “preocupada” pede posicionamento “claro” do Governo e convoca protestos, Chega espera...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/fundos-europeus/2026-12-28-quatro-meses-depois-do-fim-do-prr-menos-de-um-terco-dos-investimentos-esta-operacional-4118daa2": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:21.958338+00:00",
+        "timestamp": "2026-12-29T07:15:58.337420+00:00",
         "title": "Quatro meses depois do fim do PRR, menos de um terço dos investimentos está operacional",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/big-tech/2026-12-28-protecao-de-dados-alerta-para-riscos-dos-oculos-inteligentes-da-meta-7e216dba": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:21.927162+00:00",
+        "timestamp": "2026-12-29T07:15:58.282699+00:00",
         "title": "Proteção de Dados alerta para riscos dos óculos inteligentes da Meta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-28-putin-admite-que-missil-abatido-na-finlandia-tinha-origem-russa-477a957f": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:21.861793+00:00",
+        "timestamp": "2026-12-29T07:15:58.220836+00:00",
         "title": "Putin admite que míssil abatido na Finlândia tinha origem russa",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -449,7 +428,7 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-28-trump-podera-precisar-dos-castro-para-derrubar-o-regime-dos-castro.-quem-manda-verdadeiramente-em-cuba--321d36a2": {
         "category": null,
-        "timestamp": "2026-12-29T07:01:21.836111+00:00",
+        "timestamp": "2026-12-29T07:15:58.173499+00:00",
         "title": "Trump poderá precisar dos Castro para derrubar o regime dos Castro. Quem manda verdadeiramente em Cu...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
