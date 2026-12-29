@@ -337,7 +337,7 @@
     },
     "https://expresso.pt/curtas/2026-12-28-video-liberdade-cubanos-em-miami-saem-a-rua-e-celebram-ataques-dos-eua-a-cuba-0d6412c9": {
         "category": null,
-        "timestamp": "2026-12-29T09:46:00.233522+00:00",
+        "timestamp": "2026-12-29T10:01:29.905935+00:00",
         "title": "\"Liberdade!\": cubanos em Miami saem à rua e celebram ataques dos EUA a Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -351,28 +351,28 @@
     },
     "https://expresso.pt/partidos-politicos/2026-12-28-cuba-esquerda-preocupada-pede-posicionamento-claro-do-governo-e-convoca-protestos-chega-espera-fim-da-ditadura-e-tirania-f5c15a53": {
         "category": null,
-        "timestamp": "2026-12-29T09:46:00.172085+00:00",
+        "timestamp": "2026-12-29T10:01:29.871569+00:00",
         "title": "Cuba: Esquerda “preocupada” pede posicionamento “claro” do Governo e convoca protestos, Chega espera...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/fundos-europeus/2026-12-28-quatro-meses-depois-do-fim-do-prr-menos-de-um-terco-dos-investimentos-esta-operacional-4118daa2": {
         "category": null,
-        "timestamp": "2026-12-29T09:46:00.116096+00:00",
+        "timestamp": "2026-12-29T10:01:29.842821+00:00",
         "title": "Quatro meses depois do fim do PRR, menos de um terço dos investimentos está operacional",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/big-tech/2026-12-28-protecao-de-dados-alerta-para-riscos-dos-oculos-inteligentes-da-meta-7e216dba": {
         "category": null,
-        "timestamp": "2026-12-29T09:46:00.061679+00:00",
+        "timestamp": "2026-12-29T10:01:29.814340+00:00",
         "title": "Proteção de Dados alerta para riscos dos óculos inteligentes da Meta",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-28-putin-admite-que-missil-abatido-na-finlandia-tinha-origem-russa-477a957f": {
         "category": null,
-        "timestamp": "2026-12-29T09:45:59.987278+00:00",
+        "timestamp": "2026-12-29T10:01:29.784888+00:00",
         "title": "Putin admite que míssil abatido na Finlândia tinha origem russa",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -386,7 +386,7 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-28-trump-podera-precisar-dos-castro-para-derrubar-o-regime-dos-castro.-quem-manda-verdadeiramente-em-cuba--321d36a2": {
         "category": null,
-        "timestamp": "2026-12-29T09:45:59.924121+00:00",
+        "timestamp": "2026-12-29T10:01:29.756004+00:00",
         "title": "Trump poderá precisar dos Castro para derrubar o regime dos Castro. Quem manda verdadeiramente em Cu...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -400,14 +400,14 @@
     },
     "https://expresso.pt/empresas-negocios/2026-12-29-fabricante-portuguesa-de-papel-compra-duas-fabricas-em-espanha-e-mais-do-que-duplica-faturacao-6f5bb8a5": {
         "category": null,
-        "timestamp": "2026-12-29T09:45:59.390107+00:00",
+        "timestamp": "2026-12-29T10:01:29.368481+00:00",
         "title": "Fabricante portuguesa de papel compra duas fábricas em Espanha e mais do que duplica faturação",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2026-12-29-moscovo-e-kiev-anunciam-acordo-para-troca-de-mais-1400-prisioneiros-de-guerra-9293d50a": {
         "category": null,
-        "timestamp": "2026-12-29T09:45:58.584574+00:00",
+        "timestamp": "2026-12-29T10:01:28.714707+00:00",
         "title": "Moscovo e Kiev anunciam acordo para troca de mais 1400 prisioneiros de guerra",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -421,8 +421,15 @@
     },
     "https://expresso.pt/tempestades/2026-12-29-tempestade-kristin-entre-os-fenomenos-climaticos-mais-dispendiosos-de-2026-07d09506": {
         "category": null,
-        "timestamp": "2026-12-29T09:45:58.529411+00:00",
+        "timestamp": "2026-12-29T10:01:28.685415+00:00",
         "title": "Tempestade Kristin entre os fenómenos climáticos mais dispendiosos de 2026",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/construcao/2026-12-29-valor-dos-contratos-de-obras-publicas-em-portugal-tem-maior-queda-em-mais-de-dez-anos-1b73b423": {
+        "category": null,
+        "timestamp": "2026-12-29T10:01:29.204736+00:00",
+        "title": "Valor dos contratos de obras públicas em Portugal tem maior queda em mais de dez anos",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
