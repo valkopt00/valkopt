@@ -1,6 +1,11 @@
 {
     "Últimas": [
         {
+            "link": "https://www.zerozero.pt/noticias/acho-que-sobretudo-falta-maturidade-nao-soubemos-estar/1297523",
+            "normalized_title": "acho que sobretudo falta maturidade nao soubemos estar",
+            "normalized_description": "em conferencia de imprensa paulo fonseca treinador do sporting analisou o derbi eterno"
+        },
+        {
             "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/marco-silva-mesmo-que-fossemos-o-clube-mais-rico-do-mundo-nao-era-aconselhavel-uma-revolucao-em-janeiro",
             "normalized_title": "marco silva mesmo que fossemos o clube mais rico do mundo nao era aconselhavel uma revolucao em janeiro",
             "normalized_description": "treinador do benfica comentou a possibilidade de aproveitar o mercado de janeiro para mudar a equipa"
@@ -76,9 +81,19 @@
             "normalized_description": "record sabe que treinador dos leoes considera que afinal houve infracao do defesa do benfica"
         },
         {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/facam-amor-nao-horas-extraordinarias-2199216",
+            "normalized_title": "facam amor nao horas extraordinarias",
+            "normalized_description": "se queremos promover a natalidade temos de valorizar a familia a par do trabalho e isso comeca por devolver as familias um dia por semana opiniao"
+        },
+        {
             "link": "https://www.record.pt/multimedia/videos/sporting/detalhe/paulo-fonseca-palhinha-eu-nao-estava-no-sporting",
             "normalized_title": "paulo fonseca palhinha eu nao estava no sporting",
             "normalized_description": "treinador do sporting recusou se comentar sobre a possivel ida do medio para os leoes"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/2026-ano-infraestruturas-avisaram-2199414",
+            "normalized_title": "2026 o ano em que as infraestruturas nos avisaram",
+            "normalized_description": "o maior desafio infraestrutural do seculo xxi podera ser a adaptacao do que herdamos das geracoes anteriores opiniao de eloi figueiredo"
         },
         {
             "link": "https://www.record.pt/opiniao/cronistas/vitor-pinto/detalhe/a-confianca-que-da-asas",
@@ -96,6 +111,16 @@
             "normalized_description": "organismo classifica a atuacao como desproporcionada"
         },
         {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/esperanca-europa-capacidade-trabalhar-2199716",
+            "normalized_title": "esperanca na europa e a capacidade de trabalhar por ela",
+            "normalized_description": "vaclav havel num bar de paredes premonitoriamente forradas a veludo disse que a esperanca nao e a previsao de um bom resultado e a capacidade de"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/reforma-educativa-fernando-alexandre-duvidas-legitimas-1-parte-2199171",
+            "normalized_title": "a reforma educativa de fernando alexandre duvidas legitimas 1 ª parte",
+            "normalized_description": "esta reforma de fernando alexandre e como todas as anteriores bem intencionada mas de boas intencoes esta o inferno da educacao cheio opiniao"
+        },
+        {
             "link": "https://www.cmjornal.pt/mundo/detalhe/espanha-ja-apresentou-formalmente-candidatura-para-acolher-gigafabrica-de-ia",
             "normalized_title": "espanha ja apresentou formalmente candidatura para acolher gigafabrica de ia",
             "normalized_description": "abertura das propostas esta prevista para 7 de janeiro enquanto o prazo para solicitar esclarecimentos terminou em 9 de dezembro"
@@ -104,6 +129,11 @@
             "link": "https://www.record.pt/multimedia/videos/sporting/detalhe/paulo-fonseca-e-o-lance-entre-lenglet-e-suarez-no-momento-pareceu-penalti-mas-aceito-a-decisao-do-arbitro",
             "normalized_title": "paulo fonseca e o lance entre lenglet e suarez no momento pareceu penalti mas aceito a decisao do arbitro",
             "normalized_description": "treinador do sporting comentou o lance aos 11 minutos na conferencia de imprensa apos o derbi"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/reformar-educacao-informar-nao-participar-2199157",
+            "normalized_title": "reformar a educacao informar nao e participar",
+            "normalized_description": "uma reforma educativa nao se legitima apenas pelos objetivos que anuncia legitima se pelo conhecimento que a fundamenta pelo debate que a antecedeu"
         },
         {
             "link": "https://www.record.pt/multimedia/videos/detalhe/analise-ao-benfica-sporting-vitoria-de-uma-equipa-que-esta-mais-estruturada-e-e-mais-forte",
@@ -129,6 +159,16 @@
             "link": "https://www.record.pt/multimedia/videos/detalhe/vitoria-de-uma-equipa-que-esta-mais-bem-estruturada-que-e-mais-forte",
             "normalized_title": "vitoria de uma equipa que esta mais bem estruturada que e mais forte",
             "normalized_description": "filipe alexandre dias editor executivo de record analisa jogo da luz"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/cronica/valentao-duzias-2199715",
+            "normalized_title": "o valentao das duzias",
+            "normalized_description": ""
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/cuba-capital-comunismo-seculo-xxi-2199731",
+            "normalized_title": "cuba a capital do comunismo do seculo xxi",
+            "normalized_description": "esta acao de trump leva mais longe a ambicao de saque mas e em moscovo e em pequim que se esfregam as maos de contentamento com o que passa a ser"
         },
         {
             "link": "https://www.noticiasaominuto.com/tech/3106531/espanha-ja-apresentou-formalmente-candidatura-para-acolher-gigafabrica-de-ia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
@@ -4094,76 +4134,6 @@
             "link": "https://caras.pt/famosos/2026-12-29-de-olhos-postos-em-milao-miguel-vieira-assinala-o-fim-de-uma-etapa-exigente/",
             "normalized_title": "de olhos postos em milao miguel vieira assinala o fim de uma etapa exigente",
             "normalized_description": "numa partilha sem rodeios o estilista agradeceu a quem nao lhe largou a mao nos ultimos meses e revelou que o tratamento ainda esta longe de"
-        },
-        {
-            "link": "https://expresso.pt/financas-publicas/2026-12-29-economistas-antecipam-novo-brilharete-orcamental-em-2026-financas-deverao-voltar-a-ter-mais-margem-do-que-o-esperado-5fb9764c",
-            "normalized_title": "economistas antecipam novo brilharete orcamental em 2026 financas deverao voltar a ter mais margem do que o esperado",
-            "normalized_description": "excedente final de 2026 devera ser melhor do que os 0 do pib previstos no orcamento do estado revisao do pib vai baralhar numeros mas economistas"
-        },
-        {
-            "link": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-custo-das-familias-com-a-casa-vai-voltar-a-ficar-mais-pesado",
-            "normalized_title": "o que muda em 2027 custo das familias com a casa vai voltar a ficar mais pesado",
-            "normalized_description": "o credito a habitacao para quem tem taxa variavel custa mais hoje do que ha um ano por outro lado as poupancas estao a beneficiar da estrategia do"
-        },
-        {
-            "link": "https://www.jornaldenegocios.pt/economia/detalhe/um-guia-da-coruja-para-a-coexistencia-entre-os-eua-e-a-china",
-            "normalized_title": "um guia da coruja para a coexistaªncia entre os eua e a china",
-            "normalized_description": "atendendo a que nem os eua nem a china conseguem derrotar o outro o unico desfecho realista e a coexistencia"
-        },
-        {
-            "link": "https://pplware.sapo.pt/motores/iuc-vai-mudar-em-2027-este-simulador-diz-lhe-quanto-e-quando-tem-de-pagar/",
-            "normalized_title": "iuc vai mudar em 2027 este simulador diz lhe quanto e quando tem de pagar",
-            "normalized_description": "o novo calendario do imposto unico de circulacao iuc entra em vigor a 1 de janeiro de 2027 e para que nao perca o fio a meada ha uma aplicacao"
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/29/fugas/noticia/novo-brasil-tap-aviao-pintura-retro-anos-70-2199702",
-            "normalized_title": "o novo brasil da tap e um aviao com pintura retro dos anos 70",
-            "normalized_description": "a tap tem mais um aparelho que evoca a sua historia o aviao foi pintado com uma das imagens mais emblematicas da companhia estreada em 1979"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/mundo/3106251/sao-tome-pede-maxima-contencao-para-evitar-escalada-das-tensoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "sao tome pede maxima contencao para evitar escalada das tensoes",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://jornaleconomico.sapo.pt/noticias/combustiveis-poupanca-no-abastecimento-pode-chegar-a-18-euros-na-passagem-do-ano/",
-            "normalized_title": "combustiveis poupanca no abastecimento pode chegar a 18 euros na passagem do ano",
-            "normalized_description": "a diferenca pode chegar aos 37 centimos por litro dependendo do sitio onde vai abastecer em lisboa e no porto"
-        },
-        {
-            "link": "https://www.cmjornal.pt/sociedade/detalhe/campanha-de-troco-a-quem-precisa-angariou-mais-de-20-700-euros-para-familias-vulneraveis",
-            "normalized_title": "campanha de troco a quem precisa angariou mais de 20 700 euros para familias vulneraveis",
-            "normalized_description": "rede solidaria do medicamento da associacao abem recorda que em portugal uma em cada 10 pessoas nao consegue comprar os medicamentos de que"
-        },
-        {
-            "link": "https://www.cmjornal.pt/mundo/detalhe/ataque-dos-eua-a-cuba-a-cronologia-de-28-de-dezembro",
-            "normalized_title": "ataque dos eua a cuba a cronologia de 28 de dezembro",
-            "normalized_description": "reuniao de emergencia em nova iorque convocada pelo conselho de seguranca da onu visa discutir ataque"
-        },
-        {
-            "link": "https://www.record.pt/jogo-da-vida/detalhe/jogo-entre-joao-felix-e-apresentadora-deixou-meio-mundo-curioso-parece-a-ex-dele",
-            "normalized_title": "jogo entre joao felix e apresentadora deixou meio mundo curioso parece a ex dele",
-            "normalized_description": "fas do jogador apontam cumplicidade dos dois"
-        },
-        {
-            "link": "https://www.zerozero.pt/noticias/lautaro-exige-maior-responsabilidade-no-inter-temos-de-melhorar-muitissimo/1296865",
-            "normalized_title": "lautaro exige maior responsabilidade no inter temos de melhorar muitissimo",
-            "normalized_description": "o inter tem registado desempenhos irregulares marcados por golos sofridos e remontadas inesperadas culminando com a derrota na final da supertaca"
-        },
-        {
-            "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/ministerio-publico-quer-copia-das-gravacoes-da-camara-apreendida-a-reporter-de-imagem-da-cmtv",
-            "normalized_title": "ministerio publico quer copia das gravacoes da camara apreendida a reporter de imagem da cmtv",
-            "normalized_description": "no auto de detencao foi escrito pelo inspetor da policia judiciaria que deteve o reporter de imagem que havia fitas de balizamento da psp a"
-        },
-        {
-            "link": "https://www.noticiasaominuto.com/economia/3106244/operacoes-de-pagamentos-em-cabo-verde-crescem-19-5-no-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-            "normalized_title": "operacoes de pagamentos em cabo verde crescem 19 5 no natal",
-            "normalized_description": ""
-        },
-        {
-            "link": "https://www.publico.pt/2026/12/29/sociedade/noticia/colegios-privados-contratar-professores-habilitacao-so-ultimo-caso-defende-cne-2199635",
-            "normalized_title": "colegios privados contratar professores sem habilitacao so em ultimo caso defende o cne",
-            "normalized_description": "cne refere em parecer que solucoes adoptadas para suprir a escassez de docentes no ensino publico nao devem ser transpostas para o regime de"
         }
     ],
     "Nacional": [
@@ -10271,6 +10241,11 @@
         }
     ],
     "Desporto": [
+        {
+            "link": "https://www.zerozero.pt/noticias/acho-que-sobretudo-falta-maturidade-nao-soubemos-estar/1297523",
+            "normalized_title": "acho que sobretudo falta maturidade nao soubemos estar",
+            "normalized_description": "em conferencia de imprensa paulo fonseca treinador do sporting analisou o derbi eterno"
+        },
         {
             "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/marco-silva-mesmo-que-fossemos-o-clube-mais-rico-do-mundo-nao-era-aconselhavel-uma-revolucao-em-janeiro",
             "normalized_title": "marco silva mesmo que fossemos o clube mais rico do mundo nao era aconselhavel uma revolucao em janeiro",
@@ -27226,6 +27201,41 @@
             "link": "https://www.cmjornal.pt/opiniao/colunistas/blog/detalhe/20261229-185603-blog",
             "normalized_title": "blog",
             "normalized_description": "os eua usavam a moral dos hipocritas trump usa a imprevisibilidade dos doidos"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/facam-amor-nao-horas-extraordinarias-2199216",
+            "normalized_title": "facam amor nao horas extraordinarias",
+            "normalized_description": "se queremos promover a natalidade temos de valorizar a familia a par do trabalho e isso comeca por devolver as familias um dia por semana opiniao"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/2026-ano-infraestruturas-avisaram-2199414",
+            "normalized_title": "2026 o ano em que as infraestruturas nos avisaram",
+            "normalized_description": "o maior desafio infraestrutural do seculo xxi podera ser a adaptacao do que herdamos das geracoes anteriores opiniao de eloi figueiredo"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/esperanca-europa-capacidade-trabalhar-2199716",
+            "normalized_title": "esperanca na europa e a capacidade de trabalhar por ela",
+            "normalized_description": "vaclav havel num bar de paredes premonitoriamente forradas a veludo disse que a esperanca nao e a previsao de um bom resultado e a capacidade de"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/reforma-educativa-fernando-alexandre-duvidas-legitimas-1-parte-2199171",
+            "normalized_title": "a reforma educativa de fernando alexandre duvidas legitimas 1 ª parte",
+            "normalized_description": "esta reforma de fernando alexandre e como todas as anteriores bem intencionada mas de boas intencoes esta o inferno da educacao cheio opiniao"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/reformar-educacao-informar-nao-participar-2199157",
+            "normalized_title": "reformar a educacao informar nao e participar",
+            "normalized_description": "uma reforma educativa nao se legitima apenas pelos objetivos que anuncia legitima se pelo conhecimento que a fundamenta pelo debate que a antecedeu"
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/cronica/valentao-duzias-2199715",
+            "normalized_title": "o valentao das duzias",
+            "normalized_description": ""
+        },
+        {
+            "link": "https://www.publico.pt/2026/12/30/opiniao/opiniao/cuba-capital-comunismo-seculo-xxi-2199731",
+            "normalized_title": "cuba a capital do comunismo do seculo xxi",
+            "normalized_description": "esta acao de trump leva mais longe a ambicao de saque mas e em moscovo e em pequim que se esfregam as maos de contentamento com o que passa a ser"
         },
         {
             "link": "https://www.publico.pt/2026/12/29/opiniao/editorial/geringonca-espanhola-2199751",
