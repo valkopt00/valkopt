@@ -76,13 +76,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/cm-ao-minuto/detalhe/quase-tres-mulheres-assassinadas-por-mes-em-portugal-em-2026": {
-        "category": null,
-        "timestamp": "2026-12-26T11:31:13.059664+00:00",
-        "title": "Quase três mulheres assassinadas por mês em Portugal em 2026",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/poder-local/2026-12-26-contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca-07079ee0": {
         "category": null,
         "timestamp": "2026-12-27T23:46:09.804103+00:00",
@@ -498,77 +491,77 @@
     },
     "https://expresso.pt/semanario/primeiro/cartas/2026-12-30-ruido-sem-ideias-35324fd3": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:05.985668+00:00",
+        "timestamp": "2026-12-31T11:31:15.684036+00:00",
         "title": "Ruído sem ideias",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:06.033411+00:00",
+        "timestamp": "2026-12-31T11:31:15.741278+00:00",
         "title": "A primeira página do Expresso",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/economia": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:06.082326+00:00",
+        "timestamp": "2026-12-31T11:31:15.799266+00:00",
         "title": "A 1ª página do Expresso Economia",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e/-e/2026-12-30-a-velha-aldeia-da-nova-ciencia-como-vairao-se-tornou-uma-terra-de-sonhos--e-uma-referencia-internacional--5edc0bd2": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:06.132224+00:00",
+        "timestamp": "2026-12-31T11:31:15.856469+00:00",
         "title": "A velha aldeia da nova ciência: como Vairão se tornou uma terra de sonhos (e uma referência internac...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/2026-12-30-e-se-a-senhora-ganhar--a-pergunta-europeia-de-2027-52bc97fa": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:06.180238+00:00",
+        "timestamp": "2026-12-31T11:31:15.912131+00:00",
         "title": "E se a senhora ganhar? A pergunta europeia de 2027",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-justica-aperta-cerco-a-grupos-neonazis-no-inicio-de-2027-34627cc4": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:07.152345+00:00",
+        "timestamp": "2026-12-31T11:31:16.605961+00:00",
         "title": "Justiça aperta cerco a grupos neonazis no início de 2027",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-acidentes.-mai-esta-a-ultimar-o-novo-codigo-da-estrada-2878550f": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:07.331591+00:00",
+        "timestamp": "2026-12-31T11:31:16.661662+00:00",
         "title": "Acidentes. MAI está a ultimar o novo Código da Estrada",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-cgd-duplica-recursos-para-ciberseguranca-9a4920d4": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:07.511454+00:00",
+        "timestamp": "2026-12-31T11:31:16.716541+00:00",
         "title": "CGD duplica recursos para cibersegurança",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-as-paginas-do-futuro-fafed120": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:07.564991+00:00",
+        "timestamp": "2026-12-31T11:31:16.774753+00:00",
         "title": "As páginas do futuro",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:05.152874+00:00",
+        "timestamp": "2026-12-31T11:31:15.096935+00:00",
         "title": "Portugal 2027, recomeçar aos 900 anos: na revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-leao-xiv-quer-dialogo-para-a-paz-em-cuba-2ce4e539": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:05.212588+00:00",
+        "timestamp": "2026-12-31T11:31:15.151653+00:00",
         "title": "Leão XIV quer diálogo para a paz em Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -624,21 +617,21 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-31-feliz-2027-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-2027-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:06.905736+00:00",
+        "timestamp": "2026-12-31T11:31:15.994750+00:00",
         "title": "Feliz 2027! Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-31-cia-concluiu-que-drones-cubanos-nao-podiam-atingir-os-eua-havana-garante-que-nao-ha-negociacoes-com-washington-3e112712": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:05.094719+00:00",
+        "timestamp": "2026-12-31T11:31:15.033046+00:00",
         "title": "CIA concluiu que drones cubanos não podiam atingir os EUA, Havana garante que não há negociações com...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://www.cmjornal.pt/cm-ao-minuto/detalhe/homem-detido-em-peniche-por-ameacas-de-morte-e-por-uso-de-armas-brancas": {
         "category": null,
-        "timestamp": "2026-12-31T11:16:05.930063+00:00",
+        "timestamp": "2026-12-31T11:31:16.420109+00:00",
         "title": "Homem detido em Peniche por ameaças de morte e por uso de armas brancas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
