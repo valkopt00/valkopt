@@ -62,13 +62,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/dois-mortos-e-24-feridos-na-arabia-saudita-apos-intercecao-de-missil-houthi": {
-        "category": null,
-        "timestamp": "2026-12-26T19:01:27.434269+00:00",
-        "title": "Dois mortos e 24 feridos na Arábia Saudita após interceção de míssil houthi",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://www.cmjornal.pt/mais-cm/especiais/manifestacoes-pela-habitacao/detalhe/acampada-do-porto-lembra-que-previsoes-de-investimento-nao-equivalem-a-habitacoes-entregues": {
         "category": null,
         "timestamp": "2026-12-26T22:31:11.430277+00:00",
@@ -463,14 +456,14 @@
     },
     "https://expresso.pt/semanario/primeiro/cartas/2026-12-30-ruido-sem-ideias-35324fd3": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.996121+00:00",
+        "timestamp": "2026-12-31T19:01:43.609487+00:00",
         "title": "Ruído sem ideias",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:59.048635+00:00",
+        "timestamp": "2026-12-31T19:01:43.641809+00:00",
         "title": "A primeira página do Expresso",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -526,14 +519,14 @@
     },
     "https://expresso.pt/semanario/revista-e": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.573739+00:00",
+        "timestamp": "2026-12-31T19:01:43.155244+00:00",
         "title": "Portugal 2027, recomeçar aos 900 anos: na revista E",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-leao-xiv-quer-dialogo-para-a-paz-em-cuba-2ce4e539": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.629323+00:00",
+        "timestamp": "2026-12-31T19:01:43.193557+00:00",
         "title": "Leão XIV quer diálogo para a paz em Cuba",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -596,7 +589,7 @@
     },
     "https://expresso.pt/america-central-caraibas/cuba/2026-12-31-cia-concluiu-que-drones-cubanos-nao-podiam-atingir-os-eua-havana-garante-que-nao-ha-negociacoes-com-washington-3e112712": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.517698+00:00",
+        "timestamp": "2026-12-31T19:01:43.119297+00:00",
         "title": "CIA concluiu que drones cubanos não podiam atingir os EUA, Havana garante que não há negociações com...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -617,14 +610,14 @@
     },
     "https://expresso.pt/curtas/2026-12-31-video-fenomeno-natural-raro-pinta-ceus-da-noruega-com-nuvens-coloridas-veja-as-imagens-7a2ff553": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.464974+00:00",
+        "timestamp": "2026-12-31T19:01:43.084123+00:00",
         "title": "Fenómeno natural raro pinta céus da Noruega com nuvens coloridas: veja as imagens",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-12-31-novo-ano-chega-com-precos-mais-altos-para-as-familias-saiba-com-que-subidas-deve-contar-00e21a36": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.409456+00:00",
+        "timestamp": "2026-12-31T19:01:43.051866+00:00",
         "title": "Novo ano chega com preços mais altos para as famílias: saiba com que subidas deve contar",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -638,7 +631,7 @@
     },
     "https://expresso.pt/fundos-europeus/2026-12-31-ministerio-da-economia-diz-que-foram-superadas-metas-do-portugal-2030-este-ano-fa3993aa": {
         "category": null,
-        "timestamp": "2026-12-31T18:45:58.354413+00:00",
+        "timestamp": "2026-12-31T19:01:43.015357+00:00",
         "title": "Ministério da Economia diz que foram superadas metas do Portugal 2030 este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
