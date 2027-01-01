@@ -34,13 +34,6 @@
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
-    "https://www.cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/teerao-preve-aumento-do-orcamento-alocado-a-capacidade-militar-apesar-da-crise": {
-        "category": null,
-        "timestamp": "2026-12-27T21:01:28.169671+00:00",
-        "title": "Teerão prevê aumento do orçamento alocado à capacidade militar apesar da crise",
-        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-        "confidence": "error"
-    },
     "https://expresso.pt/russia/2026-12-27-corridas-de-guarda-costas-de-putin-no-strava-revelam-deslocacoes-privadas-do-presidente-russo-e8a50f29": {
         "category": null,
         "timestamp": "2026-12-28T18:16:03.123259+00:00",
@@ -498,7 +491,7 @@
     },
     "https://visao.pt/sei-la-entende/2026-12-31-feliz-2027-cronica-de-fabio-porchat/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-2027-cronica-de-fabio-porchat": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:22.180813+00:00",
+        "timestamp": "2027-01-01T21:15:57.057866+00:00",
         "title": "Feliz 2027! Crónica de Fábio Porchat",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -533,7 +526,7 @@
     },
     "https://expresso.pt/financas-pessoais-poupanca/2026-12-31-novo-ano-chega-com-precos-mais-altos-para-as-familias-saiba-com-que-subidas-deve-contar-00e21a36": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.340444+00:00",
+        "timestamp": "2027-01-01T21:15:56.335757+00:00",
         "title": "Novo ano chega com preços mais altos para as famílias: saiba com que subidas deve contar",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
@@ -547,71 +540,78 @@
     },
     "https://expresso.pt/fundos-europeus/2026-12-31-ministerio-da-economia-diz-que-foram-superadas-metas-do-portugal-2030-este-ano-fa3993aa": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.297074+00:00",
+        "timestamp": "2027-01-01T21:15:56.274217+00:00",
         "title": "Ministério da Economia diz que foram superadas metas do Portugal 2030 este ano",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/america-central-caraibas/cuba/2027-01-01-cuba-trump-nao-exclui-novos-ataques-raul-castro-afirma-que-o-pais-pode-ultrapassar-todos-os-obstaculos-a046b20f": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.041394+00:00",
+        "timestamp": "2027-01-01T21:15:56.064746+00:00",
         "title": "Cuba: Trump não exclui novos ataques, Raúl Castro afirma que o país pode \"ultrapassar todos os obstá...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2027-01-01-video-madeira-recebeu-2027-com-tradicional-espetaculo-de-fogo-de-artificio--veja-as-imagens--e3b0b1e8": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.167883+00:00",
+        "timestamp": "2027-01-01T21:15:56.169987+00:00",
         "title": "Madeira recebeu 2027 com tradicional espetáculo de fogo de artifício (veja as imagens)",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2027-01-01-video-porto-recebe-2027-com-fogo-de-artificio-luzes-e-projecoes-nos-aliados--veja-as-imagens--cd46d41a": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.106877+00:00",
+        "timestamp": "2027-01-01T21:15:56.107576+00:00",
         "title": "Porto recebe 2027 com fogo de artifício, luzes e projeções nos Aliados (veja as imagens)",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2027-01-01-video-lisboa-diz-ola-a-2027-com-espetaculo-de-fogo-de-artificio-e-drones--veja-as-imagens--76183873": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:21.235228+00:00",
+        "timestamp": "2027-01-01T21:15:56.227206+00:00",
         "title": "Lisboa diz olá a 2027 com espetáculo de fogo de artifício e drones (veja as imagens)",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2027-01-01-video-somos-nos-portugal-visto-do-espaco-na-hora-da-chegada-do-ano-novo--veja-as-imagens--2baca3a6": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:20.975016+00:00",
+        "timestamp": "2027-01-01T21:15:55.998932+00:00",
         "title": "Somos nós: Portugal visto do espaço na hora da chegada do ano novo (veja as imagens)",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/guerra-ucrania/2027-01-01-ano-novo-a-mesma-falta-de-confianca-ucrania-e-russia-acusam-se-de-violar-a-tregua-e-zelensky-denuncia-traicao-de-parceiros-a6b1034b": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:20.914782+00:00",
+        "timestamp": "2027-01-01T21:15:55.956341+00:00",
         "title": "Ano novo, a mesma falta de confiança: Ucrânia e Rússia acusam-se de violar a trégua e Zelensky denun...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/poder-local/2027-01-01-mais-um-idoso-com-ordem-de-despejo-em-lisboa-bloco-de-esquerda-pede-intervencao-urgente-de-moedas-1d16c7d0": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:20.869172+00:00",
+        "timestamp": "2027-01-01T21:15:55.907426+00:00",
         "title": "Mais um idoso com ordem de despejo em Lisboa: Bloco de Esquerda pede intervenção urgente de Moedas",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://expresso.pt/curtas/2027-01-01-video-lisboa-homenageia-cristiano-ronaldo-durante-espetaculo-de-fogo-e-drones-no-ano-novo--veja-as-imagens--740a7de0": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:20.828264+00:00",
+        "timestamp": "2027-01-01T21:15:55.835225+00:00",
         "title": "Lisboa homenageia Cristiano Ronaldo durante espetáculo de fogo e drones no ano novo (veja as imagens...",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     },
     "https://visao.pt/simbalinos-a-sexta/2027-01-01-cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-37/?utm_source=rss&utm_medium=rss&utm_campaign=cartoon-um-simbalino-a-sexta-por-jose-antonio-fundo-37": {
         "category": null,
-        "timestamp": "2027-01-01T21:01:22.113479+00:00",
+        "timestamp": "2027-01-01T21:15:57.009961+00:00",
         "title": "Cartoon: Um Simbalino à Sexta, por José António Fundo",
+        "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+        "confidence": "error"
+    },
+    "https://expresso.pt/presidencia-republica/2027-01-01-seguro-pede-compromissos-sobre-habitacao-e-salarios-nao-e-aceitavel-trabalhar-e-ser-pobre-bac19d9a": {
+        "category": null,
+        "timestamp": "2027-01-01T21:15:57.473134+00:00",
+        "title": "Seguro pede compromissos sobre habitação e salários: “Não é aceitável trabalhar e ser pobre”",
         "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
         "confidence": "error"
     }
